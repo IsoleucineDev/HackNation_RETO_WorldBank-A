@@ -1,0 +1,114 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MeshCare Clinic</title>
+<style>
+:root{--b:#1d4ed8;--r:#dc2626;--y:#d97706;--g:#16a34a;--m:#64748b;--l:#e2e8f0}
+*{box-sizing:border-box}body{margin:0;font:15px system-ui,sans-serif;background:#f5f7fb;color:#0f172a}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:#fff;border-bottom:1px solid var(--l)}
+header b{color:var(--b);font-size:18px}main{max-width:1100px;margin:0 auto;padding:16px}
+button,select{font:inherit;padding:6px 10px;border:1px solid var(--l);border-radius:8px;background:#fff;cursor:pointer}
+button.ok{background:var(--g);color:#fff;border-color:var(--g)}.bar button.on{background:var(--b);color:#fff;border-color:var(--b)}
+.alert{background:var(--r);color:#fff;border-radius:12px;padding:12px 16px;margin-bottom:10px}.alert select,.alert button{color:#0f172a}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0}
+.metrics div{background:#fff;border-radius:12px;padding:12px}.metrics b{font-size:26px;display:block}.metrics span{color:var(--m);font-size:13px}
+.bar{display:flex;gap:8px;margin:12px 0}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;min-width:760px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid var(--l);vertical-align:middle}th{color:var(--m);font-size:13px}
+.tag{padding:3px 8px;border-radius:99px;color:#fff;font-size:12px}.tag.r{background:var(--r)}.tag.y{background:var(--y)}.tag.g{background:var(--g)}
+.docs{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}.docs div{background:#fff;border-radius:12px;padding:12px}
+.docs small,.small{color:var(--m)}.rule{background:#fee2e2;color:#991b1b;padding:10px 14px;border-radius:10px;margin-top:20px}
+#live.on{color:var(--g)}#live{color:var(--m);font-size:13px}
+dialog{border:none;border-radius:14px;padding:18px;width:min(520px,92vw)}dialog::backdrop{background:#0008}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}dialog label{display:block;font-size:12px;color:#475569}
+dialog input,dialog select{width:100%;box-sizing:border-box;font:inherit;padding:7px;margin-top:3px}
+.nu{background:#fff;border-radius:12px;padding:12px;margin-top:10px}.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-top:8px}.nu input{padding:6px 10px;border:1px solid var(--l);border-radius:8px;font:inherit}
+.hist{max-height:180px;overflow:auto;font-size:13px;border-top:1px solid var(--l);margin-top:12px;padding-top:8px}.hist div{padding:3px 0;border-bottom:1px dashed var(--l)}
+</style></head><body>
+<header><b>MeshCare Clinic</b><span><span id="who" class="small"></span> <span id="live">● conectando</span> <button onclick="changePin()">Mi PIN</button> <button onclick="logout()">Salir</button></span></header>
+<main>
+<div id="nodealert"></div>
+<div id="alerts"></div>
+<section class="metrics" id="metrics"></section>
+<div class="bar"><button data-f="open" class="on">Abiertos</button><button data-f="urgent">Urgentes</button><button data-f="all">Todos</button></div>
+<div class="scroll"><table><thead><tr><th>Nivel<th>Paciente / síntomas<th>Teléfono<th>Hace<th>Médico<th>Acciones</thead><tbody id="rows"></tbody></table></div>
+<h3>Médicos</h3><section class="docs" id="docs"></section>
+<h3>Nodos</h3><section class="docs" id="nodes"></section>
+<h3>Usuarios</h3><section class="docs" id="users"></section>
+<div class="nu"><b>Nuevo usuario</b><div class="g3"><input id="nu_name" placeholder="Nombre"><select id="nu_role"><option value="staff">Personal de salud</option><option value="admin">Administración</option></select><input id="nu_pin" placeholder="PIN (4 a 6 dígitos)" inputmode="numeric" maxlength="6"><select id="nu_doc"></select><input id="nu_spec" placeholder="Especialidad (personal de salud)"><button class="ok" onclick="createUser()">Crear</button></div></div>
+<h3>Cola de SMS salientes</h3><div id="out" class="small"></div>
+<p class="rule">Las emergencias SIEMPRE requieren a una persona: la IA nunca confirma, asigna ni cierra una emergencia.</p>
+</main>
+<dialog id="rv"><div id="rvbody"></div></dialog>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const api=(u,m,b)=>fetch(u,{method:m||"GET",headers:{"Content-Type":"application/json"},body:b?JSON.stringify(b):undefined}).then(r=>{if(r.status===401){location="/login";throw new Error("sin sesión")}return r.json()});
+async function call(m,u,b){const r=await fetch(u,{method:m,headers:{"Content-Type":"application/json"},body:b?JSON.stringify(b):undefined});if(r.status===401){location="/login";return null}const d=await r.json().catch(()=>({}));if(!r.ok){alert(d.detail||"No se pudo completar la acción");return null}return d}
+async function logout(){await fetch("/api/logout",{method:"POST"});location="/login"}
+async function changePin(){const o=prompt("PIN actual");if(!o)return;const n=prompt("PIN nuevo (4 a 6 dígitos)");if(!n)return;if(await call("POST","/api/me/pin",{old:o,new:n}))alert("PIN actualizado")}
+const ago=t=>{const m=Math.floor((Date.now()/1000-t)/60);return m<1?"ahora":m<60?m+" min":Math.floor(m/60)+" h"};
+const LV={urgent:["Urgente","r"],pending:["Pendiente","y"],normal:["Normal","g"]};
+let cases=[],docs=[],out=[],nodes=[],users=[],f="open";
+const busy=()=>["SELECT","TEXTAREA","INPUT"].includes(document.activeElement?.tagName);
+
+async function load(){[cases,docs,out,nodes,users]=await Promise.all([api("/api/cases"),api("/api/doctors"),api("/api/outbox"),api("/api/nodes"),api("/api/users")]);render();}
+function actions(c){
+  if(c.status==="resolved")return"—";
+  const o=docs.filter(d=>d.active).map(d=>`<option value="${d.id}" ${d.id===c.doctor_id?"selected":""}>${esc(d.name)}</option>`).join("");
+  return `<button onclick="review(${c.id})">${c.confirmed_at?"Ver o editar sugerencia":"Revisar sugerencia"}</button> <select id="s${c.id}">${o}</select> <button onclick="assign(${c.id})">Asignar</button> <button class="ok" onclick="resolve(${c.id})">Resuelto</button>`;
+}
+const txt=c=>(c.age?c.age+" años · ":"")+esc(c.symptoms||c.body);
+function render(){
+  const open=cases.filter(c=>c.status!=="resolved"),urg=open.filter(c=>c.level==="urgent");
+  $("#alerts").innerHTML=urg.slice(0,3).map(c=>`<div class="alert"><b>Emergencia detectada</b> · ${esc(c.phone)} · hace ${ago(c.created_at)}<br>${txt(c)} ${c.doctor?`<br>Asignado: ${esc(c.doctor)}`:""}<br><br>${actions(c)}</div>`).join("");
+  const today=cases.filter(c=>Date.now()/1000-c.created_at<86400).length,act=docs.filter(d=>d.active).length;
+  $("#metrics").innerHTML=[[urg.length,"Urgentes"],[open.filter(c=>c.level==="pending").length,"Pendientes"],[open.length,"Casos abiertos"],[today,"Últimas 24 h"],[act+" de "+docs.length,"Médicos activos"]].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join("");
+  const L=cases.filter(c=>f==="all"||(f==="open"&&c.status!=="resolved")||(f==="urgent"&&c.level==="urgent"&&c.status!=="resolved"));
+  $("#rows").innerHTML=L.map(c=>`<tr><td><span class="tag ${LV[c.level][1]}">${LV[c.level][0]}</span><td>${txt(c)}<td>${esc(c.phone)}<td>${ago(c.created_at)}<td>${esc(c.doctor||"Sin asignar")}<td>${actions(c)}`).join("")||`<tr><td colspan="6" class="small">Sin casos</td></tr>`;
+  $("#docs").innerHTML=docs.map(d=>`<div><b>${esc(d.name)}</b><br><small>${esc(d.specialty)}</small><br>${d.active?"Activo":"Inactivo"} · ${open.filter(c=>c.doctor_id===d.id).length} casos<br><button onclick="toggle(${d.id})">${d.active?"Desactivar":"Activar"}</button></div>`).join("");
+  $("#out").innerHTML=out.map(m=>`${m.status==="sent"?"✔ enviado":"⏳ en cola"} → ${esc(m.phone)}: ${esc(m.body)}`).join("<br>")||"Vacía";
+  $("#nodealert").innerHTML=nodes.filter(n=>n.stuck).map(n=>`<div class="alert"><b>${esc(n.name)} sin señal</b> · ${n.queued} SMS en espera. Busca una alternativa (otro nodo o una llamada).</div>`).join("");
+  $("#nodes").innerHTML=nodes.map(n=>`<div><b>${esc(n.name)}</b><br><small>${n.kind==="esp32"?"ESP32":"Android"} · ${n.online?"En línea":"Sin señal"}${n.last_seen?" · última señal: "+ago(n.last_seen):""}</small><br>${n.msgs_today} mensajes hoy · ${n.queued} en cola${n.battery!=null?" · batería "+n.battery+"%":""}</div>`).join("")||"<small>Sin nodos</small>";
+  renderUsers();
+}
+const assign=id=>api(`/api/cases/${id}/assign`,"POST",{doctor_id:+$("#s"+id).value}).then(load);
+const resolve=id=>confirm("¿Marcar como resuelto?")&&api(`/api/cases/${id}/resolve`,"POST").then(load);
+const toggle=id=>api(`/api/doctors/${id}/toggle`,"POST").then(load);
+document.querySelectorAll(".bar button").forEach(b=>b.onclick=()=>{f=b.dataset.f;document.querySelectorAll(".bar button").forEach(x=>x.classList.toggle("on",x===b));render();});
+async function review(id){
+  const c=await api(`/api/cases/${id}`);if(!c||c.error)return;
+  const opt=(arr,cur,lab)=>arr.map(k=>`<option value="${k}" ${k===cur?"selected":""}>${lab(k)}</option>`).join("");
+  const hist=(c.audit||[]).map(a=>`<div>${new Date(a.ts*1000).toLocaleString("es-MX")} · <b>${esc(a.actor)}</b> · ${esc(a.action)}${a.field?` (${esc(a.field)}: ${esc(a.old||"—")} → ${esc(a.new||"—")})`:""}</div>`).join("")||"<div>Sin cambios registrados</div>";
+  $("#rvbody").innerHTML=`<h3 style="margin:0 0 4px">Sugerencia del sistema · caso #${c.id}</h3>
+  <div class="small">${esc(c.reason||"")} · confianza ${Math.round((c.confidence||0)*100)}%${c.needs_review?" · <b>Revisar con una persona</b>":""}</div>
+  <div class="small">${c.confirmed_by?`Última confirmación: <b>${esc(c.confirmed_by)}</b> · ${new Date(c.confirmed_at*1000).toLocaleString("es-MX")}`:"Aún sin confirmar por una persona"}</div>
+  <div class="g2">
+  <div><label>Gravedad</label><select id="r_level">${opt(["urgent","pending","normal"],c.level,k=>LV[k][0])}</select></div>
+  <div><label>Edad</label><input id="r_age" value="${esc(c.age??"")}"></div>
+  <div><label>Qué pasa</label><input id="r_sym" value="${esc(c.symptoms)}"></div>
+  <div><label>Qué solicita</label><input id="r_req" value="${esc(c.request)}"></div>
+  <div><label>Sobre quién</label><select id="r_about">${opt(["","yo","otra persona"],c.about||"",k=>k||"no claro")}</select></div>
+  <div><label>Categoría</label><input id="r_cat" value="${esc(c.category)}"></div></div>
+  <button class="ok" onclick="confirmRv(${c.id})">Confirmar</button> <button onclick="$('#rv').close()">Cerrar</button>
+  <div class="hist"><b>Historial de cambios</b>${hist}</div>`;
+  $("#rv").showModal();
+}
+async function confirmRv(id){
+  if(await call("POST",`/api/cases/${id}/confirm`,{level:$("#r_level").value,age:$("#r_age").value,symptoms:$("#r_sym").value,request:$("#r_req").value,about:$("#r_about").value,category:$("#r_cat").value})){$("#rv").close();load()}
+}
+function renderUsers(){
+  $("#users").innerHTML=users.map(u=>`<div><b>${esc(u.name)}</b><br><small>${u.role==="admin"?"Administración":"Personal de salud"}${u.specialty?" · "+esc(u.specialty):""}${u.locked?" · bloqueado":""}</small><br>${u.active?"Activo":"Inactivo"}<br><button onclick="resetPin(${u.id})">Nuevo PIN</button> <button onclick="toggleUser(${u.id},${u.active?0:1})">${u.active?"Desactivar":"Activar"}</button></div>`).join("");
+  $("#nu_doc").innerHTML='<option value="">Nuevo médico</option>'+docs.filter(d=>!users.some(u=>u.doctor_id===d.id)).map(d=>`<option value="${d.id}">Vincular con ${esc(d.name)}</option>`).join("");
+}
+async function createUser(){
+  const b={name:$("#nu_name").value,role:$("#nu_role").value,pin:$("#nu_pin").value,specialty:$("#nu_spec").value,doctor_id:$("#nu_doc").value||null};
+  if(await call("POST","/api/users",b)){["nu_name","nu_pin","nu_spec"].forEach(i=>$("#"+i).value="");load()}
+}
+async function resetPin(id){const p=prompt("PIN nuevo (4 a 6 dígitos)");if(p&&await call("PATCH",`/api/users/${id}`,{pin:p})){alert("PIN restablecido");load()}}
+async function toggleUser(id,a){if(await call("PATCH",`/api/users/${id}`,{active:a}))load()}
+api("/api/me").then(u=>$("#who").textContent=u.name+" · Administración");
+function beep(){try{const a=new AudioContext(),o=a.createOscillator();o.connect(a.destination);o.frequency.value=880;o.start();setTimeout(()=>{o.stop();a.close()},400)}catch(e){}}
+const es=new EventSource("/api/stream");
+es.onopen=()=>{$("#live").textContent="● en vivo";$("#live").className="on";load()};
+es.onerror=()=>{$("#live").textContent="● reconectando";$("#live").className=""};
+es.onmessage=e=>{if(JSON.parse(e.data).level==="urgent")beep();if(!busy())load()};
+setInterval(()=>{if(!busy())load()},30000);load();
+</script></body></html>
