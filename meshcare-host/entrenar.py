@@ -87,9 +87,11 @@ def probar(titulo, filas, modelo):
     print("  solo el modelo las vio:", len([i for i in por_modelo if i not in por_reglas]))
     print("  solo las reglas las vieron:", len([i for i in por_reglas if i not in por_modelo]))
     print("\nURGENTES QUE NADIE DETECTO:")
-    for i in urgentes:
-        if i not in por_alguno:
-            print("  -", textos[i])
+    perdidos = [i for i in urgentes if i not in por_alguno]
+    for i in perdidos[:25]:
+        print("  -", textos[i])
+    if len(perdidos) > 25:
+        print("  ... y", len(perdidos) - 25, "mas (ver el CSV de discrepancias)")
 
     salida = []
     for i, f in enumerate(filas):
@@ -112,9 +114,14 @@ modelo = entrenar(train)
 joblib.dump(modelo, "modelo_tfidf.joblib")
 print("modelo guardado: modelo_tfidf.joblib  version", VERSION_MODELO)
 
-probar("sintetico (datos_test.csv)", leer("datos_test.csv"), modelo)
-if os.path.exists("datos_real.csv"):
-    probar("real (datos_real.csv)", leer("datos_real.csv"), modelo)
-else:
-    print("\nno hay datos_real.csv: crea uno con mensajes escritos a mano por el equipo (mismas columnas)")
-print("\nOJO: la cifra sintetica es optimista; manda la evaluacion con mensajes reales.")
+PRUEBAS = [
+    ("frases-nuevas (datos_test.csv)", "datos_test.csv"),
+    ("ruido (datos_test_ruido.csv)", "datos_test_ruido.csv"),
+    ("real (datos_real.csv)", "datos_real.csv"),
+]
+for titulo, archivo in PRUEBAS:
+    if os.path.exists(archivo):
+        probar(titulo, leer(archivo), modelo)
+    elif archivo == "datos_real.csv":
+        print("\nno hay datos_real.csv: crea uno con mensajes escritos a mano por el equipo (mismas columnas)")
+print("\nOJO: las cifras sinteticas son optimistas; manda la evaluacion con mensajes reales.")

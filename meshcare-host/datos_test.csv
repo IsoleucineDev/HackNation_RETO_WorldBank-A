@@ -1,601 +1,1199 @@
 ﻿texto,nivel,intencion,categoria,solicitud,edad
-mi bebe de 5 meses tiene fiebre desde anocheee,urgent,reporte,pediatrico,,0
-se me acabo la medicina,normal,medicamento,medicamento,medicamento,
-CITA me pueden pasar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
-TENGO DIARREA Y VÓMITO,pending,reporte,digestivo,,
-tengo diarrea y vomito manden a un doctorrr,pending,reporte,digestivo,visita,
-TENGO DIARREA Y VOMITO DESDE ANOCE LLAMEN AL DOCTOR,pending,reporte,digestivo,llamada,
-cancelen mi cita por fvr,pending,cita_cancelar,cita,cancelar cita,
-mi bebé de 5 meses tiene fiebre desde anoche,urgent,reporte,pediatrico,,0
-x favor ayuda quiero ponerme la vacuna de la gripa hay forma de llevarlo al hospitalll,normal,reporte,preventivo,traslado,
-URG mi mama dice q ya no quiere vivir tiene 84 anos que debo hacer,urgent,reporte,crisis_emocional,asesoria,84
-tengo convulsiones,urgent,reporte,neurologico,,
-BUENAS CUÁL ES EL HORARIO DE LA CLÍNICA,normal,info_horario,informacion,informacion,
-por favor manden una ambulancia mi papa no respira,urgent,reporte,respiratorio,traslado,
-tomé veneno x error,urgent,reporte,envenenamiento,,
-URG buenos días ya no quieor vivirrr,urgent,reporte,crisis_emocional,,
-quiero ponerme la vacuna de la gripa,normal,reporte,preventivo,,
-creo que me da un infartooo,urgent,reporte,cardiaco,,
-URG tengo convulsiones tengo 53 años,urgent,reporte,neurologico,,53
-muchas gracias dotorrr,normal,agradecimiento,,,
-tengo diarrea y vómto qué hago,pending,reporte,digestivo,asesoria,
-URG CREO QUE ME DA UN INFARTO PUEDEN VENIR A VERLO,urgent,reporte,cardiaco,visita,
-"por favor manden una ambulancia, mi papá no respira",urgent,reporte,respiratorio,traslado,
-CREO QUE ME DA UN INFARTO,urgent,reporte,cardiaco,,
+se cayó de un techo y no responde,urgent,reporte,trauma,,
+me mordio un perro desde esta madrugada hay foma de llevarlo al hospital,pending,reporte,envenenamiento,traslado,
+a minitea le sangra la nariz,pending,reporte,sangrado,,
+hola buenas necesito cancelar la cita de mañana,pending,cita_cancelar,cita,cancelar cita,
+PERDÍ MUCHA SANGRE TENGO 59 AÑOS ME PUEDEN LLAMAR,urgent,reporte,sangrado,llamada,59
+URG dra mi recien nacido tiene fiebre dessde en la mananaaa,urgent,reporte,pediatrico,,
+mi suegra se siente mareado desed el domingo vissitenme por favor,pending,reporte,mareo,visita,
+gracias dr,normal,agradecimiento,,,
+buenas taardes tengo una herida q no cierra cómo lo llevamos al hospital,pending,reporte,trauma,traslado,
+mi prima se cayó de una barda y se golpeó la cabeza tiene 45 años,urgent,reporte,trauma,,45
+MI ABUELA QUIERE INFORMCAION DE PLANIFICACION FAMILIAR DESDE EN LA MANANA TIENE 17 ANOS,normal,reporte,preventivo,,17
+el bebé tiene tos y no tiene fiebre,pending,reporte,respiratorio_leve,,
+me mordio un perro hace rato,pending,reporte,envenenamiento,,
+numero equivocado,pending,desconocido,sin_clasificar,,
+por favor ayuda abren los domingos,normal,info_horario,informacion,informacion,
+buenas noches le dieeron un balazo a mi papá desde anoche q me puedo tomr,urgent,reporte,trauma,asesoria,
+CITA quiero un turnooo,pending,cita_pedir,cita,cita,
+necesito surtir el medicamento de la prresion,normal,medicamento,medicamento,medicamento,
+buenas tardes hola doctora,normal,saludo,,,
+mi compadre dice q qiuere morirse desde ayer de 20 anos,urgent,reporte,crisis_emocional,,20
+buen dia mi recien nacido tiene fiebre,urgent,reporte,pediatrico,,
+a una senora le duele la mano tiene 31 anos,pending,reporte,dolor,,31
+mi hijo se trgó gasolina de 44 años qué debo hacer,urgent,reporte,envenenamiento,asesoria,44
+no sé qué hacer mi papá se ve muy mal,pending,reporte,,asesoria,
+"mi hijo no tiene fiebre ni tos, solo quiero su vacuna",normal,reporte,preventivo,,
+buenas tardes me mordió un perro,pending,reporte,envenenamiento,,
+mi papa quiere informacion de planificacion familiar hace como una hora (84 anos) vengan a mi casaaa,normal,reporte,preventivo,visita,84
+hola buenas tardes,normal,saludo,,,
+a que hora abren,normal,info_horario,informacion,informacion,
+me siento muy mal de ánimo y quiero hablar con alguien,pending,reporte,,asesoria,
+disculpe número equivocado,pending,desconocido,sin_clasificar,,
+a mi hija le sangra la naiz desde ayer(67 anos),pending,reporte,sangrado,,67
+hola buenas mi nieta se cayó de una barda y se golpeó la cabeza,urgent,reporte,trauma,,
+URG por favor ayuda siento q me ahogo,urgent,reporte,respiratorio,,
+tengo un resfriado,normal,reporte,respiratorio_leve,,
+buenas noches quiro informacion de planificacion familiar desde ayer manden a un doctor,normal,reporte,preventivo,visita,
+mi compadre tiene un resfriado,normal,reporte,respiratorio_leve,,
+doctor a que hora abren,normal,info_horario,informacion,informacion,
+URG mi recine naicdo tiene fiebre desde hace 3 dias hay forma de llevarlo al hospital,urgent,reporte,pediatrico,traslado,
+URG quiero morirme,urgent,reporte,crisis_emocional,,
+tengo una heriad con pus (49 anos),pending,reporte,infeccion,,49
+mi recién nacidotiene fiebre,urgent,reporte,pediatrico,,
+URG beunas tardes dr un compañero perdió muca sangre hace como una hora,urgent,reporte,sangrado,,
+mi mamá tiene el azúcar baja y le tiemlan las manos desde el domingo (62 aos),pending,reporte,cronico,,62
+nceesito surtir las pastillas de la diabetes,normal,medicamento,medicamento,medicamento,
+perdno la molestia una senora no puede mover el brazo ni lapierna de un lado desde esta madrugada,urgent,reporte,neurologico,,
+tengo una herida con pus hace rato,pending,reporte,infeccion,,
+buen dia quiero morirme desde anoche tengo 68 vengan a mi casa,urgent,reporte,crisis_emocional,visita,68
+por favor ayyuda mi abuelo tiene una herida con pus hace rato,pending,reporte,infeccion,,
+hola doctora,normal,saludo,,,
+mi suegra perdio mucha sangre tiene 49 anos,urgent,reporte,sangrado,,49
+ola buenas tardes,normal,saludo,,,
+a mi nieta le late el corazon muy rapido y le duele el pecho dsede anoche (14 anos) puede venir alguien a la casa,urgent,reporte,cardiaco,visita,14
+tengo una herida con pus,pending,reporte,infeccion,,
+cuál es el costo de las medicinas,normal,info,informacion,informacion,
+un snor no puede movver el brazo ni la pierna de un lado desde hace dos dias,urgent,reporte,neurologico,,
+hola quiero informacion de planificacion familiar,normal,reporte,preventivo,,
+quiero informacion de planificacion familiar desde ayer (84 anos),normal,reporte,preventivo,,84
+mi nuera dice q quiere morirse de 62 anos,urgent,reporte,crisis_emocional,,62
+una amiga se tragó gasoliinaaa,urgent,reporte,envenenamiento,,
+mi esposa se siente maeado desde en la mañana,pending,reporte,mareo,,
+disculpe mi esposa está embarazada y tiene náuseas qué me puedo tomr,pending,reporte,embarazo,asesoria,
+por fvr ayuda quierro morirmme (66 anos) necesitamos traslado al hospital,urgent,reporte,crisis_emocional,traslado,66
+disculpe le morió una serpiente de cascabel a mi tía tieen 30 años q me puuedo tomar,urgent,reporte,envenenamiento,asesoria,30
+buenas noches le mordió una serpiente de csacabel a mi primo,urgent,reporte,envenenamiento,,
+siento que me ahgo desde hace 3 días tengo 44,urgent,reporte,respiratorio,,44
+a mi yerno le duele la cintura (33 años) puede venir alguien a la casa,pending,reporte,dolor,visita,33
+ME MORDIÓ UNA SERPIENTE DE CASCAEL,urgent,reporte,envenenamiento,,
+URG perdi mucha sangre dsede el domingo,urgent,reporte,sangrado,,
+tengo una herida conpus,pending,reporte,infeccion,,
+URG perdon la molesstia perdi mucha sangre,urgent,reporte,sangrado,,
+me duele mucho el cuello llámenme por fvr,pending,reporte,dolor,llamada,
+a mi nieta le duele la cintura,pending,reporte,dolor,,
+prueba,pending,desconocido,sin_clasificar,,
+URG por fvr ayuda mi hermana está embarazada y está sangrando de 46 años manden a un dr,urgent,reporte,embarazo,visita,46
+me late el corazón muy rápido y meduele el pecho hace como una hora,urgent,reporte,cardiaco,,
+URG LE DIERON UN BALAZO A MI SUEGRA (45 AÑOS),urgent,reporte,trauma,,45
+CITA hola buuenas quiero mi cita pa otro dia,pending,cita_cambiar,cita,cambiar cita,
+pruebba,pending,desconocido,sin_clasificar,,
+cual es el costo de las medicinas,normal,info,informacion,informacion,
+buen diaaa,normal,saludo,,,
+mi primo no puede mover el brazo ni la peirna de un lado,urgent,reporte,neurologico,,
+mi yerno tiene un resfriado desde el domingo,normal,reporte,respiratorio_leve,,
+QUIERO MI CITA PARA OTRO DIA,pending,cita_cambiar,cita,cambiar cita,
+hay consulta hoy,normal,info_horario,informacion,informacion,
+mi nueraesta embarazaada y tiene nauseas hace rato como lo atiendo,pending,reporte,embarazo,asesoria,
+el bebe tiene tos y no tiene fiebre,pending,reporte,respiratorio_leve,,
+por fvr ayuda necesito una consulta,pending,cita_pedir,cita,cita,
+buenas tardes necesito surtir el medicamento de la presion,normal,medicamento,medicamento,medicamento,
+GANASTE UN PREMIO,pending,desconocido,sin_clasificar,,
+quiero morirme tengo 77 hay forma de llevarlo al hospital,urgent,reporte,crisis_emocional,traslado,77
+a un señor le sangra la nariiz desde el domingo vengan a mi casaaa,pending,reporte,sangrado,visita,
+buenos días cuánto cuetsa la consulta,normal,info,informacion,informacion,
+URG por fvr ayuda mi primo no puede mover el brazo ni la perna de un lado,urgent,reporte,neurologico,,
 me pueden pasar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
-una señora dice q ya no quiere vivir dsede en la mañana,urgent,reporte,crisis_emocional,,
-hola cual es el horario de la clinicca,normal,info_horario,informacion,informacion,
-cuál es el horario de la cllínicaaa,normal,info_horario,informacion,informacion,
+a mi esposa le duele mucho la panza hace rato,pending,reporte,digestivo,,
+"no sé qué hacer, mi papá se ve muy mal",pending,reporte,,asesoria,
+"el dolor de pecho ya se me quitó, solo quireo una revisión",pending,reporte,cardiaco,,
+quiero cita con el dr,pending,cita_pedir,cita,cita,
+me sangra la nariz,pending,reporte,sangrado,,
+doctor mi nuerra dice que quiere morirse desde hace dos dias (64 anos) necesito una ambulancia,urgent,reporte,crisis_emocional,traslado,64
+quiero informacion de planificacion familiar me pueden marcar,normal,reporte,preventivo,llamada,
+URG estoy embarazada y estoy sangrando,urgent,reporte,embarazo,,
+quiero un control del azúcar de mi yerno (67 años),normal,reporte,cronico,,67
+a mi compade le sangra la nariiz de 51 anos necesitamos traslado al hospital,pending,reporte,sangrado,traslado,51
+mi tia tiiene un resfriado tiiene 41 anos llamenme por favoor,normal,reporte,respiratorio_leve,llamada,41
+mi abuelo quiere información de planifficación familiar desde anoche,normal,reporte,preventivo,,
+perdón la molestia mi primo dice que quiere morirse,urgent,reporte,crisis_emocional,,
+quiero informacion de planificacion familiar desde hace dos dias pueden venir a vrlo,normal,reporte,preventivo,visita,
+quiero un control de mi azucar,normal,reporte,cronico,,
+mi tia tiene un resfriado desde hace dos dias mnaden a un dotcor,normal,reporte,respiratorio_leve,visita,
+me mordió un perro vnegan a mi casa,pending,reporte,envenenamiento,visita,
+perdon la molestia buen dia,normal,saludo,,,
+URG perdi mucha sangre hace como una hora (31 anos),urgent,reporte,sangrado,,31
+"no teengodificultad pa respirar, solo tos",normal,reporte,respiratorio_leve,,
+quiero información de planificación familliar desde el domingo,normal,reporte,preventivo,,
+BUENAS NOCHES QIUERO UN CONTROL DEL AZUCAR DE MI COMADRE DESDE HACE DOS DIAS,normal,reporte,cronico,,
+disculpe abren los domingos,normal,info_horario,informacion,informacion,
+me sangra la nariz tengo 72 años,pending,reporte,sangrado,,72
+mi suegra está embarazada y está sangrando de 57 años,urgent,reporte,embarazo,,57
+ola quiero morirme tengo 37 años,urgent,reporte,crisis_emocional,,37
+quiero informacion de planificaccion familiar desdde en la manana me puedenmarcar,normal,reporte,preventivo,llamada,
+mi hijo no tinee fierbe ni tos solo quireo su vacuna,normal,reporte,preventivo,,
+"el dolor de pecho ya se me quitó, solo quiero una revisión",pending,reporte,cardiaco,,
+dra me dieron un balazo,urgent,reporte,trauma,,
+mi nuera tiene escalofríos y se siente caliente dede hace dos días,pending,reporte,fiebre,,
+mi nuera está embarazada y tiee náuseas qué debo hacer,pending,reporte,embarazo,asesoria,
+a una senora le sangra la nariz q le puedo dar,pending,reporte,sangrado,asesoria,
+me pueden dar cita,pending,cita_pedir,cita,cita,
+no me entra el aire desde hace dos dias,urgent,reporte,respiratorio,,
+estoy embarazada y tengo náuseas (22 años),pending,reporte,embarazo,,22
+ya se acabó el tratamiento y neecesito más,normal,medicamento,medicamento,medicamento,
+perdon la molestia hola buens tardes,normal,saludo,,,
+CITA doctora necesito cambiar mi consulta,pending,cita_cambiar,cita,cambiar cita,
+URG mi hijo perdio mucha sangre,urgent,reporte,sangrado,,
+x fvr ayuda tengo una herida q no cierra tengo 34 años,pending,reporte,trauma,,34
+"no tengo dificultad para respirar, solo tos",normal,reporte,respiratorio_leve,,
+mi yerno tiene una herida con pus,pending,reporte,infeccion,,
+doctor me queme la mano con la estuufa necesito una ambulancia,pending,reporte,trauma,traslado,
+una amiga quieer informacion de planificacion fmiliar desde en la manana,normal,reporte,preventivo,,
+buen día,normal,saludo,,,
+URG me dieron un balzao que hago,urgent,reporte,trauma,asesoria,
+mi primo se trago cloro,urgent,reporte,envenenamiento,,
+me peuden pasar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
+ME DUELE LA RODILLA ME PUEDEN LLAMAR,pending,reporte,dolor,llamada,
+buenas tardes perdi muucha sangre desde hace 3 dias,urgent,reporte,sangrado,,
+mi yerno se siente mareadohace rato,pending,reporte,mareo,,
+no me entra el aire (20 anos),urgent,reporte,respiratorio,,20
+mi bebe tiene fiebe,urgent,reporte,pediatrico,,
+ESTOY EMBARAZADA Y ESTOY SANGRANDO DSDE ANOCHE,urgent,reporte,embarazo,,
+a mi papá le duele mucho la panza (67 años) q le puedo dar,pending,reporte,digestivo,asesoria,67
+buen dia,normal,saludo,,,
+mi recien nacido tiene fiebre desde en la manana,urgent,reporte,pediatrico,,
+entendidooo,normal,agradecimiento,,,
+quiero informacion de planificacion familiar tengo 16,normal,reporte,preventivo,,16
+me mordio un perro hace rato tengo 55,pending,reporte,envenenamiento,,55
+URG NO ME ETRA EL AIRE (87 AÑOS),urgent,reporte,respiratorio,,87
+mi hijo tiene una herida con pus (32 anos),pending,reporte,infeccion,,32
+ME MORDIO UN PERRO DESDE HACE DOS DIAS TENGO 63 ANOS PUEDE VENIR ALGUIEN A LA CASA,pending,reporte,envenenamiento,visita,63
+buen dia mi hijo se quemo la mano con aceiteee,pending,reporte,trauma,,
+a mi tia le dele mucho la paza que le puedo dar,pending,reporte,digestivo,asesoria,
+me di un golpe en la rodilla hace como una hora,pending,reporte,trauma,,
+disculpe quiero cancelar mi turno,pending,cita_cancelar,cita,cancelar cita,
+mi abuelo perdio mucha sangre,urgent,reporte,sangrado,,
+cuál es el costo de las mdicinas,normal,info,informacion,informacion,
+URG hola buenas mi tia no puede moveer el brazo ni la perna de un lado desde en la mananatiene 76 anos llamen al doctor,urgent,reporte,neurologico,llamada,76
+disculppe mi tio tieene un resfriado hace como una hora llamen al doctor,normal,reporte,respiratorio_leve,llamada,
+mi vecino tiene una herida con pus me pueden llamar,pending,reporte,infeccion,llamada,
+tengo escalofrios y me siento caliente,pending,reporte,fiebre,,
+a una amiga le duele la cintura desde hace 3 días,pending,reporte,dolor,,
+buenas tardes dr quieero un control de mi azúcar (77 años),normal,reporte,cronico,,77
+disculpe quiero cita con el dr,pending,cita_pedir,cita,cita,
+se meacabo las pastillas de la diabetes,normal,medicamento,medicamento,medicamento,
+mi recien nacido tiene fiebre,urgent,reporte,pediatrico,,
+necesito suritr las pastillas de la diabtes,normal,medicamento,medicamento,medicamento,
+"mi hijo no tieen fiebre ni tos, solo quiero su vacuna",normal,reporte,preventivo,,
+doctora mi suegra se cayo de una barda y se golppeo la caabeza,urgent,reporte,trauma,,
+perdon la molestia ya se aabo el tratamiento y necesito mas,normal,medicamento,medicamento,medicamento,
+quiero un control de mi azúcar desde ayer,normal,reporte,cronico,,
+URG buenas noches le dieron un balazo a mi suegra hace como una hora qué debo hacer,urgent,reporte,trauma,asesoria,
+siento q me ahogo desde anoche,urgent,reporte,respiratorio,,
+perdon la molestia mi abuela tine una herida con pus desde hace una seemana tiene 62 anos,pending,reporte,infeccion,,62
+MI HERMANA ESTA EMBARAZADA Y ESTA SANGRANDO DESDE HACE UNA SEMANA TIENNE 31 ANOS,urgent,reporte,embarazo,,31
+me queme la mano con la estufa tengo 84 anos llamen al doctorrr,pending,reporte,trauma,llamada,84
+disculpe le mordio un perro a mi hijo tiene 62 anosss,pending,reporte,envenenamiento,,62
+quiero un control del azúcar de mi hija desde anoche,normal,reporte,cronico,,
+URG me dieron un balazo llamenme por favor,urgent,reporte,trauma,llamada,
+me mordio un perro q me pueddo tomar,pending,reporte,envenenamiento,asesoria,
+MI COMPADRE QUIIERE INFORMACION DE PLANIFICACION FAMILIAR DESDDE ANOCHE,normal,reporte,preventivo,,
+me duele mucho la panza tengo 46,pending,reporte,digestivo,,46
+buenas tardes doctor siento q me ahogo tengo 66 anos,urgent,reporte,respiratorio,,66
+A MI NIETA LE LATE EL CORAZON MUY RAPIDO Y LE DUELE EL PECHO HAY FORMA DE LLEVAARLO AL HOSPITAL,urgent,reporte,cardiaco,traslado,
+quiero un control del azucar de un senor desde esta madrugada (48 anos),normal,reporte,cronico,,48
+URG mi nuear está embarazada y está sangrando desde en la mañana (16 años) qle puedo dar,urgent,reporte,embarazo,asesoria,16
+mi hija esta embarazada y tiene nauseas desde esta madrugada tiene 16 anos q le puedo dar,pending,reporte,embarazo,asesoria,16
+tengo escalofríos y me siento caliente tngo 17 cómo lo atiendo,pending,reporte,fiebre,asesoria,17
+necesito surtir mis pastillas,normal,medicamento,medicamento,medicamento,
+A MI SEUGRO LE LATE EL CORAZON MUY RAPIDO Y LE DUELE EL PECHO DESDE EN LA MANANAAA,urgent,reporte,cardiaco,,
+necesito otra hora pa mi consullta,pending,cita_cambiar,cita,cambiar cita,
+buenas tardes doctor quiero un control del azúcar de mi compadre,normal,reporte,cronico,,
+mi nuera quiere informacion de planificacion familiar hace rato tiene 59 anos que le puedo dar,normal,reporte,preventivo,asesoria,59
+una señora tiene un resfriado desde anoche háblenme porfa,normal,reporte,respiratorio_leve,llamada,
+mi suegra tiene escalofrios y se siente caliente desde hace una seamna tiene 57 anos,pending,reporte,fiebre,,57
+mi nuera tiene el azucar baja y le tiemblan las manos desde el domingo,pending,reporte,cronico,,
+tengo un resfriado (39 anos) pueden venir a verlo,normal,reporte,respiratorio_leve,visita,39
+mi vecino quiere informacion de planificacion familiar desde anoche de 73 anos pueden venir a verlo,normal,reporte,preventivo,visita,73
+NO POODRE ASISTIR A MI CITAAA,pending,cita_cancelar,cita,cancelar cita,
+BUENAS UN NINO TIENE UNA HERIDA CON PUS DESDE HACE 3 DIAS QUE DEBO HAECR,pending,reporte,infeccion,asesoria,
+hola a mi tío le duele la cintura desde en la mañana qué le puedo darrr,pending,reporte,dolor,asesoria,
+buenas tardes no puedo mover el brazo ni la pierna de un lado desde hace una seana,urgent,reporte,neurologico,,
+ME MORDIO UN PERRO QUE ME PUEDO TOMAR,pending,reporte,envenenamiento,asesoria,
+ok grax,normal,agradecimiento,,,
+quiero anular mi cita,pending,cita_cancelar,cita,cancelar cita,
+doctor tengo el azúcar baja y me tiemblan las manos desde hace dos días,pending,reporte,cronico,,
+benas noches tengo una herida con pus puede venir alguien a la casa,pending,reporte,infeccion,visita,
+URG no me entra el aire,urgent,reporte,respiratorio,,
+URG le dieron un balazo a mi hermano que hago,urgent,reporte,trauma,asesoria,
+hola mi tio quiere informacion de planificacion familiar hace rato (80 anos) manden una ambulancia,normal,reporte,preventivo,traslado,80
+mi hermano tiene un resfriado tine 68 años,normal,reporte,respiratorio_leve,,68
+docor estoy embarazada y tengo nuaseas desde aonche,pending,reporte,embarazo,,
+me siento mareado tengo 22,pending,reporte,mareo,,22
+MI ESOSA ESTA EMBARAZADA Y ESTA SANGRANDO DESDE EN LA MANANA PUEDE VENR ALGUIEN A LA CASAAA,urgent,reporte,embarazo,visita,
+URG le mordió una serpiente de cascabel a mi comadre de 23 años q me puedo tomar,urgent,reporte,envenenamiento,asesoria,23
+LE MORDIÓ UNA SERPIENTE DE CASCABEL A MI HIJO (64 AÑOOS) VISÍTENME X FVR,urgent,reporte,envenenamiento,visita,64
+mi recien nacido tiene fiebre hace rato me pueden llammar,urgent,reporte,pediatrico,llamada,
+mi esposa tiene el azucar baja y le tiemblan las manos dsede hace una semana,pending,reporte,cronico,,
+buenaas noches a q hora abbren,normal,info_horario,informacion,informacion,
+pedón la molestia mi yerno se quemó la mano con aceite,pending,reporte,trauma,,
+quiero canceelar mi truno,pending,cita_cancelar,cita,cancelar cita,
+me dule mucho la panza,pending,reporte,digestivo,,
+URG estoy embarazada y estoy sangrando desde el domingo necesito una ambulancia,urgent,reporte,embarazo,traslado,
+buenas me duele mucho la panza desdde en la manana,pending,reporte,digestivo,,
+me dele mucho la panza,pending,reporte,digestivo,,
+abren los domingos,normal,info_horario,informacion,informacion,
+buenas nooches mi suegra esta embarazada y tiene nauseas desde ancohe necesito una ambulancia,pending,reporte,embarazo,traslado,
+URG a mi nieto le late el corazón muy rápido y le duele el pecho,urgent,reporte,cardiaco,,
+mi yerno tiene una herda con pus desde hace una semana cómo lo atiendo,pending,reporte,infeccion,asesoria,
+perdi mucha sangre,urgent,reporte,sangrado,,
+CITA me pueden pasar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
+buennas le mordio un pero a mi veecina de 57 anos,pending,reporte,envenenamiento,,57
+quieromi cita pa otro dia,pending,cita_cambiar,cita,cambiar cita,
+ME QUEME LA MANO CON LA ESTUFA,pending,reporte,trauma,,
+mi esposa esta embraazada y esta sangrando desde en la manana como lo atiendo,urgent,reporte,embarazo,asesoria,
+quiero un control de mi azucar desde en la manana tengo 16,normal,reporte,cronico,,16
+el bebe tiene tos y no tieen fiebre,pending,reporte,respiratorio_leve,,
+atienden embarazadas,normal,info,informacion,informacion,
+BUENAS NOCHES TENGO EL AZUCAR BAJA Y ME TIEMBLAN LAS MANOS COMO LO ATIENDOOO,pending,reporte,cronico,asesoria,
+URG buenos días me late el corazón muy rápido y me duele el pecho,urgent,reporte,cardiaco,,
+perdi mucha sangre hacecomo una hora necesitamos traslado al hospital,urgent,reporte,sangrado,traslado,
+OK GRACIAS,normal,agradecimiento,,,
+doctora quiero morirme,urgent,reporte,crisis_emocional,,
+a mi abuelo le duele mucho la panza (59 años),pending,reporte,digestivo,,59
+mi esposa esta embarazada y esta sangrando desde ayer de 67 anos,urgent,reporte,embarazo,,67
+MI ESPSOO TIENE UNA HERIDA CON PUS (76 ANOS),pending,reporte,infeccion,,76
+me sangra la nariz desde hace una semana tengo 45 anos,pending,reporte,sangrado,,45
+URG mi prima no puede mover el brazo ni la pierna de un lado hace como una hora,urgent,reporte,neurologico,,
+URG me dieron unbalazo,urgent,reporte,trauma,,
+ya se acabó el tratamiento y necesito másss,normal,medicamento,medicamento,medicamento,
+doctor necesito surtir el medicamento de la presión,normal,medicamento,medicamento,medicamento,
+a una amiga le dio un ataqe y se cayo temblando hay forma de llevarlo al hospitl,urgent,reporte,neurologico,traslado,
+mi abuela se trago cloro hace como una hora,urgent,reporte,envenenamiento,,
+necesito surtir el medicaento de la presion,normal,medicamento,medicamento,medicamento,
+hola buenas tarrdes,normal,saludo,,,
+quiero un control de mi azúcar,normal,reporte,cronico,,
+quuiero morirme,urgent,reporte,crisis_emocional,,
+me di un golpe en la rodilla que hagooo,pending,reporte,trauma,asesoria,
+buen dia mi nuera tinee un resfraido,normal,reporte,respiratorio_leve,,
+hola estoy embarazada y tengo náuseas vengan a mi casa,pending,reporte,embarazo,visita,
+doctora quiero informacion de planificacion familiar (19 anos))),normal,reporte,preventivo,,19
+a mi esposo le dio un ataque y se cayó temblando dessde hace 3 días de 85 años,urgent,reporte,neurologico,,85
+buenas noches tengo un resfriado,normal,reporte,respiratorio_leve,,
+una senora tiene escalofrios y se siente caleinte desde hace dos dias,pending,reporte,fiebre,,
+TENGO EL AZÚCAR BAJA Y ME TIEMBLAN LAS MANOS TENGO 38,pending,reporte,cronico,,38
+le mordio una serpiente de cascabel a mi tio,urgent,reporte,envenenamiento,,
+no podré asistir a mi citaaa,pending,cita_cancelar,cita,cancelar cita,
+buenos días mi hermana se tragó gasolina,urgent,reporte,envenenamiento,,
 ayuda por favor,pending,desconocido,ayuda,,
-x favor ayuad a mi hijo le duele la cabeza tiene 21 anos,pending,reporte,dolor,,21
-me duele mucho el estómago tengo 22 años llámenme por favor,pending,reporte,digestivo,llamada,22
-por favor ayuda a mi mama le duee la cabeza,pending,reporte,dolor,,
-me caí de un techo y no me pueddo mover,urgent,reporte,trauma,,
-BUENAS TARDES DOCTOR UN NINO DICE QUE YA NO QUIERE VIVIR DESDE AYER TIENE 49 ANOSSS,urgent,reporte,crisis_emocional,,49
-doctor me pueeden psaar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
-mi papá tiene convulsiones dessde hace una seana tiene 31 años qué le pueod darrr,urgent,reporte,neurologico,asesoria,31
-hola asdfgh,pending,desconocido,sin_clasificar,,
-mi bebe de 5 meses tiene fiebre desde anoche,urgent,reporte,pediatrico,,0
-tengo una herida que no cierra desde anoche llámenme x favor,pending,reporte,trauma,llamada,
-BUENAS TARDES DOCTOR QUIERO VACUNAR A MI HERMANA,normal,reporte,preventivo,,
-ya no quiero vivir manden una ambulancia,urgent,reporte,crisis_emocional,traslado,
-hola me duele mucho el estomago,pending,reporte,digestivo,,
-mi abuelo tieen diarrea y vomito,pending,reporte,digestivo,,
-mi esposa dice que ya no quiere vivir tiene 17 años,urgent,reporte,crisis_emocional,,17
-mi papa tiene una herida q no cierra dese hace una semana tiene 17 anos,pending,reporte,trauma,,17
-por faovr ayuda mi abuelo tomo veneno por error,urgent,reporte,envenenamiento,,
-buenas se me acabó la medicina,normal,medicamento,medicamento,medicamento,
-buenas mi mamá se cayó de un techo y no se puede mover tiene 73 años,urgent,reporte,trauma,,73
-CREO QUE A MI HIJO LE DA UN INFARTO DESDE HACE 3 DÍAS TIENE 50 AÑOS,urgent,reporte,cardiaco,,50
-creo q me da un infarto necesito una ambulancia,urgent,reporte,cardiaco,traslado,
-muchas gracas doctor,normal,agradecimiento,,,
-CANCELEN MI CITA POR FVORRR,pending,cita_cancelar,cita,cancelar cita,
-quiero vacuanr a mi hijo hace rato tiene 72 años,normal,reporte,preventivo,,72
-a mi vecino le duele mucho el estomago desde hace una semana tiene 61 anos,pending,reporte,digestivo,,61
-mensaje de pruea,pending,desconocido,sin_clasificar,,
-mi abuela tiene diarrea y vómito tiene 44 años,pending,reporte,digestivo,,44
-tengo diarra y vómito hace rato necesito una ambulancia,pending,reporte,digestivo,traslado,
-mi abuela tomó veenno x error desde hace una semana tiene 62 años me pueden llamar,urgent,reporte,envenenamiento,llamada,62
-doctor mensaje de pruba,pending,desconocido,sin_clasificar,,
-a un nino le duele la cabeza tinee 56 anos,pending,reporte,dolor,,56
-tengo diarrea y vómito tengo 19 años llámenme x fvr,pending,reporte,digestivo,llamada,19
-URG mi hermana tiee convulsiones desde anoche,urgent,reporte,neurologico,,
-buenas tardees doctro cuál es el horario de la clínica,normal,info_horario,informacion,informacion,
-quieero ponerme la vcauna de la gripa,normal,reporte,preventivo,,
-a mi mama le duelle mucho el estomago manden a un doctor,pending,reporte,digestivo,visita,
-"x fvr manden una ambulancia, mi papá no respira",urgent,reporte,respiratorio,traslado,
-cual es el horario de la clinica,normal,info_horario,informacion,informacion,
-x favor ayuda me duele mucho el estómaog pueden venir a verlo,pending,reporte,digestivo,visita,
-me caí de un techo y no me puedo mover tengo 76 años,urgent,reporte,trauma,,76
-URG un senor tiene convulsiones,urgent,reporte,neurologico,,
-URG CREO QUE A MI PAPA LE DA UN INFARRTO QUE LE PUEDO DAR,urgent,reporte,cardiaco,asesoria,
-buenoos días mi abuela tomó veneeno x error,urgent,reporte,envenenamiento,,
-buenas tardes doctor atienden niiños,normal,info,informacion,informacion,
-un nino tiene diarrea y vomiito hace rato,pending,reporte,digestivo,,
-URG ya no quiero vivir hace rato,urgent,reporte,crisis_emocional,,
-se me acabo la mdicina,normal,medicamento,medicamento,medicamento,
-me pueden dar cita con el doctor,pending,cita_pedir,cita,cita,
-hola tengo diarrea y vomito tengo 43 anos,pending,reporte,digestivo,,43
-mi hermano tiene una herida q no cierra,pending,reporte,trauma,,
-CUÁL ES EL HORARIO DE LA CLÍNICA,normal,info_horario,informacion,informacion,
-me duele la cabza hace rato,pending,reporte,dolor,,
-a mi abuelo le duele la cabezaaa,pending,reporte,dolor,,
-ya no quiero vivir desde hace 3 días qué debo hacer,urgent,reporte,crisis_emocional,asesoria,
-URG por fvr ayuda tomé veneno x error desde en la maññana tnego 73 años necesito una ambulancia,urgent,reporte,envenenamiento,traslado,73
-buenos días mi vecino tiene diarrea y vómito desde ayer tiene 46 años,pending,reporte,digestivo,,46
-buenas tardes doctor me duele mucho el estomago tengo 62 anos,pending,reporte,digestivo,,62
-me duee mucho el estomago tengo 52 anos,pending,reporte,digestivo,,52
-"sin fiebre ni vómito, pido receta de mi insulina",normal,medicamento,medicamento,medicamento,
-sin fiebre ni vómito pido receta de mi insulina,normal,medicamento,medicamento,medicamento,
-quiero ponerme la vacuna de la grippa,normal,reporte,preventivo,,
-mi vecina tiene diarrea y vómito q debo hacer,pending,reporte,digestivo,asesoria,
-A MI ESPOSO LE DUELE LA CABEZA DESDE ANOHE TIENE 65 ANOS,pending,reporte,dolor,,65
-POR FAVOR MANDEN UNA AMBULANCIIA MI PAPA NO RESPIRA,urgent,reporte,respiratorio,traslado,
-quiero vacunar a mi papá,normal,reporte,preventivo,,
-"sin fiebre ni vomito, pido receta de mi insulina",normal,medicamento,medicamento,medicamento,
-por favor manden una ambulancia mi papa no respiaaa,urgent,reporte,respiratorio,traslado,
-URG tome veneno por error,urgent,reporte,envenenamiento,,
-quiero ponerme la vacuna de la gripa desde ayer,normal,reporte,preventivo,,
-a mi hijo le dule la cabeza desde anoche,pending,reporte,dolor,,
-muchas gracias doctor,normal,agradecimiento,,,
-me duelle mucho el estómago tengo 70 años,pending,reporte,digestivo,,70
-buenas tardes doctor a mi abuela le dueele mucho el estómago,pending,reporte,digestivo,,
-"por fvr manden una ambulancia, mi papa no respira",urgent,reporte,respiratorio,traslado,
-me puden dar cita con el doctor,pending,cita_pedir,cita,cita,
-mi mamá dice que ya no quiere vivir qué hago,urgent,reporte,crisis_emocional,asesoria,
-URG creo que me da un infarto desde hace una semana vengan a mi casa,urgent,reporte,cardiaco,visita,
-a mi vecino le dulee la cabeza,pending,reporte,dolor,,
-mi esposa tiene convulionesss,urgent,reporte,neurologico,,
-x favor ayuda a mi vecina le duele mucho el estómago desde hace 3 días,pending,reporte,digestivo,,
-doctor tengo diarrea y vómito tengo 43 años manden una ambulancia,pending,reporte,digestivo,traslado,43
-doctor mi hija tiene convulsiones manden una ambulancia,urgent,reporte,neurologico,traslado,
-BUEANS TARDES DOCTOR QUIERO VACUNNAR A MI HIJA TIENE 73 ANOS,normal,reporte,preventivo,,73
-tengo convulsiones desde anoche tengo 77 anos,urgent,reporte,neurologico,,77
-qiero ponerme la vauna de la gripa manden a un doctor,normal,reporte,preventivo,visita,
-buenos días me caí de un techo y no me puedo mover tengo 57 años,urgent,reporte,trauma,,57
-CREO Q ME DA UN INFATO TENGO 72 AÑOS PUEDEN VEIR A VERLO,urgent,reporte,cardiaco,visita,72
-me puedne pasar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
-URG mi hijo dice que ya no quiere vivir desde hace 3 dias tienne 70 anos,urgent,reporte,crisis_emocional,,70
-CITA me pueden dar cita con el doctor,pending,cita_pedir,cita,cita,
-me cai de un techo y no me puedo moover tengo 37 anos llamen al doctor,urgent,reporte,trauma,llamada,37
-tome veneno por error,urgent,reporte,envenenamiento,,
-mi esposa tine convulssiones,urgent,reporte,neurologico,,
-tengo una herida que no cierra desde hace 3 díasss,pending,reporte,trauma,,
-buenos días a mi esposo le duele mucho el estómago,pending,reporte,digestivo,,
-buenas tardes doctor me pueden pasar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
-cancelen mi cita x fvaor,pending,cita_cancelar,cita,cancelar cita,
-asdfgh,pending,desconocido,sin_clasificar,,
-me pueden psar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
-por fvr ayuda me duele la cabeza,pending,reporte,dolor,,
-buenas tardes docctor quiero vacunar a mi hermana hace rato tiene 32 anos,normal,reporte,preventivo,,32
-creo q a mi esposo le da un inffarto desde en la mañana tiene 27 años,urgent,reporte,cardiaco,,27
-tengo una herida q no cierrra,pending,reporte,trauma,,
-hola,normal,saludo,,,
-una senora teine una heridda q no cierra,pending,reporte,trauma,,
-mi bebe de 5 meses tiene fiebre dese anoche,urgent,reporte,pediatrico,,0
-buenas me duele la cabeza que debo hacer,pending,reporte,dolor,asesoria,
-me duuele la cabeza tengo 87 años,pending,reporte,dolor,,87
-aienden ninos,normal,info,informacion,informacion,
-buenas tardes doctor quiero vacunar a mi hermana desde anoche tiene 81 anos,normal,reporte,preventivo,,81
-bueenas tardes docctor muchas gracias doctor,normal,agradecimiento,,,
-quiero vacunar a mi vecino,normal,reporte,preventivo,,
-URG tengo convulsiones desde en la manana,urgent,reporte,neurologico,,
-hola tengo diarrea y vomito tengo 34 anos,pending,reporte,digestivo,,34
-buenas quierro ponerme la vacuna de la gripa tengo 54 años,normal,reporte,preventivo,,54
-me duele la cabeza llammenme por favor,pending,reporte,dolor,llamada,
-creo que a una señora le da un infarto me pueden llamarrr,urgent,reporte,cardiaco,llamada,
-mi vecino tiene una herida que no cierra desde ayer vengan a mi casa,pending,reporte,trauma,visita,
-atienden nniosss,normal,info,informacion,informacion,
-URG mi papá tiene convulsiones,urgent,reporte,neurologico,,
-buenas se me acaob la mediciina,normal,medicamento,medicamento,medicamento,
-tengo una herida q no ciierra,pending,reporte,trauma,,
-buenas tardes docor tome veneno x error desde ayer tenggo 72 anos,urgent,reporte,envenenamiento,,72
-quiero ponerme la vacuna de la gripa tengo 12 años,normal,reporte,preventivo,,12
-mi esposo tiee diarrea y vomito,pending,reporte,digestivo,,
-quiero ponerme la vacuna de la gripa hace rato tengo 35 años,normal,reporte,preventivo,,35
-tengo una herida que no cierra desde ayer,pending,reporte,trauma,,
-quiero ponerme la vacuna de la gipa,normal,reporte,preventivo,,
-BUENOS DIAS ME PUDEN DAR CITA CON EL DOCTOR,pending,cita_pedir,cita,cita,
-ya no quiero vivir desde ayer,urgent,reporte,crisis_emocional,,
-ya no quiero viivir desde en la manaana que hago,urgent,reporte,crisis_emocional,asesoria,
-me duele la cabeza desde ayer tenngo 46 anos,pending,reporte,dolor,,46
-x fvr ayuda quiero vacunar a mi vecina tiene 71 anos,normal,reporte,preventivo,,71
-buenas tardes doctor ya no quiero vivir llameen al doctor,urgent,reporte,crisis_emocional,llamada,
-creo q me da un infarto tegno 81 años,urgent,reporte,cardiaco,,81
-me duele la cabeza,pending,reporte,dolor,,
-buenas tarddes doctor creo q me da un infarto tegno 31 anos,urgent,reporte,cardiaco,,31
-POR FVR AYUDA QUIERO VACUNAR A UN NIÑO DESDE HACE 3 DÍAS,normal,reporte,preventivo,,
-mi hijo se cayó de un techho y no se puede mover hay forma de llevrlo al hospittal,urgent,reporte,trauma,traslado,
-una senora tiene una herida q no cierra desde en la manana llamen al dooctor,pending,reporte,trauma,llamada,
-buenos dias cancelen mi cita por favor,pending,cita_cancelar,cita,cancelar cita,
-qiuero vacunar a mi hija neccesito una ambulancia,normal,reporte,preventivo,traslado,
-X FAVOR AYUDA CREO QUE ME DA UN INFARTO TNEGO 21 ANOS QUE DEBO HACEER,urgent,reporte,cardiaco,asesoria,21
-URG mi esposa tiene convulsiones,urgent,reporte,neurologico,,
-cncelen mi cita por fvr,pending,cita_cancelar,cita,cancelar cita,
-hola mi hija tiene diarrea y vómito tiene 80 años,pending,reporte,digestivo,,80
-quiero vacunar a una senora desde en la mannaa,normal,reporte,preventivo,,
-HOLA TOME VENENO POR ERROR DESDE HACE UNA SEMANA Q DEBO HAACER,urgent,reporte,envenenamiento,asesoria,
-mensaje de prueba,pending,desconocido,sin_clasificar,,
-doctor a mi esposa le duele la cabeza lllamenme por fvr,pending,reporte,dolor,llamada,
-POR FAVOR AYUUDA MI ABULEO TIENE DIARREA Y VOMITO DESDE ANNOCHE NECESITO UNA AMBULANNCIA,pending,reporte,digestivo,traslado,
-URG tomé veneno x error desde ayer,urgent,reporte,envenenamiento,,
-quiero vacunar a mi hija,normal,reporte,preventivo,,
-muchas garcias doctor,normal,agradecimiento,,,
-URG buenos días un niño tiene convulsiones,urgent,reporte,neurologico,,
-un niño tiene diarrea y vmito llamen al doctor,pending,reporte,digestivo,llamada,
-buenos dias a mi auela le duele la cabeza tiene 36 anos me pueden llamarrr,pending,reporte,dolor,llamada,36
-quieor ponerme la vacuna de la gripa tengo 16 anos,normal,reporte,preventivo,,16
-a mi esposa le duele la cabeza,pending,reporte,dolor,,
-x favor ayuda a mi hermana le duele mcuho el estomago desde hace una semana,pending,reporte,digestivo,,
-tengo convulsiones necesito una ambulancia,urgent,reporte,neurologico,traslado,
-tengo diarrea y vómito tengo 14 años,pending,reporte,digestivo,,14
-buenos dias me cai de un techo y no me puedo mover desde anoche tengo 45 anos,urgent,reporte,trauma,,45
-quiero ponerme la vacuna de la gripa desde hace una semana me pueden llamar,normal,reporte,preventivo,llamada,
-hola tengo diiarrea y vómito tnego 82 años qué le puedo dar,pending,reporte,digestivo,asesoria,82
-URG me cai de un techo y no me puedo mover necesito una ambulancia,urgent,reporte,trauma,traslado,
-MI VECINA TIENE DIARREA Y VOMITO TIENE 84 ANOS LLAMENME POR FAOR,pending,reporte,digestivo,llamada,84
-creo que me da un infarto desde en la manana tengo 79 anos,urgent,reporte,cardiaco,,79
-me duele la cabeza tengo 34 años,pending,reporte,dolor,,34
-qiero ponerme la vacuna de la gipa tengo 56 anos manden una ambulancia,normal,reporte,preventivo,traslado,56
-hola quiero ponerme la vacuna de la gripa llamen al doctor,normal,reporte,preventivo,llamada,
-quiero ponerme la vacuna de la gripa q le puedo dar,normal,reporte,preventivo,asesoria,
-"por fvr manden una ambulanica, mi papá no respira",urgent,reporte,respiratorio,traslado,
-buenas tardes doctor ya no quiero vivir desde ayer tengo 41 anos,urgent,reporte,crisis_emocional,,41
-tengo dairrea y vomito dsede hace una semana tengo 65 anos,pending,reporte,digestivo,,65
-doctor me pueden dar cita con el doctorrr,pending,cita_pedir,cita,cita,
-hola cancelen mi cita x favor,pending,cita_cancelar,cita,cancelar cita,
-doctor me pueden paasr la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
-MI VECINA SE CAYO DE UN TECHO Y NO SE PUEDE MOVER,urgent,reporte,trauma,,
-mi mamá tomó veneno por error tiene 14 años,urgent,reporte,envenenamiento,,14
-UNA SENORA DICE QUE YA NO QUIERE VIVIR HACE RATO TIENE 83 ANOS,urgent,reporte,crisis_emocional,,83
-tnego diarrea y vomito,pending,reporte,digestivo,,
-buenas tardes doctor asdfgh,pending,desconocido,sin_clasificar,,
-tengo diarrea y vomito hace rato,pending,reporte,digestivo,,
-se me acao la medicina,normal,medicamento,medicamento,medicamento,
-a mi mamá le dule mucho el estómago hace rato,pending,reporte,digestivo,,
-mi hijo se cayo de un techo y no se puede movr tiene 66 anos,urgent,reporte,trauma,,66
-cuál es el hoorario de la clnica,normal,info_horario,informacion,informacion,
-por fvr ayuda un niño tiene convulsiones,urgent,reporte,neurologico,,
-quiero ponerme la vacuna de la gripa vengan a mi casaaa,normal,reporte,preventivo,visita,
-a mi mamá le duele la cabeza desde hace una semana llámenme x favor,pending,reporte,dolor,llamada,
-mi hermaa tiene diarrea y vomito,pending,reporte,digestivo,,
-buenas mi abuela dice q ya no quiere vivri hace rato tieene 66 años,urgent,reporte,crisis_emocional,,66
-BUENAS TARDES DOCTOR MI PAPA TIENE UNA HERIDA Q NO CIERA,pending,reporte,trauma,,
-se me acabó la medicina,normal,medicamento,medicamento,medicamento,
-me pueden dar cita con el doctorrr,pending,cita_pedir,cita,cita,
-CITA cancelen mi cita por favor,pending,cita_cancelar,cita,cancelar cita,
-URG me caí de un tcho y no me puedo mover hace rato venggan a mi casa,urgent,reporte,trauma,visita,
-URG mi auela se cayó de un techo y no se puede mover desde anoche tiene 23 años q le puedo dar,urgent,reporte,trauma,asesoria,23
-creo q me da un infarto dedse ayer que debo hcaer,urgent,reporte,cardiaco,asesoria,
-doctor quiero vacunar a mi vecino,normal,reporte,preventivo,,
-URG ya no quiero vivir desde hace una semana tengo 67 anos,urgent,reporte,crisis_emocional,,67
-hola quiero vacunar a mi hija,normal,reporte,preventivo,,
-creo que me da un infarto tengo 90 años,urgent,reporte,cardiaco,,90
-buenas holaaa,normal,saludo,,,
-quiero vacunar a mi esposso,normal,reporte,preventivo,,
-BUENAS QUIERO VACUNAR A UN SENOR,normal,reporte,preventivo,,
-buenas tardes doctor mi abuela se cayó de un techo y no se puede mver tiene 48 años qué le pudo darrr,urgent,reporte,trauma,asesoria,48
-hola cuál es el horario de la clínica,normal,info_horario,informacion,informacion,
-buenos días me pueden dar cita con el doctor,pending,cita_pedir,cita,cita,
-a mi vecina le duele la cbaeza que hago,pending,reporte,dolor,asesoria,
-tengo diarrea y vomito desde anoche tengo 79 anos manden una ambulancia,pending,reporte,digestivo,traslado,79
-mi hijo tiene diarra y vómito desde hace 3 días llamen al doctor,pending,reporte,digestivo,llamada,
-quiero vacunar a mi hijo tine 20 anos,normal,reporte,preventivo,,20
-me dele la cbeza q hago,pending,reporte,dolor,asesoria,
-buenas mi hermano tiene darrea y vómito desde ayer tine 89 años,pending,reporte,digestivo,,89
-tengo una herida que no cierra desde hace una semaa tengo 88 anosss,pending,reporte,trauma,,88
-me dueel mucho el estómago desde hace una semana,pending,reporte,digestivo,,
-atienden niños,normal,info,informacion,informacion,
-mi papá tiene dirrea y vómito hay forma de llevarlo al hospital,pending,reporte,digestivo,traslado,
-URG ya no quiero vivir desde anoche tengo 48 añosss,urgent,reporte,crisis_emocional,,48
-HOLA QUIERO VACUNAR A MI ABUEELA DESDE EN LA MAÑANA,normal,reporte,preventivo,,
-mi bebe de 5 messes tiene fiebre desde annoche,urgent,reporte,pediatrico,,0
-mi veccina se cayo de un techo y no se puede mover desde en la manana tiene 29 anos manden una ambulancia,urgent,reporte,trauma,traslado,29
-doctor a un senor le duele mucho el estomago mannden a un doctor,pending,reporte,digestivo,visita,
-canceleen mi cita x favor,pending,cita_cancelar,cita,cancelar cita,
-mi mama tiene una herida que no cierra tiene 68 anos,pending,reporte,trauma,,68
-quiero vacunar a mi hijo dessde anoche necesito una ambulancia,normal,reporte,preventivo,traslado,
-mi abuelo tiene diarrea y vomitooo,pending,reporte,digestivo,,
-buenas quiero vacuunar a un senor desde ayer tiene 32 anos,normal,reporte,preventivo,,32
-un nino tene una herida q no cierra desde hace una semana,pending,reporte,trauma,,
-quiero vacunar a mi esposo tieen 20 años,normal,reporte,preventivo,,20
-cancelen mi cita x fvr,pending,cita_cancelar,cita,cancelar cita,
-buuenos dias atienden ninos,normal,info,informacion,informacion,
-mi esposa tiene diarrea y vomito desde en la mananna,pending,reporte,digestivo,,
-buenas tengo una herida que no cierra,pending,reporte,trauma,,
-cancelen mi cita x favor,pending,cita_cancelar,cita,cancelar cita,
-hola quiro vacunar a un nino hace rato tiene 72 anos que le puedo dar,normal,reporte,preventivo,asesoria,72
-buenas tareds docttor hola,normal,saludo,,,
-doctor mensaje de prueba,pending,desconocido,sin_clasificar,,
-un señor tiene convulsiones llámenme x favor,urgent,reporte,neurologico,llamada,
-tengo una herrida que no cierra desde anocheee,pending,reporte,trauma,,
-quiiero vacunar a una senora,normal,reporte,preventivo,,
-tengo una herida que no cierra tengo 67 años,pending,reporte,trauma,,67
-me caí de un techo y no me puedo mover desde ayer tnego 40 años,urgent,reporte,trauma,,40
-URG mi vecino tiene convulsiones,urgent,reporte,neurologico,,
-URG tengo convulsiones hace rato tengo 62 anos,urgent,reporte,neurologico,,62
-buens tengo convulsiones tengo 46 anos,urgent,reporte,neurologico,,46
-queiro vacunar a una senora,normal,reporte,preventivo,,
-cual es el horrio de la clinica,normal,info_horario,informacion,informacion,
-una senora tomo veneno por errr tiene 27 anos llamen al doctor,urgent,reporte,envenenamiento,llamada,27
-quiero vacunar a mi hijo,normal,reporte,preventivo,,
-ayuda por fvr,pending,desconocido,ayuda,,
-buennos dias tome veneno x error q hago,urgent,reporte,envenenamiento,asesoria,
-a mi hija le duele mucho el estómago desde hace 3 días tiene 51 años llámenmme por fvrrr,pending,reporte,digestivo,llamada,51
-URG BUENOS DIAS MI MAMA DICE Q YA NO QUIERE VIVIR HACE RATO,urgent,reporte,crisis_emocional,,
-me duele la cabeza q hago,pending,reporte,dolor,asesoria,
-MI ABUELO TOMO VENENO X ERRR DESDE HACE 3 DIAS,urgent,reporte,envenenamiento,,
-URG ME CAI DE UN TECHO Y NO ME PUEDO MOVER HACE RATO,urgent,reporte,trauma,,
-cual es el horarrio de la clinica,normal,info_horario,informacion,informacion,
-creo q a mi esposa le da un infarto manden a un doctor,urgent,reporte,cardiaco,visita,
-creo q me da un infarot dese hace una semana tengo 21 anos,urgent,reporte,cardiaco,,21
-x fvr ayuda mi abula tiene convulsiones q le puedo dar,urgent,reporte,neurologico,asesoria,
-doctor me pueden pasar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
-bunas tengo diarrea y vomito desde hace una semana,pending,reporte,digestivo,,
-quierro ponerme la vacuna de la gripa desde hace una semana,normal,reporte,preventivo,,
-tengo convulsiones qué debo hacer,urgent,reporte,neurologico,asesoria,
-tomé veneno x error desde en la mañana hay fora de levarlo al hospital,urgent,reporte,envenenamiento,traslado,
-buenas quiero ponerme la vacuna de la gripa desde anoche qué le puedo dar,normal,reporte,preventivo,asesoria,
-cuál es el horraio de la clínica,normal,info_horario,informacion,informacion,
-creo q me da un infarto dsede hace una semana que le puedo dar,urgent,reporte,cardiaco,asesoria,
-x fvr ayuda una senora tiene una herida que no cierra,pending,reporte,trauma,,
-hola me pueden dar cita con el doctor,pending,cita_pedir,cita,cita,
-doctor quiero ponerme la vacuna de la gripa,normal,reporte,preventivo,,
-quiero ponerme la vacunna de la gripa desde ayer,normal,reporte,preventivo,,
-quiero ponerme la vacuna de la gripa desde hace una semana,normal,reporte,preventivo,,
-URG tengo convulsiones me pueden llamar,urgent,reporte,neurologico,llamada,
-un nino tiene diarrea y vomitto llamenme x favor,pending,reporte,digestivo,llamada,
-buenos días muchas gracias doctor,normal,agradecimiento,,,
-tengo convulsiones dese hace una semana,urgent,reporte,neurologico,,
-mi aubelo tiene una herida que no cierra tiene 66 anos manden a un doctor,pending,reporte,trauma,visita,66
-quiero vacunar a mi hija tieene 55 años,normal,reporte,preventivo,,55
-cancelen mi cita por favor,pending,cita_cancelar,cita,cancelar cita,
-quiero ponerme la vacunna de la gripa hace rato,normal,reporte,preventivo,,
-me duele mucho el esotmago tengo 73 anos,pending,reporte,digestivo,,73
-buenos días quiero ponerme la vacunna de la gripa,normal,reporte,preventivo,,
-hola quiero ponerme la vacuuna de la gripa hace rato tengo 38 anos necesito una ambulancia,normal,reporte,preventivo,traslado,38
-buenas tardes doctor mi esposa dice q ya no quiere vivir desde en la manana tiene 61 anos,urgent,reporte,crisis_emocional,,61
-doctor me duele la cabeza desde ayer tengo 24 años,pending,reporte,dolor,,24
-doctor tengo una herida q no cierra desde ayer,pending,reporte,trauma,,
-doctor atienden ninos,normal,info,informacion,informacion,
-"por favor manden una ambulancia, mi papa no respira",urgent,reporte,respiratorio,traslado,
-mi abuuela tienne diarreea y vómito,pending,reporte,digestivo,,
-buenas se me acabo la medicina,normal,medicamento,medicamento,medicamento,
-buenas tardes doctor a mi papa le duele la cabeza,pending,reporte,dolor,,
-hola quiero vacunar a mi hermana desde anoche,normal,reporte,preventivo,,
-URG por favor ayuda ya no quiero vivir neccesito una ambulancia,urgent,reporte,crisis_emocional,traslado,
-URG buenas mi abueelo se cayo de un techo y no se pudee movre hace rato,urgent,reporte,trauma,,
-mi abuelo tieene convulsiones hace rato,urgent,reporte,neurologico,,
-buenos días me duele la cabeza pueden venir a verlo,pending,reporte,dolor,visita,
-queiro ponerme la vcuna de la gripa tengo 71 anos,normal,reporte,preventivo,,71
-mi bebé de 5 meses tinee fiebre desde anoche,urgent,reporte,pediatrico,,0
-CITA CANCELEN MI CITA POR FVR,pending,cita_cancelar,cita,cancelar cita,
-mi hermana tiene una herida que no cieerra,pending,reporte,trauma,,
-docor cual es el horario de la clinicaaa,normal,info_horario,informacion,informacion,
-tengo diarrea y vómitto desde hace una semana q debo hacer,pending,reporte,digestivo,asesoria,
-me duele mucho el estomago desde hace una semaana,pending,reporte,digestivo,,
-por fvr ayuda un niño se cayó de un techo y no se puede mover tiene 22 años,urgent,reporte,trauma,,22
-un señor tiene una herida que no cierra desed ayer,pending,reporte,trauma,,
-sin fiebre ni vomito pido reeta de mi insulina,normal,medicamento,medicamento,medicamento,
-x favro ayuda a mi vecina le duele mucho el estómago desde hace una semana,pending,reporte,digestivo,,
-me duele la cabeza necesito una ambulancia,pending,reporte,dolor,traslado,
-hola tengo una herida q no cierrra,pending,reporte,trauma,,
-quieor vacunar a mi vecina desde en la mañana vengaan a mi casa,normal,reporte,preventivo,visita,
-me duele la cabeza desde en la mañana qué hago,pending,reporte,dolor,asesoria,
-me duele la cabeza desde en la manana tengo 41 anos,pending,reporte,dolor,,41
-tengo una herida que no cierra desde ayer vengan a mi casa,pending,reporte,trauma,visita,
-a mi mamá le duele mucho el estómaog desde anoche manden una ambulancia,pending,reporte,digestivo,traslado,
-buenas a mi hijo le duele mucho el estomaog,pending,reporte,digestivo,,
-me caí de un techo y no me puedo mover tengo 35 años lámenme x favor,urgent,reporte,trauma,llamada,35
-ya no quiero vivir tengo 58 años necesito una ambulancia,urgent,reporte,crisis_emocional,traslado,58
-a mi hija le duele mucho el estómago desde anoche,pending,reporte,digestivo,,
-ya no quiero viviir tenog 62 anos manden una ambulancia,urgent,reporte,crisis_emocional,traslado,62
-quiero vacunar a mi abuela desde ayer vengn a mi casa,normal,reporte,preventivo,visita,
-mucas gracias doctor,normal,agradecimiento,,,
-creo que a mi vecina le da un infarto,urgent,reporte,cardiaco,,
-QUIERO PONERME LA VACUNA DE LA GRIPA TENGO 70 ANOS,normal,reporte,preventivo,,70
-me pueden pasar la cita a otra horaaa,pending,cita_cambiar,cita,cambiar cita,
-buenas tardes doctor creo que a mi vecina le da un infarto desde hace una semana manden a un doctoor,urgent,reporte,cardiaco,visita,
-DOCTOR TOME VENENO X ERROR DSEDE ANOCHE,urgent,reporte,envenenamiento,,
-me cai de un tceho y no me pueod mover que le puedo dar,urgent,reporte,trauma,asesoria,
-hola cancelen mi cita por fvr,pending,cita_cancelar,cita,cancelar cita,
-mi bebé de 5 mess tiene fierbe desde anoche,urgent,reporte,pediatrico,,0
-buenas mi abuelo dice que ya no quiere vivir hace rato,urgent,reporte,crisis_emocional,,
-URG tengo convulsionse tengo 32 anos,urgent,reporte,neurologico,,32
-URG por fvr ayda tome veneno x errro,urgent,reporte,envenenamiento,,
-a mi vecino le duele mucho el estomao llamen al doctor,pending,reporte,digestivo,llamada,
-buenas tardes doctoor tengo convulsiones q hago,urgent,reporte,neurologico,asesoria,
-quiero vacuanr a mi hijaaa,normal,reporte,preventivo,,
-x fvr ayda mi mama dice q ya no quiere vivir desed anoche,urgent,reporte,crisis_emocional,,
-doctor creo que me da un infarto desde hace una semaan llamen al doctor,urgent,reporte,cardiaco,llamada,
-atienden ninos,normal,info,informacion,informacion,
-mi abuela tiene una herida q no cierra hace rato tiene 35 anos q le puedo darrr,pending,reporte,trauma,asesoria,35
-quiero vacunar a mi abuea,normal,reporte,preventivo,,
-mi esposa tiene convulsiones desde hace una semana llamenme por fvr,urgent,reporte,neurologico,llamada,
-mi papá tomó veneno por error vengan a mi casa,urgent,reporte,envenenamiento,visita,
-me pueeden dar cita con el doctor,pending,cita_pedir,cita,cita,
-me cai de un techo y no me puedo mover desde hace 3 dias tengo 80 anos manden a un doctor,urgent,reporte,trauma,visita,80
-tome veneno por error desde anoche llamen al doctor,urgent,reporte,envenenamiento,llamada,
-creo q a mi vecina le da un infarto hay forma de llevarlo al hosital,urgent,reporte,cardiaco,traslado,
-URG creo q a una senora le da un infarto tinee 90 anos,urgent,reporte,cardiaco,,90
-quiero vacunar a un nino dede hace una semana,normal,reporte,preventivo,,
-quieero ponerme la vacuna de la gripa tengo 84 años me pueden llamar,normal,reporte,preventivo,llamada,84
-BUENOS DÍAS TOMÉ VENENO POR ERROR PUEDEN VENIR A VERLO,urgent,reporte,envenenamiento,visita,
-"sin fiebre ni vómito, pido recta de mi insuina",normal,medicamento,medicamento,medicamento,
-mi papa tiene diarrea y vomito tiene 79 anos,pending,reporte,digestivo,,79
-CITA doctor cancelen mi cita por fvr,pending,cita_cancelar,cita,cancelar cita,
-muchas gacias doctor,normal,agradecimiento,,,
-creo que a mi hermana le da un infarto tiene 72 años,urgent,reporte,cardiaco,,72
-mi hermana dice q ya no quiere vivir tiene 62 años qué le puedo dar,urgent,reporte,crisis_emocional,asesoria,62
-me deule la cabeza hace rato necesito una ambulancia,pending,reporte,dolor,traslado,
-mi hija dice que ya no quiere vviir hace rato tiene 20 años q debo hacer,urgent,reporte,crisis_emocional,asesoria,20
-me duele la cabezza desde anohce teno 90 años,pending,reporte,dolor,,90
-buenas creo q me da un infarto tengo 80 años,urgent,reporte,cardiaco,,80
-a mi hijo le duele la cabza desde anoche,pending,reporte,dolor,,
-me duele la cabeaz desde en la manana vengan a mi casa,pending,reporte,dolor,visita,
-por favor ayuda tengo diarrea y vómmito desde anohce,pending,reporte,digestivo,,
-URG tome veeno por error tengo 64 anos,urgent,reporte,envenenamiento,,64
-mi vecina tiene una herida q no cierra desde hace una semana,pending,reporte,trauma,,
-qiuero ponerme la vacua de la gripa desde anocheee,normal,reporte,preventivo,,
-tengo una herida que no cierra,pending,reporte,trauma,,
-doctor me duele la cabeza tengo 41 años,pending,reporte,dolor,,41
-muchas graicas doctor,normal,agradecimiento,,,
-tengo una herida q no cierra desde hace una semana hay forma de llevarlo al hospital,pending,reporte,trauma,traslado,
-bueas tardes doctor atienden niños,normal,info,informacion,informacion,
-buenos días quiero vacunar a mi mamá desde hace una semaana,normal,reporte,preventivo,,
-x favor ayyuda me duele mucho el estomago hace rato tengo 47 anos,pending,reporte,digestivo,,47
-benas quiero vacunar a mi abuelo dedse ayer tiene 17 anos,normal,reporte,preventivo,,17
-TENGO DIARREA Y VÓMITO DESDE HACE UNA SEMANA VENGAN A MI CASA,pending,reporte,digestivo,visita,
-cancelen mi cita x fvrrr,pending,cita_cancelar,cita,cancelar cita,
-por fvr ayuda quiero vacunar a mi hermana,normal,reporte,preventivo,,
-mi esposo dice que ya no quiere vivir,urgent,reporte,crisis_emocional,,
-buenas me caí de un techo y no me puedo mover tengo 66 años,urgent,reporte,trauma,,66
-URG MI VECINO TIENE CONVULSIONES TIENE 50 AÑOS,urgent,reporte,neurologico,,50
-se me acabo la mediccina,normal,medicamento,medicamento,medicamento,
-doctor me caí de un techo y no me puedo mover desde anoche maden a un doctorrr,urgent,reporte,trauma,visita,
-quiero ponerme la vacuna de la gripa desde ayerrr,normal,reporte,preventivo,,
-buenas mi papa tiene diarrea y vommito,pending,reporte,digestivo,,
-sin fiebre ni vomito pido recetta de mi insulna,normal,medicamento,medicamento,medicamento,
-me duele mucho el estomago,pending,reporte,digestivo,,
-tengo diarrea y vomito q hago,pending,reporte,digestivo,asesoria,
-mi mamá se cayó de un techo y no se puede mover,urgent,reporte,trauma,,
-mi esposo tomó veneno por error desde anoche necesito una ambuancia,urgent,reporte,envenenamiento,traslado,
-TEGO UNA HERIDA QUE NO CIERRA DESDE ANOCHE NECESITO UNA AMBULANCIA,pending,reporte,trauma,traslado,
-buenas tardes doctor mi hermano tiene diarrea y vomito tiene 27 anos,pending,reporte,digestivo,,27
-URG buenos dias tome veneno por error hace rato tegno 86 anos que hago,urgent,reporte,envenenamiento,asesoria,86
-tengo diarrea y vomito tengo 20 anos,pending,reporte,digestivo,,20
-me cai de un techo y no me puedo mover llamen al doctor,urgent,reporte,trauma,llamada,
-URG una senora dice q ya no quiere vivir desde en la manana tiene 14 anosss,urgent,reporte,crisis_emocional,,14
-a una senora le duele la cabeza desde anoche tiene 90 anos q debo hacer,pending,reporte,dolor,asesoria,90
-un niño tiene diarrea y vómito,pending,reporte,digestivo,,
-hola mensaje de prueba,pending,desconocido,sin_clasificar,,
-me duele mucho el estómago desde en la mañana manden a un doctor,pending,reporte,digestivo,visita,
-un nino tiene una herrida q no cierra,pending,reporte,trauma,,
-A UNA SEÑORA LE DEULE MUCHO EL ESTÓMAGO DESDE HACE 3 DÍAS TIENE 24 AÑOS,pending,reporte,digestivo,,24
-buenos dias tome veneno por error,urgent,reporte,envenenamiento,,
-hola me duele la cabeza desde anoche tengo 26 anos q le puedo dar,pending,reporte,dolor,asesoria,26
-buenas tardes doctor cncelen mi cita x favor,pending,cita_cancelar,cita,cancelar cita,
-URG mi vecina dice q ya no quiere vvir q hago,urgent,reporte,crisis_emocional,asesoria,
-mi hermana tomó veneno x error tiene 72 años qué hago,urgent,reporte,envenenamiento,asesoria,72
-buenas tardes docctor se me acabo la medicina,normal,medicamento,medicamento,medicamento,
-tengo diarrea y vómito deesde anoche necesito una ambulancia,pending,reporte,digestivo,traslado,
-por fvr ayuda hola,normal,saludo,,,
-mi abuela tiene diarreea y vomito hay forma de llevarlo al hospitalll,pending,reporte,digestivo,traslado,
-buenas trdes doctor me duele mucho el estomago tengo 64 anos necesito una ammbulancia,pending,reporte,digestivo,traslado,64
-tengo una herida q no cierra,pending,reporte,trauma,,
-SE ME ACAO LA MEDICINAAA,normal,medicamento,medicamento,medicamento,
-buenas tardes docctor cancelen mi cita por fvr,pending,cita_cancelar,cita,cancelar cita,
-hola cancelen mi cita por favor,pending,cita_cancelar,cita,cancelar cita,
-creo que a mi vecino le da un infarto desde ayer tiene 54 anos llamenme por favor,urgent,reporte,cardiaco,llamada,54
-URG mi vecino tiene convulsiones manden una ambulancia,urgent,reporte,neurologico,traslado,
-ya no quiero vivir desde ayer qué hago,urgent,reporte,crisis_emocional,asesoria,
-tengo diarrea y vomito vengan a mi casa,pending,reporte,digestivo,visita,
-hola ya no quiero vivir me pueden llamar,urgent,reporte,crisis_emocional,llamada,
-buens dias mi hijo tiene diarrea y vomito hay forrma de llevarlo al hospital,pending,reporte,digestivo,traslado,
-por faovr ayuda me duele mucho el estómago hace rato,pending,reporte,digestivo,,
-buenas tardes doctor a mi esposa le duele mucho el estómgao desde anoche tiene 64 años,pending,reporte,digestivo,,64
-buenas me pueden dar cita con el doctor,pending,cita_pedir,cita,cita,
-hola quiero vacunar a mi mama,normal,reporte,preventivo,,
-SIN FIEBRE NI VOMITO PIDO RECETA DE MI INSULINA,normal,medicamento,medicamento,medicamento,
-quiero vacunar a mi papá llamen al doctor,normal,reporte,preventivo,llamada,
-buenas quiero vacunar a mi espsa,normal,reporte,preventivo,,
-tengo una herida q no cierra tengo 88 anos,pending,reporte,trauma,,88
-A UNA SENORA LE DUELE LA CABEZA DESSDE EN LA MANANA,pending,reporte,dolor,,
-URG mi vecino dice que ya no quiere vviir desde hace una semana hay forma de llevarlo al hospital,urgent,reporte,crisis_emocional,traslado,
-URG doctor ya no quiero vivir qué le puedo darrr,urgent,reporte,crisis_emocional,asesoria,
-me duele mucho el estomago tengo 72 anos necesito una ambulancia,pending,reporte,digestivo,traslado,72
-creo que a un nino le da un infarto que hago,urgent,reporte,cardiaco,asesoria,
-quiero vacunar a mi vecino vengan a mi casa,normal,reporte,preventivo,visita,
-creo que a mi hija le da un infarto dessde en la manana tiene 51 anos,urgent,reporte,cardiaco,,51
-URG buenos dias tengo convulsiones que le puedo dar,urgent,reporte,neurologico,asesoria,
-mi papá tomó veneno x error,urgent,reporte,envenenamiento,,
-buenas quiero pnerme la vacuna de la gripa desde hace 3 dias llamenme por fvr,normal,reporte,preventivo,llamada,
-doctor me cai de un techo y no me puedo mover,urgent,reporte,trauma,,
-quiero vacunar a mi esposo desde hace 3 dias pueden venir a verlo,normal,reporte,preventivo,visita,
-me dule la cabeza,pending,reporte,dolor,,
-CITA hola cancelen mi cita por favor,pending,cita_cancelar,cita,cancelar cita,
-A MI ESPOSO LE DELE MUHO EL ESTÓMAGO,pending,reporte,digestivo,,
-a mi esposo le duele la cabeza desed hace 3 dias,pending,reporte,dolor,,
-me caí de un techo y no me puedo mover,urgent,reporte,trauma,,
-me duele mucho el estomago tengo 63 anos,pending,reporte,digestivo,,63
-a un nino le duee la cabeza deesde anoche q le puedo dar,pending,reporte,dolor,asesoria,
-por fvr ayuda quiero vacunar a mi vecina,normal,reporte,preventivo,,
-buenos días mensaje de prueba,pending,desconocido,sin_clasificar,,
-URG un nino dice que ya no quiere vivir tiene 26 anos,urgent,reporte,crisis_emocional,,26
-CITA doctor me pueden dar cita con el doctor,pending,cita_pedir,cita,cita,
-mi hermano tiene una herida q no cierra hace rato,pending,reporte,trauma,,
-buuenos dias me pueden dar cita con el doctor,pending,cita_pedir,cita,cita,
-tengo una herida que no cierra tengo 85 anos que le puedo darrr,pending,reporte,trauma,asesoria,85
-mi papá se cayó de un techo y no se puede mover tiene 26 años,urgent,reporte,trauma,,26
-buenas tardes doctor tengo diarrea y vómito tengo 40 años q debo hacer,pending,reporte,digestivo,asesoria,40
-buenas tengo diarrea y vomito desde hace una semana llamen al doctor,pending,reporte,digestivo,llamada,
-mi abuela tiene convulsionesss,urgent,reporte,neurologico,,
-por fvr ayuda quiero ponerme la vacuna de la gripa tego 83 anos,normal,reporte,preventivo,,83
-hola mi esposo se cayo de un techo y no se puede mover hace rato,urgent,reporte,trauma,,
-tomé veneno por error hace rato tenngo 66 años,urgent,reporte,envenenamiento,,66
-quiero ponerme la vacuna de la gripa tengo 66 anos,normal,reporte,preventivo,,66
-queiro ponerme la vacuna de la gripa deesde hace 3 dias,normal,reporte,preventivo,,
-creo q a mi hija le da un infarto,urgent,reporte,cardiaco,,
-quiero vacunar a mi vecina,normal,reporte,preventivo,,
-buenos dias a un nino le duele mucho el estomago desde hace 3 dias,pending,reporte,digestivo,,
-buenas tardes doctor me dueele la cabeza,pending,reporte,dolor,,
-URG un nino dice que ya no quiere vivir desde ayer,urgent,reporte,crisis_emocional,,
-x fvr ayuda mi hermano tiene una herida que no cierra manden a un doctor,pending,reporte,trauma,visita,
-doctor me caí de un techo y no me puedo mover,urgent,reporte,trauma,,
-hola me duele mucho el estómago,pending,reporte,digestivo,,
-mi mama dice que ya no quiere vivir hace rato tienne 53 anos,urgent,reporte,crisis_emocional,,53
-mi hermano tiene una herida que no cierra tiene 13 anos q debo hacer,pending,reporte,trauma,asesoria,13
-a mi vecino le duele la cabeza tiene 13 anos,pending,reporte,dolor,,13
-buenas creo que me da un infarto dede hace 3 días tengo 84 años,urgent,reporte,cardiaco,,84
-buennos dias quiero vaucnar a mi papa desde hace una semana,normal,reporte,preventivo,,
-por fvr ayuad a mi vecnia le duele mucho el estomago,pending,reporte,digestivo,,
-buenas tardes doctor me duele la cabeza,pending,reporte,dolor,,
-buenas tarrdes doctor quiero vacunar a mi vecina tiene 64 años,normal,reporte,preventivo,,64
-quiero vacunar a mi vcino,normal,reporte,preventivo,,
-buenas trdes doctor creo que me da un infarto tengo 69 años,urgent,reporte,cardiaco,,69
-mi mamá tiee una herida que no cierra desde hace una semana,pending,reporte,trauma,,
-ya no quiero vivir desde ayer hay foma de llevarlo al hospital,urgent,reporte,crisis_emocional,traslado,
-hola tomé veneno por error tengo 58 años,urgent,reporte,envenenamiento,,58
-buenas a mi hija le deule la cabeza,pending,reporte,dolor,,
-quiero ponerme la vacuna de la gripa desde hace 3 dias,normal,reporte,preventivo,,
-hola mi abuela tiene una herida que no cierra hace rato tiene 69 anos,pending,reporte,trauma,,69
-por favor ayuda me pueden pasar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
-por favor ayuda mensaje de prueba,pending,desconocido,sin_clasificar,,
-muchas gracias doctorrr,normal,agradecimiento,,,
-hola hola,normal,saludo,,,
-a mi abuea le duele la cabeza tiene 46 años,pending,reporte,dolor,,46
-quiero ponerme la vacna de la gripa desde ayer tengo 87 años,normal,reporte,preventivo,,87
-me duele mucho el estómago,pending,reporte,digestivo,,
-URG un nino dice que ya no quiere vivir desed en la manana q hago,urgent,reporte,crisis_emocional,asesoria,
-me pueden dar cita con el docor,pending,cita_pedir,cita,cita,
-a un señor le duele mucho el estómago tiene 23 años me pueden llamar,pending,reporte,digestivo,llamada,23
-un senor tomo venno x erorr tiene 60 anos,urgent,reporte,envenenamiento,,60
-caneclen mi cita x favor,pending,cita_cancelar,cita,cancelar cita,
-buenas tardes doctor mi papá dice que ya no quiere vivir vengan a mi casa,urgent,reporte,crisis_emocional,visita,
-a mi abuela le duele la cabeza q le puedo dar,pending,reporte,dolor,asesoria,
-buenas tardes doctor creo q me da un infarto tengo 31 años pueden venir a verlo,urgent,reporte,cardiaco,visita,31
-URG buenos días me caí de un teccho y no me puedo mover,urgent,reporte,trauma,,
-quieo ponerme la vacuna de la gripa q le puedo dar,normal,reporte,preventivo,asesoria,
-hola me pueden paasr la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
-UN SENOR TIENE DIARREA Y VOMITO TIEEN 25 ANOS Q LE PUEDO DAR,pending,reporte,digestivo,asesoria,25
-QUIERO PONERME LA VACUNA DE LA GRIPA MANDEN UNA AMBULANCIA,normal,reporte,preventivo,traslado,
-URG tome veneno x error desde ayer,urgent,reporte,envenenamiento,,
-URG buenos días creo que a mi mamá le da un infarto,urgent,reporte,cardiaco,,
-atienden nios,normal,info,informacion,informacion,
-mi hermana dice q ya no quire vivir,urgent,reporte,crisis_emocional,,
-mi abuela tiene una herida que no cierra me pueden llamar,pending,reporte,trauma,llamada,
-creo q a mi papá le da un infarto,urgent,reporte,cardiaco,,
-atienden ninso,normal,info,informacion,informacion,
-a mi abuela le duele mucho el estomago tiene 36 anos,pending,reporte,digestivo,,36
-a mi hija le duele mucho el estomago,pending,reporte,digestivo,,
-un nino se cayo de un techo y no se puede mover,urgent,reporte,trauma,,
-quiero ponerme la vacuna de la gripa tengo 85 años,normal,reporte,preventivo,,85
-ayuda por favr,pending,desconocido,ayuda,,
-mi vecino tiene una heerida que no cierra tiene 67 años llamen al doctor,pending,reporte,trauma,llamada,67
-x favvor ayuda a mi hija le duele la cabeza dese ayer tiene 54 anos manden a un doctor,pending,reporte,dolor,visita,54
-BUENAS MI HIJO TIENE DIARREA Y VOMITTO TIENE 53 ANOS,pending,reporte,digestivo,,53
-A UNA SENOORA LE DUELE MUCHO EL ESTOMAGO,pending,reporte,digestivo,,
-mi abuela tiene una herida que no cierra manden a un doctor,pending,reporte,trauma,visita,
-tomé veneno por error desde hace una semaa tengo 19 años,urgent,reporte,envenenamiento,,19
-mi esposa tiene una herda que no cierra,pending,reporte,trauma,,
-me caí de un techo y no me puedo mover tengo 69 años vengan a mi casa,urgent,reporte,trauma,visita,69
-hola a un nino le duele la cabeza desde hace una smana,pending,reporte,dolor,,
-ya no quiero vivir necesito una ambulancia,urgent,reporte,crisis_emocional,traslado,
-MI ESPOSO TIENE UNA HERIDA QUE NO CIERRA VENAN A MI CASA,pending,reporte,trauma,visita,
-me duele la cabeza tengo 30 anos,pending,reporte,dolor,,30
-buenas quiero ponerme la vaccuna de la gripa,normal,reporte,preventivo,,
-CITA cancelen mi cita x favor,pending,cita_cancelar,cita,cancelar cita,
-URG creo q me da un infarto,urgent,reporte,cardiaco,,
-a mi esposo le deule muho el estomago que le puedo darrr,pending,reporte,digestivo,asesoria,
-me duele la cabeza tengo 37 anosss,pending,reporte,dolor,,37
-tengo convulsiones tengo 78 años,urgent,reporte,neurologico,,78
-mi bebé de 5 meses tiene fiebre dede anohe,urgent,reporte,pediatrico,,0
-bueans tadres dotcor tengo diarrea y vomito,pending,reporte,digestivo,,
-tengo convulsiones vegnan a mi casa,urgent,reporte,neurologico,visita,
-BUENAS MENSAJE DE PRUBA,pending,desconocido,sin_clasificar,,
-buenos dias me duele mucho el estomago,pending,reporte,digestivo,,
-mi vecina se cayó de un techo y no se puede mover desde hace 3 días,urgent,reporte,trauma,,
-un nino tiene diarrea y vomito tiene 33 anos pueden venir a verlo,pending,reporte,digestivo,visita,33
-MI PAPA TIENE CONVULSIONES HACE RATO TIENE 47 ANOS,urgent,reporte,neurologico,,47
-un seonr dice que ya no quiere vivir desde hace 3 dias tinee 65 anos,urgent,reporte,crisis_emocional,,65
-TOME VENENO X ERROR Q HAGO,urgent,reporte,envenenamiento,asesoria,
-URG creo q a un senor le da un infarto,urgent,reporte,cardiaco,,
-quiro vacunar a mi vecio desde hace 3 dias,normal,reporte,preventivo,,
-buenas tengo una herida que no cierar desde en la manana,pending,reporte,trauma,,
-mi abuela se cayo de un techo y no se puede mover tiene 31 anos q hago,urgent,reporte,trauma,asesoria,31
-muchas grcias doctor,normal,agradecimiento,,,
-mi bebe de 5 meses tine fiebre desde anoche,urgent,reporte,pediatrico,,0
-me pueden dar cita con el docttor,pending,cita_pedir,cita,cita,
-URG buenos dias ya no quiero vvir desde ayerrr,urgent,reporte,crisis_emocional,,
-URG buenos dias tengo convulsiones desde ayer tengo 50 anos llamen al dotcor,urgent,reporte,neurologico,llamada,50
-mi hijo tiene una herida que no cirera tiene 14 anos,pending,reporte,trauma,,14
-a mi hermnaa le duele mucho el estomago desde hace una semana tiene 12 anos,pending,reporte,digestivo,,12
-tenggo diarrea y vómito tengo 31 años qué debo hacer,pending,reporte,digestivo,asesoria,31
-creo que me da un ifarto desde anoche,urgent,reporte,cardiaco,,
-un sennor tienne una herida q no cierra desde en la manana vengan a mi casa,pending,reporte,trauma,visita,
-ME DUELE MUCO EL ESTÓMAGO,pending,reporte,digestivo,,
-un senor tiene diarrea y vomito hace rato que hago,pending,reporte,digestivo,asesoria,
-a mi esposo le duele la cabezaaa,pending,reporte,dolor,,
-BUENAS TARDES DOCTOR TOMÉ VENENO POR ERROR DESDE ANOCHE TENGO 72 AÑOS ME PUEDEN LLAMARRR,urgent,reporte,envenenamiento,llamada,72
-mi hermano tiene diarrea y vómito hace rato tiene 70 años llámenme x favor,pending,reporte,digestivo,llamada,70
-quiero ponerme la vacuna de la grripa desde anoche que debo hacer,normal,reporte,preventivo,asesoria,
+a mi hija le duele mucho el cuello hace como una hora (86 anos),pending,reporte,dolor,,86
+a una amiga no le entar el aire,urgent,reporte,respiratorio,,
+CITA perdón la molestia no podré asistir a mi cita,pending,cita_cancelar,cita,cancelar cita,
+me mordio una serpiente de cascabel manden a un doctorrr,urgent,reporte,envenenamiento,visita,
+tengo una herida que no cierra tengo 45 años q hago,pending,reporte,trauma,asesoria,45
+mi yerno tiene el azúcar baja y le tiemmblan las manos qué hago,pending,reporte,cronico,asesoria,
+BUEN DÍA ATIENDEN EMBARAZADAS,normal,info,informacion,informacion,
+mi vecino tiene el azucar baja y le tiemblan las manos que le pueod dar,pending,reporte,cronico,asesoria,
+perdón la molestia no podré asistir a mi cita,pending,cita_cancelar,cita,cancelar cita,
+ME CAI DE UNA ESCAALERA Y NO ME PUEDO MOVER DESDE HACE DOS DIAS HABLENME PORFA,urgent,reporte,trauma,llamada,
+buenas noches a mi suegro le late el corazón muy rápido y le duele el pecho,urgent,reporte,cardiaco,,
+donde esta el consultorio,normal,info,informacion,informacion,
+me late el coazón muy rápido y me duele el peho tengo 81,urgent,reporte,cardiaco,,81
+necesito más mi rceta,normal,medicamento,medicamento,medicamento,
+me late el corazón muy rápido y me duele el pecho desde ayer necesitamos traslado al hospitalll,urgent,reporte,cardiaco,traslado,
+URG buenas noches estoy embarazada y estoy sangrano (50 anos) q me puedo tomar,urgent,reporte,embarazo,asesoria,50
+mi suegra se trago cloro,urgent,reporte,envenenamiento,,
+mi primo tiene una heriida con pusdesde anoche,pending,reporte,infeccion,,
+a mi hermana le dioun ataque y se cayo temblando desde el domingo tiene 77 anos,urgent,reporte,neurologico,,77
+buenos días mi nieeta queire información de planificación familiar desde esta mdrugada,normal,reporte,preventivo,,
+le mordó un pero a mi hermano desde anoche tiene 50 años qué debo hacer,pending,reporte,envenenamiento,asesoria,50
+mi primo tiene escalofrios y se siente caaliente desde hace 3 diasss,pending,reporte,fiebre,,
+URG mi abuela se trago cloro desde hace dos dias (71 anos),urgent,reporte,envenenamiento,,71
+mi vecino se quemo la mano con la estufa como lo atiendo,pending,reporte,trauma,asesoria,
+a mi suegro le duele la cintura tiene 30 anos,pending,reporte,dolor,,30
+URG estoy embarazada y estoy sangrando desde ayer,urgent,reporte,embarazo,,
+tengo escalofrios y me siento claiente tengo 34,pending,reporte,fiebre,,34
+mi hijo tine un resfriado hace como una hora,normal,reporte,respiratorio_leve,,
+"mi hijo no tiene fiebre ni tos, solo quiero su vaucna",normal,reporte,preventivo,,
+quiero un control de mi azucar desde en la manana que hago,normal,reporte,cronico,asesoria,
+URG siento que me ahogo desde esta madrugada,urgent,reporte,respiratorio,,
+mi papa dice que quiere morirseee,urgent,reporte,crisis_emocional,,
+perdon la molestia mi prima esta embarazada y tiene nauseas como lo llevamos al hosppitalll,pending,reporte,embarazo,traslado,
+a mi nuera le late el corazón muy rápido y le duele el pecho manden a un dr,urgent,reporte,cardiaco,visita,
+número equivocado,pending,desconocido,sin_clasificar,,
+le dieron un balazo a mi yerno (48 años) mannden a un doctor,urgent,reporte,trauma,visita,48
+buenas mi nuera tiene una herida con pus,pending,reporte,infeccion,,
+buenos dias prueba,pending,desconocido,sin_clasificar,,
+necesito cambiarmi consuultaaa,pending,cita_cambiar,cita,cambiar cita,
+necesito surtir el medicamento de la presión,normal,medicamento,medicamento,medicamento,
+dra a mi compadre le late el corazón muy rápdo y le duele el pecho q le puedo dar,urgent,reporte,cardiaco,asesoria,
+me mordó un perro tengo 89 años,pending,reporte,envenenamiento,,89
+CITA hola buenasnecesito camibar mi consulta,pending,cita_cambiar,cita,cambiar cita,
+buen dia necesito surtir el medicamento de la presion,normal,medicamento,medicamento,medicamento,
+mi prima esta embarazada y tiene nauseas desde en la manana,pending,reporte,embarazo,,
+un companero se trago gasolina tiene 18 anos,urgent,reporte,envenenamiento,,18
+no podré asisitr a mi cita,pending,cita_cancelar,cita,cancelar cita,
+doctora mi hijo dice q quiere morirse me pueden marcar,urgent,reporte,crisis_emocional,llamada,
+me dieron un balazo desde el domingooo,urgent,reporte,trauma,,
+tengo un resfriado hace como una hora hay forma de llevarlo al hospial,normal,reporte,respiratorio_leve,traslado,
+MI ABUELA ESTÁ EMBARAZADA Y ESTÁ SANGRANDO DE 19 AÑOS,urgent,reporte,embarazo,,19
+perdón la molestia quiero un contrl de mi azúcar,normal,reporte,cronico,,
+pueden mover la cita de mañana,pending,cita_cambiar,cita,cambiar cita,
+una sennora no puede mover el brazo ni lapierna de un lado (24 anos))),urgent,reporte,neurologico,,24
+MI TIO TIENE EL AZUCAR BAJA Y LE TIEMBLAN LAS MANOS HACE RATO TIENE 84 ANOS,pending,reporte,cronico,,84
+mi vecina tiene una herida que no cierra,pending,reporte,trauma,,
+quiero un control de mi azúcar desed esta madrugada,normal,reporte,cronico,,
+CITA quieero cacelar mi turno,pending,cita_cancelar,cita,cancelar cita,
+necesito otra hora para mi consulta,pending,cita_cambiar,cita,cambiar cita,
+a mi nieto le late el corazon muy rapido y le duee el pecho,urgent,reporte,cardiaco,,
+me siento mareao hace rato (84 anos) pueden venir a verlo,pending,reporte,mareo,visita,84
+buenas tarddes quiero un control de mi azucar me pueden llamar,normal,reporte,cronico,llamada,
+quiero cancelar mi turno,pending,cita_cancelar,cita,cancelar cita,
+buenos días tengo el azúcar baja y me tiemblan las manos desde ayer (57 añoos) qué hago,pending,reporte,cronico,asesoria,57
+le mordio una serpiete de cascabel a un nino,urgent,reporte,envenenamiento,,
+buenas nocches a mi hijo le sangra la nariz desde ancohe llamen al doctor,pending,reporte,sangrado,llamada,
+dra tnego escalofrios y me siento caliente (24 anos),pending,reporte,fiebre,,24
+quiero mi cita pa otro dia,pending,cita_cambiar,cita,cambiar cita,
+mi recien nacido tiene fierbe llaemnme por fvrrr,urgent,reporte,pediatrico,llamada,
+doctora mi esposo se cayo de una escalera y no se puede mover hace rato,urgent,reporte,trauma,,
+no tengo dificultad para respirar solo tos,normal,reporte,respiratorio_leve,,
+quisiera cita con el docttor,pending,cita_pedir,cita,cita,
+me mordio un perro desde el domingo pueden venir a verlo,pending,reporte,envenenamiento,visita,
+siento q me ahogo tengo 72,urgent,reporte,respiratorio,,72
+mi prima dice que quiee morirse desde el domingo,urgent,reporte,crisis_emocional,,
+estoy embarazada y estoy sangrando desde ayer tengo 41,urgent,reporte,embarazo,,41
+a mi suegra le late el corazon muy rapido y le duele el pecho hace rato,urgent,reporte,cardiaco,,
+tengo el azcar baja y me tiemblan las manosss,pending,reporte,cronico,,
+dra mi hija esta embarazada y tiene nauseas que debo haccer,pending,reporte,embarazo,asesoria,
+MI HERMANA PERDIÓMUCHA SANGRE (53 AÑOS),urgent,reporte,sangrado,,53
+BUENAS TARDES ME SANGRA LA NARIZ HACE RATO TENGO 34 AÑOS,pending,reporte,sangrado,,34
+HOLA MI ABUELA TIENE ESCALOFRIOS Y SE SIENTE CALIENTE LLAMEN AL DR,pending,reporte,fiebre,llamada,
+doctor numero equivcoado,pending,desconocido,sin_clasificar,,
+quiero informacion de planificacion familiar,normal,reporte,preventivo,,
+me late el coorazon muy rapido y me duele el pecho,urgent,reporte,cardiaco,,
+TENGO UNA HERIDA CON PUS ME PUEDN MARCAR,pending,reporte,infeccion,llamada,
+numero equivocadooo,pending,desconocido,sin_clasificar,,
+doctor a mi suegra le late el corazón muy rápido y le duele el peccho desde ayer,urgent,reporte,cardiaco,,
+URG buenas tardes esoty embarazada y estoy sangrando,urgent,reporte,embarazo,,
+URG A MI SUEGRO LE DIO UN ATAQUE Y SE CAYÓ TEMBLANDO DESDE ESTA MADRUGADA TIENE 74 AÑOS QUÉ LE PUEDO DAR,urgent,reporte,neurologico,asesoria,74
+me mordio un perro,pending,reporte,envenenamiento,,
+quiero un control del azúcar de mi prima,normal,reporte,cronico,,
+mi recién nacido tiene fiebre,urgent,reporte,pediatrico,,
+buenas cuánto cuesta la consullta,normal,info,informacion,informacion,
+bueans tardes un senor se siente marado (62 anoss) que le pudeo dar,pending,reporte,mareo,asesoria,62
+URG ola mi hermano se trago clorooo,urgent,reporte,envenenamiento,,
+cuál es el coto de una vacuna,normal,info,informacion,informacion,
+ganaste un premiio,pending,desconocido,sin_clasificar,,
+URG sieto que me ahoog desde en la manana llamen al doctor,urgent,reporte,respiratorio,llamada,
+disculppe quiero anular mi cita,pending,cita_cancelar,cita,cancelar cita,
+perdón la moestia mi nuera tiene escalofríos y se siente calinte desde el domingo,pending,reporte,fiebre,,
+TENGO ESCALOFRÍOS Y ME SIENTO CALIENTE DESDE ESTA MADRUGADA MANDEN A UN DOCTOR,pending,reporte,fiebre,visita,
+una amiga tiene un resfriado,normal,reporte,respiratorio_leve,,
+URG NO ME ENTRA EL AIRE DESDE EL DOMINGO TENGO 65 AÑOS,urgent,reporte,respiratorio,,65
+me siento mareado desde hace 3 dias tengo 81 anos,pending,reporte,mareo,,81
+necesito cambiar mi consultaaa,pending,cita_cambiar,cita,cambiar cita,
+URG quiero moorirme (34 años),urgent,reporte,crisis_emocional,,34
+mi abuelo quiere informacion de planificacion familiar de 22 anos,normal,reporte,preventivo,,22
+mi vecino quiere informacin de planificacion familiar,normal,reporte,preventivo,,
+CITA quiero anular mi cita,pending,cita_cancelar,cita,cancelar cita,
+mi tía está embarrazada y tieen náuseas tiene 90 años,pending,reporte,embarazo,,90
+se me acabo las pastillas dela diabetes,normal,medicamento,medicamento,medicamento,
+quiero morirme desed el domingo,urgent,reporte,crisis_emocional,,
+a mi suegro le late el corazon muy rapido y le duele el pecho que hago,urgent,reporte,cardiaco,asesoria,
+hola buenas quiero morirme tengo 48 años necesito una ambulancia,urgent,reporte,crisis_emocional,traslado,48
+neceito una consulta,pending,cita_pedir,cita,cita,
+CITA buen dia necesito cancelar la cita de manana,pending,cita_cancelar,cita,cancelar cita,
+pueba,pending,desconocido,sin_clasificar,,
+hola buenas mi recién ncaido tieen fiebre desde hace una semanaaa,urgent,reporte,pediatrico,,
+me sanngra la nraiz tengo 65 vengan a mi casa,pending,reporte,sangrado,visita,65
+URG me caí de una barda y me golpeé la cabeza necesito una ambulancia,urgent,reporte,trauma,traslado,
+el dolor de pecho ya se me quito solo quiero una revision,pending,reporte,cardiaco,,
+a qué hora abren,normal,info_horario,informacion,informacion,
+URG siento q me ahogo,urgent,reporte,respiratorio,,
+a mi nuera le duele la mano hace como una hora,pending,reporte,dolor,,
+CITA me surgio algo y no puedo ir a mi cita,pending,cita_cancelar,cita,cancelar cita,
+buen día mi prima se tragó clooro de 77 años,urgent,reporte,envenenamiento,,77
+me late el corazon muy rapido y me duele el pecho deesde el domingo,urgent,reporte,cardiaco,,
+buenos dias entendido,normal,agradecimiento,,,
+doctora tengo una herida con pus desde anoche puede venir aguien a la casa,pending,reporte,infeccion,visita,
+perdon la moletsia me cai de una barda y me golpee la cabeza tengo 68 anos,urgent,reporte,trauma,,68
+a mi prima le duele el hombro hace como una hora que le puedo dar,pending,reporte,dolor,asesoria,
+me duele mucho la panza,pending,reporte,digestivo,,
+a mi suegro le duele mucho la panaz,pending,reporte,digestivo,,
+abern los domingso,normal,info_horario,informacion,informacion,
+CUÁNTO CUESTA LA CONSULTA,normal,info,informacion,informacion,
+perdon la molestia mi hija dice q quiere morirse puede venir alguien a la casa,urgent,reporte,crisis_emocional,visita,
+tengo una herida con pus desde hace una semana,pending,reporte,infeccion,,
+un senor tiene una heridda con pus de 32 anos,pending,reporte,infeccion,,32
+quiro un control del azúcar de mi nieto,normal,reporte,cronico,,
+URG beunas tardes mi yerno dice que quiere morirse hace como una hora como lo atiendo,urgent,reporte,crisis_emocional,asesoria,
+me sangra la nairz manden una ambulancia,pending,reporte,sangrado,traslado,
+el bebe tine tos y no tine fiiebre,pending,reporte,respiratorio_leve,,
+mi hija se dio un golpe en la rodilla desde hace 3 dias que debo hacer,pending,reporte,trauma,asesoria,
+buenas tareds pueba,pending,desconocido,sin_clasificar,,
+ok graciasss,normal,agradecimiento,,,
+perdon la moestia tengo escalofrios y me siento caliente desde el domingo vengan a mi casa,pending,reporte,fiebre,visita,
+URG mi compadre se cayo de una barda y se golpeo la cabeeza pueden venir a verrlo,urgent,reporte,trauma,visita,
+perdón la molestia mi hermano se cayó de una escalera y no se puede mover desde el domingo,urgent,reporte,trauma,,
+URG A MI TIA NO LE ENTRA EL AIRE TIENE 70 ANOS ME PUDEEN LLAMAR,urgent,reporte,respiratorio,llamada,70
+URG a mi compadre no le entra el aire desde en la mañaana vengan a mi casa,urgent,reporte,respiratorio,visita,
+por favor ayuda tengo el azucar baja y me tiemblan las manos necesitamos traslado al hospital,pending,reporte,cronico,traslado,
+"el dolor de pecho ya se me quitó, solo quuiero una revisión",pending,reporte,cardiaco,,
+necesito cambiar mi consulta,pending,cita_cambiar,cita,cambiar cita,
+tegno un resfriado tengo 61,normal,reporte,respiratorio_leve,,61
+entendido,normal,agradecimiento,,,
+un senor se sinte mareado tene 34 anos visitenme x faavor,pending,reporte,mareo,visita,34
+me queme la mano con aceite hay forma de llevarlo al hospital,pending,reporte,trauma,traslado,
+doctor mi hija quiere informacion de planificacion familiar,normal,reporte,preventivo,,
+hola buenas mi tia tiene un resfriado,normal,reporte,respiratorio_leve,,
+CITA buenos dias quisiera cita con el dr,pending,cita_pedir,cita,cita,
+CITA buenos dias necesito otra hora para mi consulta,pending,cita_cambiar,cita,cambiar cita,
+QUEIRO UN CONTROL DEL AZUCAR DE MI HIJA DESDE ANOCHE DE 61 ANOS,normal,reporte,cronico,,61
+x fvr ayuda tengo el azúcar baja y me tiemblan las mnaos desde el domingo,pending,reporte,cronico,,
+le dieron un balazo a un nino necesitamos traslado al hospital,urgent,reporte,trauma,traslado,
+perdon la molestia prueba,pending,desconocido,sin_clasificar,,
+hola buenas prueba,pending,desconocido,sin_clasificar,,
+mi tío quiere información de planificacinó famiilar desde anoche llámenme por favor,normal,reporte,preventivo,llamada,
+quiero información de planificación familiar,normal,reporte,preventivo,,
+estoy embarazada y estoy sangrando hace rato qué le puedo darrr,urgent,reporte,embarazo,asesoria,
+URG mi abuela esta embarazada y esta sangrando (44 anos),urgent,reporte,embarazo,,44
+ola me duele la rodilla necessito una ambulancia,pending,reporte,dolor,traslado,
+el bebe tiiene tos y no tiene fiebre,pending,reporte,respiratorio_leve,,
+gracias,normal,agradecimiento,,,
+tengo un resfriado tengo 54 años,normal,reporte,respiratorio_leve,,54
+me sangra la nariz tengo 28,pending,reporte,sangrado,,28
+buenos días gracias,normal,agradecimiento,,,
+TENGO UNA HERIDA QUE NO CIERRA HACE COMO UNA HORA,pending,reporte,trauma,,
+necesito surtir las pastillas de la diabees,normal,medicamento,medicamento,medicamento,
+por favro auyda hola doctora,normal,saludo,,,
+estoy embarazada y estoy sangrando vengan a mi casa,urgent,reporte,embarazo,visita,
+quiero morirme hace como una hora (22 aos),urgent,reporte,crisis_emocional,,22
+disculpe un companero quiere informacion de planificacion familiar (21 anos),normal,reporte,preventivo,,21
+ola buenas tengo el azúcar baja y me tiemblan las manos desde el doimngo tengo 76,pending,reporte,cronico,,76
+MI ESPOSO NO PUEDE MOVER EL BRAZO NI LA PIERNA DE UN LADO DESDE AYER Q HAGO,urgent,reporte,neurologico,asesoria,
+quieroun control del auzcar de un nino desde esta madrugada tiene 77 anos,normal,reporte,cronico,,77
+doctora me cai de una barda y me golpee la cabeza necesito una ambulanciaaa,urgent,reporte,trauma,traslado,
+doctora me cai de una barda y me golpee la cabeza tengo 18 anos,urgent,reporte,trauma,,18
+doctora a mi comadre no le entra el aire,urgent,reporte,respiratorio,,
+no podre asisir a mi cita,pending,cita_cancelar,cita,cancelar cita,
+no se que hacer mi papa se ve muy mal,pending,reporte,,asesoria,
+mi comadre tiene un resfriado tiene 12 años,normal,reporte,respiratorio_leve,,12
+me duele la rodilla desde esta madrugada,pending,reporte,dolor,,
+buenas mi vecina esta embarazada y tiene nauseas de 88 anos,pending,reporte,embarazo,,88
+URG un señor perdió mucha sangre q me puedo tomar,urgent,reporte,sangrado,asesoria,
+disculpe necesito cambiar mi consulta,pending,cita_cambiar,cita,cambiar cita,
+doctor ya se acabó el tratamiento y necesito más,normal,medicamento,medicamento,medicamento,
+quiero información de planifiicación familiar,normal,reporte,preventivo,,
+ola mi esposa esta embaarzada y tiene nauseas manden a un doctor,pending,reporte,embarazo,visita,
+tengo escalofrios y me sietno caliente hace como una hora,pending,reporte,fiebre,,
+BUENAS TNEGO UNA HERIDA CON PUS,pending,reporte,infeccion,,
+me siiento mareado tengo 17,pending,reporte,mareo,,17
+un cmpañero tiene un resfriado de 29 años llamen al doctor,normal,reporte,respiratorio_leve,llamada,29
+URG por favor ayuda quiero morirme q hago,urgent,reporte,crisis_emocional,asesoria,
+pueden movre la cita de manana,pending,cita_cambiar,cita,cambiar cita,
+mi bebe tieen fiebre,urgent,reporte,pediatrico,,
+a mi nuera le late el corazon muy rapido y le duele el pecho dese hace una semana,urgent,reporte,cardiaco,,
+bunas noches le mordio un perro a una senora,pending,reporte,envenenamiento,,
+bueenas tardes dr mi recien nacido tiene fiebre desde ayer,urgent,reporte,pediatrico,,
+por favor ayuda entendido,normal,agradecimiento,,,
+hola tengo ecalofrios y me siento caliente que me puedo tomar,pending,reporte,fiebre,asesoria,
+quiero un control del azucar de mi abuela desde hace dos dias como lo atiendo,normal,reporte,cronico,asesoria,
+CUAL ESEL COSTO DE LAS MEDICINAS,normal,info,informacion,informacion,
+perdi mucha sangre tenggo 90,urgent,reporte,sangrado,,90
+mi compadre se cayó de una barda y se glpeó la cabeza,urgent,reporte,trauma,,
+mi tia perdio mucha sangre hace como una hora,urgent,reporte,sangrado,,
+mi nieto tiene escalofrios y se siente caliente (90 anos),pending,reporte,fiebre,,90
+URG buenos días me late el corazón muy rápido y me duele el peecho teno 22,urgent,reporte,cardiaco,,22
+por fvr ayuda una amiga dice que quiere morirse hace como una hora tiene 53 añosss,urgent,reporte,crisis_emocional,,53
+mi vecina se trago cloro (69 anos),urgent,reporte,envenenamiento,,69
+mi neito tiene un resfraido,normal,reporte,respiratorio_leve,,
+pruebaaa,pending,desconocido,sin_clasificar,,
+NECESITO SURTIR LAS PASTILLAS DE LA DIABETES,normal,medicamento,medicamento,medicamento,
+URG buenos diasquiero morirrme,urgent,reporte,crisis_emocional,,
+CITA necesito cita con el medico lo antes posible,pending,cita_pedir,cita,cita,
+CITA necesito cancelar la cita de mañaana,pending,cita_cancelar,cita,cancelar cita,
+X FAVOR AYUDA A QUÉ HORA ABREN,normal,info_horario,informacion,informacion,
+perdon la molestia perdi mucha sangre llamenme por fvr,urgent,reporte,sangrado,llamada,
+a mi nieto le late el corazon muy rapiod y le duele el pechooo,urgent,reporte,cardiaco,,
+doctor estoy embarazda y estoy sangando,urgent,reporte,embarazo,,
+mi hija esta emarazada y esta sangrando (33 anos),urgent,reporte,embarazo,,33
+CITA NECESITO CITA CON EL MÉDICO LO ANTES POSIBLE,pending,cita_pedir,cita,cita,
+MI VEECINA TIENE UN RESFRIADO DESDE EL DOMINGO,normal,reporte,respiratorio_leve,,
+perodn la molestia me late el corazon muy rapido y meduele el pecho,urgent,reporte,cardiaco,,
+le modio un perro a mi suegro dedse el doomingo,pending,reporte,envenenamiento,,
+buenas tardes doctor quiero un control del azucar de mi vecino desde el domingo,normal,reporte,cronico,,
+MI TIO TIENE UNA HERIDA QUE NO CIERRA,pending,reporte,trauma,,
+dra me mordio un perro me pueden llamar,pending,reporte,envenenamiento,llamada,
+hola buenas a mi esposa le sangra la nariz desde anoche,pending,reporte,sangrado,,
+mi nieot se trago gasolina (53 anos),urgent,reporte,envenenamiento,,53
+necesito surtir las pastillas de la diabets,normal,medicamento,medicamento,medicamento,
+a mi esposo le duele mucho la pnaza llamenme por favor,pending,reporte,digestivo,llamada,
+me dieron un balazo puede venir alguien a la casa,urgent,reporte,trauma,visita,
+me duele mucho el cuelo pueden venir a verlo,pending,reporte,dolor,visita,
+URG a mi suegra le late el corazón muy rápido y le duuele el pecho desde esta madrugada tiene 43 años q hago,urgent,reporte,cardiaco,asesoria,43
+PERDON LA MOLESTIA QUIERO CANCELAR MI TURNO,pending,cita_cancelar,cita,cancelar cita,
+buen dia tengo una herida que no ceirra hace rato tengo 66 anos llamenme por favor,pending,reporte,trauma,llamada,66
+mi comadre se trago cloro tiene 50 anos,urgent,reporte,envenenamiento,,50
+a mi esposo le late el corazon muy rapido y le duuele el pecho (44 anos) que debo hacer,urgent,reporte,cardiaco,asesoria,44
+buenos dias me mordio un perro tengo 72 anos,pending,reporte,envenenamiento,,72
+buenas atienden embarazadas,normal,info,informacion,informacion,
+a mi vecino le duele la cintura,pending,reporte,dolor,,
+abren los domingosss,normal,info_horario,informacion,informacion,
+necesito cancelar la cita de manana,pending,cita_cancelar,cita,cancelar cita,
+ME SANGRA LA NARIZ TENGO 26,pending,reporte,sangrado,,26
+URG doctor a una señoar le late el corazón muy rápido y le duele el pecho háblenme porfa,urgent,reporte,cardiaco,llamada,
+doctor mi tía se tragó gaasolina desde hace dos días,urgent,reporte,envenenamiento,,
+hola a una amiga le sangra la narzi,pending,reporte,sangrado,,
+SIENTO QUE ME AHOGO,urgent,reporte,respiratorio,,
+me siento mareado (18 años),pending,reporte,mareo,,18
+buenos dias tego una herida con pus,pending,reporte,infeccion,,
+buens tardes dr buen dia,normal,saludo,,,
+me quemé la mano con la estufa,pending,reporte,trauma,,
+quieo agendar una cita para mi hijo,pending,cita_pedir,cita,cita,
+dra etsoy embarazada y tengo nauseas tnego 36 anos,pending,reporte,embarazo,,36
+ola dra,normal,saludo,,,
+buenos días número equivocado,pending,desconocido,sin_clasificar,,
+mi vecina tiene un resfriado me pueden marcar,normal,reporte,respiratorio_leve,llamada,
+URG me late el crazon muy rapdio y me duele el pecho,urgent,reporte,cardiaco,,
+mi papa quiere informacion de planiifcacion familiar desde en la mannana,normal,reporte,preventivo,,
+buenos dias un senor quiere informacion de planificacion familiar,normal,reporte,preventivo,,
+mi recien nacido tiene fiebre desde hace 3 dias,urgent,reporte,pediatrico,,
+disculpe me cai de una escalera y no me puedo mover desde hace 3 dias que hago,urgent,reporte,trauma,asesoria,
+URG no puedo mover el brazo ni la pierna de un lado hace como una hora háblenme porfa,urgent,reporte,neurologico,llamada,
+dissculpe atienden embarazadas,normal,info,informacion,informacion,
+ya se acabó el tatamiento y necesito más,normal,medicamento,medicamento,medicamento,
+hola a mi hermana le duele mucho la pana hace rato (42 aons),pending,reporte,digestivo,,42
+me late el corazón muy rápido y me duele el peecho maanden una ambulancia,urgent,reporte,cardiaco,traslado,
+un señor no puede mover el brazo ni la piernade un lado desde el domingo necesitamso traslado al hospital,urgent,reporte,neurologico,traslado,
+estoy embarazada y estoy sangrando,urgent,reporte,embarazo,,
+OLA BUENAS GRACIAS DOCTOR,normal,agradecimiento,,,
+BUEENAS TAREDS DOCTOR QUIERO CANCELAR MI TURNO,pending,cita_cancelar,cita,cancelar cita,
+mi mamá está embarazda y tiene náuseas desde ayer,pending,reporte,embarazo,,
+mi tía se quemó la mano con la estufa hace rato,pending,reporte,trauma,,
+doctora una aiga se esta ahogando veengan a mi casa,urgent,reporte,respiratorio,visita,
+me siento mareado,pending,reporte,mareo,,
+dra mi vecina se quemo la mano con la estufa de 78 anos,pending,reporte,trauma,,78
+dotcora me sangra la nariz,pending,reporte,sangrado,,
+perdón la molestia perdí mucha sangre puedenvenir a verlo,urgent,reporte,sangrado,visita,
+HOLA BUEAS NECESITO SUURTIR LAS PASTILLAS DE LA DIABETES,normal,medicamento,medicamento,medicamento,
+por fvr ayuda me duele mucho la panza desde anoche (17 años),pending,reporte,digestivo,,17
+mi compadre quiere informacion de planificacion familiar hace como una hora,normal,reporte,preventivo,,
+"no tengo dificultad para resiprar, solo tos",normal,reporte,respiratorio_leve,,
+buenas me duele mucho el cuello (14 años),pending,reporte,dolor,,14
+buenas tardes dctor cual es el costo de una vacuna,normal,info,informacion,informacion,
+BUENOS DIAS BUEN DIAAA,normal,saludo,,,
+tengo una herida con pus desde hace 3 días,pending,reporte,infeccion,,
+a mi hija le dio un ataque y se cayo temblando desde esta madrugada,urgent,reporte,neurologico,,
+bueenas tardes mi prima quiere informacion de planificacion familiar desde hace 3 dias,normal,reporte,preventivo,,
+disculpe me duele mucho el cuello desde hace 3 dias,pending,reporte,dolor,,
+me cai de una escalera y no me puedo mover llamen al dr,urgent,reporte,trauma,llamada,
+un senor sesiente maerado,pending,reporte,mareo,,
+me cai de una escalera y no me puedo mover,urgent,reporte,trauma,,
+ya se acabo el tratamiento y necesito mas,normal,medicamento,medicamento,medicamento,
+quieero un control del azúcar de mi mamá,normal,reporte,cronico,,
+perdon la molestia gnaste un premio,pending,desconocido,sin_clasificar,,
+no podré assitir a mi cita,pending,cita_cancelar,cita,cancelar cita,
+estoy embarazaad y tenog nauses desde hace una semana,pending,reporte,embarazo,,
+hola buenas a mi yerno le duele la mano,pending,reporte,dolor,,
+buenas un senor tiene el azucar baja y le tiemblan las manos tine 43 anos,pending,reporte,cronico,,43
+docttor me duele la mano,pending,reporte,dolor,,
+estoy embarazada y etsoy sangrando,urgent,reporte,embarazo,,
+a un niño le late el corazón muy rápido y le duele el peho hay fora de llevaarlo al hospital,urgent,reporte,cardiaco,traslado,
+quiero un control de mi azucar hace rato tengo 34 anos,normal,reporte,cronico,,34
+QUIERO MI CITA PA OTRO DÍAAA,pending,cita_cambiar,cita,cambiar cita,
+a mi tío le duele la rodilla manden a un doctor,pending,reporte,dolor,visita,
+CITA me surgió algo y no puedo ir a mi cita,pending,cita_cancelar,cita,cancelar cita,
+buenas graxxx,normal,agradecimiento,,,
+mi vecina tiene el azucar baja y le tiemblan las manosss,pending,reporte,cronico,,
+mi nieto tiene escalofrios y se siente caliente desde hace una semana,pending,reporte,fiebre,,
+buen dia mi prima quiere informacion de planificacion familiar,normal,reporte,preventivo,,
+quiero informacino de planificacion familiar deesde hace 3 dias necesito una ambulancia,normal,reporte,preventivo,traslado,
+estoy embarazada y estoy sangando desde esta madruagda,urgent,reporte,embarazo,,
+mi hermao quiere información de plaanificación familiar (84 años) hay forma de llevarlo al hospital,normal,reporte,preventivo,traslado,84
+buenaas tareds mi hermano tiene escalofrios y se siente caliente desde hace dos diasss,pending,reporte,fiebre,,
+x fvr ayuda a mi espoas le late el corazón muy rápido y le duele el pecho hace rato qué me puedo tomar,urgent,reporte,cardiaco,asesoria,
+buenas noches mi esposo tiene una heerida con pus desde hace una semaan visítenme por fvr,pending,reporte,infeccion,visita,
+buenas noches me queem la mano con aceite desde esta madrugada que hago,pending,reporte,trauma,asesoria,
+URG mi recién nacido tiene fiebre desdehace 3 días,urgent,reporte,pediatrico,,
+hola mi vecino tinee escaloffrios y se siente caliente tiene 88 anos,pending,reporte,fiebre,,88
+quiero morirme tengo 59 anos,urgent,reporte,crisis_emocional,,59
+una amiga tiene el azucar baja y le tiemblan las manos desde hace dos dias,pending,reporte,cronico,,
+mi vecina tiene una herida con pus de 42 años llámenme x favor,pending,reporte,infeccion,llamada,42
+ola esoty embarazadda y estoy sangrando tengo 71 anos visietnme por favor,urgent,reporte,embarazo,visita,71
+BUENOS DIAS A MI HERMANA NO LE ENTRA EL AIRE,urgent,reporte,respiratorio,,
+URG mi hermana dice que quiere morirse desde esta madrugada,urgent,reporte,crisis_emocional,,
+MI HERMANA PERDIÓ MUCHA SANGRE TIENE 58 AÑOS,urgent,reporte,sangrado,,58
+mi aubelo tiene escalofrios y se siente caliente,pending,reporte,fiebre,,
+estoy embarazada y estoy sangrando desde hace 3 dias hablenme porfa,urgent,reporte,embarazo,llamada,
+POR FVR AYUDA MI VECNA ESTÁ EMBARAZADA Y TIENE NÁUSEAS TIENE 13 AÑOS,pending,reporte,embarazo,,13
+quiero un control del azucar de mi tia tinee 78 anos,normal,reporte,cronico,,78
+buenas gracias doctor,normal,agradecimiento,,,
+buenas tardes ola doctora,normal,saludo,,,
+buenos dias quiero un conrol del azucar de mi hija desdde hace unasemana,normal,reporte,cronico,,
+mi recién nacido tiene fiebre pueden venir a verlo,urgent,reporte,pediatrico,visita,
+mi tia quiere informacion de planificacion familiar desde ayer,normal,reporte,preventivo,,
+mi abuela tiene elazucar baja y le tiemblan las manos (85 anos) q debo hacer,pending,reporte,cronico,asesoria,85
+doctor cuál es el costo de las medicinas,normal,info,informacion,informacion,
+por fvr ayuda necesitosurtir mis pastillas,normal,medicamento,medicamento,medicamento,
+mi comadre perdio mucha sangre (71 anos),urgent,reporte,sangrado,,71
+disculpe me surgió algo y no puedo ir a mi cita,pending,cita_cancelar,cita,cancelar cita,
+mi abuelo se siente marado de 53 anos manden una ambulanciaaa,pending,reporte,mareo,traslado,53
+hola me seinto mareado desde el domingo (49 anos) necesito una ambulancia,pending,reporte,mareo,traslado,49
+buenos dias necesito surtir mis pastillasss,normal,medicamento,medicamento,medicamento,
+hola buenas perdi mucha sangre desde hace 3 dias hablenme porfa,urgent,reporte,sangrado,llamada,
+disculpe mi vecino tiene escalofrios y se siente caliente,pending,reporte,fiebre,,
+me sanrga la naiz,pending,reporte,sangrado,,
+quiero un controol de mi azucar,normal,reporte,cronico,,
+buenas noches estoy embbarazada y tego náuuseas tengo 77 años,pending,reporte,embarazo,,77
+URG UN CMOPAÑERO PERDIÓ MUCHA SANGRE DE 40 AÑOS,urgent,reporte,sangrado,,40
+URG no me entra el aire desde ayer,urgent,reporte,respiratorio,,
+miespoas esta embarazada y tiene nauseas desde hace dos dias,pending,reporte,embarazo,,
+URG buenas tardes a mi nuera no le entra el aire desde ayer visíenme por favorrr,urgent,reporte,respiratorio,visita,
+quiero un control del azúcar de mi suegro de 55 años,normal,reporte,cronico,,55
+mi recien nacdo tiene fieebre desde en la manana q hago,urgent,reporte,pediatrico,asesoria,
+BUENAS TARDES TENGO UNA HERIDA CON PUSSS,pending,reporte,infeccion,,
+mi abuela esta embarazada y tienne nauseas desde esta madrguada (36 anos) me pueden llamar,pending,reporte,embarazo,llamada,36
+URG mi recién nacido tinee fiebre desde ayer,urgent,reporte,pediatrico,,
+CITA buenas tardes doctor no podré asistir a mi cita,pending,cita_cancelar,cita,cancelar cita,
+necesito mas mi receta,normal,medicamento,medicamento,medicamento,
+se me aacbó las pastillas de la diabetes,normal,medicamento,medicamento,medicamento,
+mi hija se siente mareadooo,pending,reporte,mareo,,
+quiero morirme me puueden marcar,urgent,reporte,crisis_emocional,llamada,
+tengo el azúcar baja y me tiemblan las maanos,pending,reporte,cronico,,
+URG a un niño le dio un ataque y se cayó temblando,urgent,reporte,neurologico,,
+hay consulta hoyyy,normal,info_horario,informacion,informacion,
+prdí mucha sangre (70 aos) necesitamos traslado al hospital,urgent,reporte,sangrado,traslado,70
+mi mamá se tragó gasolina,urgent,reporte,envenenamiento,,
+buenas tardes dr tengo escaofrios y me siento calienteee,pending,reporte,fiebre,,
+URG me dio un ataque y me cai temblando dessde el domingo,urgent,reporte,neurologico,,
+DR MESIENTO MAREADO,pending,reporte,mareo,,
+URG le mordio una serpiente de cascabel a mi hijo desde hace dos dias de 33 anos,urgent,reporte,envenenamiento,,33
+me mordió una serpiente de cascabel teno 86 años,urgent,reporte,envenenamiento,,86
+ME QUEME LA MANO CON ACEITE DESDE HACE UNA SEMANA LALMENME POR FVR,pending,reporte,trauma,llamada,
+tengo un resfriado desde en la manana necesito una ambulanciaaa,normal,reporte,respiratorio_leve,traslado,
+URG doctor mi suerga está embarazada y está sangrando hace rato vengan a mi casa,urgent,reporte,embarazo,visita,
+quiero informacionde planifiacion familiar tengo 35 q debo hacer,normal,reporte,preventivo,asesoria,35
+TENGO UNA HERIAD CON PUS,pending,reporte,infeccion,,
+quiro un control del azúcarde mi papá qué hago,normal,reporte,cronico,asesoria,
+buenas noches mi vecino teine un resfriado desde hace dos días,normal,reporte,respiratorio_leve,,
+URG a mi nieo le late el corazon muy rapido y le duele el pecho desde el domingo,urgent,reporte,cardiaco,,
+URG por fvr ayuda no puedo mover el brazo ni la pierna de un lado desde hace dos días tengo 62,urgent,reporte,neurologico,,62
+quiero un control del azúcar de mi vecino deesde anoche,normal,reporte,cronico,,
+mi nieta se tragó gasolina llámenme por favor,urgent,reporte,envenenamiento,llamada,
+un nino tiene unresfriado desde hace una semaa,normal,reporte,respiratorio_leve,,
+buenas me sangra la nariz tengo 87,pending,reporte,sangrado,,87
+quiero morirme,urgent,reporte,crisis_emocional,,
+OK GRACIAAS,normal,agradecimiento,,,
+me duele mucho la panza desde hace 3 días,pending,reporte,digestivo,,
+me cai de una barda y me golpee la cabeza,urgent,reporte,trauma,,
+buenas tardes a qué hora abren,normal,info_horario,informacion,informacion,
+quisiera cita con el doctor,pending,cita_pedir,cita,cita,
+hola buenas buen día,normal,saludo,,,
+estoy embaarazada y tengo náuseas tengo 85,pending,reporte,embarazo,,85
+disculpe perdí mucha sangre tengo 44 años,urgent,reporte,sangrado,,44
+dr prueba,pending,desconocido,sin_clasificar,,
+disculpe a mi nieto le sangra la nariz de 58 años me pueden macrar,pending,reporte,sangrado,llamada,58
+MI HERMANA QUIERE INFORMACIÓN DE PLANIFICACIÓN FAMLIIAR HACE RATO CÓMO LO LLEVAOMS AL HOSPITAL,normal,reporte,preventivo,traslado,
+grax,normal,agradecimiento,,,
+CITA ola buenas quiero anular mi cita,pending,cita_cancelar,cita,cancelar cita,
+buen día siento que me ahoggo q debo hacer,urgent,reporte,respiratorio,asesoria,
+buenas tardes dr le mordio una serpiente de cascabel a una amiga,urgent,reporte,envenenamiento,,
+URG mi tio dice que quiere morirse,urgent,reporte,crisis_emocional,,
+mi hremano no puede mover el brazo ni la pierna de un lado desde hace 3 dias,urgent,reporte,neurologico,,
+ya se acabó el tratamiento y necesito más,normal,medicamento,medicamento,medicamento,
+buennas noches me di un golpe en la rodila (77 años),pending,reporte,trauma,,77
+doctora mi tia quiere informacion de planificacion familiar desde hace 3 dias tiene 34 anos,normal,reporte,preventivo,,34
+MI NIETO SE SIENTE MAREADO (70 AÑOS),pending,reporte,mareo,,70
+mi abuela esta embarazada y esta sangrando que me peudo tomar,urgent,reporte,embarazo,asesoria,
+tengo escalofríos y me siento caliente desde ayer tengo 21 años,pending,reporte,fiebre,,21
+buenas tardes me dieron un balazo tengo 33 q hago,urgent,reporte,trauma,asesoria,33
+hola le mordió un perro a mi nuear desde en la mañana,pending,reporte,envenenamiento,,
+doctora me caí de una escalera y no me puedo mover tengo 16 años,urgent,reporte,trauma,,16
+necesito cambbiar mi consulta,pending,cita_cambiar,cita,cambiar cita,
+por fvr ayuda quiero un coontrol de mi azucar (84 anos),normal,reporte,cronico,,84
+perdón la molestia necesito surtirlas pastillas de la diabetes,normal,medicamento,medicamento,medicamento,
+mi nieto tiene escalofríos y se siente caliente qué hago,pending,reporte,fiebre,asesoria,
+un nino tiene una herida que no cierra desde anoche (86 anos) me pueeden marcar,pending,reporte,trauma,llamada,86
+perdon la molestia estoy embarazada y tengo nauseas hace como una hora,pending,reporte,embarazo,,
+disculpe mi hija esta embarazada y esta sangrando desde en la manana de 49 anos,urgent,reporte,embarazo,,49
+CUAL ES EL COTSO DE UNA VACUNA,normal,info,informacion,informacion,
+URG estoy embarazada y estoy sangrando tengo 57 anos manden a un doctorrr,urgent,reporte,embarazo,visita,57
+buen día no pudeo mover el brazo ni la pierna de un lado dese hace 3 días,urgent,reporte,neurologico,,
+buen día mi tía está embarazada y está sangrando tiene 34 años,urgent,reporte,embarazo,,34
+mi abuleo tiene el azucar baja y le tiemblan las manos,pending,reporte,cronico,,
+no puedo mover el brazo ni la pierna de un lado qué hago,urgent,reporte,neurologico,asesoria,
+me mordio una sepiente de cascabl tengo 72 anos me pueden marcar,urgent,reporte,envenenamiento,llamada,72
+doctor mi papá se tragó gasolina,urgent,reporte,envenenamiento,,
+ayua por favor,pending,desconocido,ayuda,,
+mi mama tiene un resfriado desde ayer,normal,reporte,respiratorio_leve,,
+mi papá tiene el azúcar baja y le tiemban las manos qué hago,pending,reporte,cronico,asesoria,
+me sangra la nariz dsede anoche,pending,reporte,sangrado,,
+buens noches no me entra el aire desde el domingo hay forma de llevarlo al hospital,urgent,reporte,respiratorio,traslado,
+hola quiero morirmme,urgent,reporte,crisis_emocional,,
+buuenos días me duele la rodilla desdde ayer,pending,reporte,dolor,,
+mi nieta tiene un resfriado de 75 anos como lo llevamos al hospital,normal,reporte,respiratorio_leve,traslado,75
+mi vecina esta embarazada y tiene nauseeas,pending,reporte,embarazo,,
+URG mi nieta dice que quiere morirse desde esta madrugada,urgent,reporte,crisis_emocional,,
+mi hermano tiene un resfriado desde en la manana (44 anos),normal,reporte,respiratorio_leve,,44
+URG buenas tadres dr mi recien nacido tiene fiebre hace rato,urgent,reporte,pediatrico,,
+quiero un control del azucar de mi hija necesito una ambulancia,normal,reporte,cronico,traslado,
+pueden mover la cita de manana,pending,cita_cambiar,cita,cambiar cita,
+por favor ayuda ganaste un premio,pending,desconocido,sin_clasificar,,
+buen día me siento mareado dsde esta madrugada,pending,reporte,mareo,,
+buenaas tardes doctor a mi comadre le duele mucho la panza de 56 anos,pending,reporte,digestivo,,56
+mi recien nacido tiene fibere desde hace dos dias,urgent,reporte,pediatrico,,
+doctora tengo el azucar baja y me tieemblan las manos,pending,reporte,cronico,,
+URG estoy embarazada y estoy sangrando hace rato tengo 66 anos,urgent,reporte,embarazo,,66
+siento q me ahogo cómo lo atiendo,urgent,reporte,respiratorio,asesoria,
+quiero agendar una cita para mi hijo,pending,cita_pedir,cita,cita,
+MI HERMAO DICE QUE QUIERE MORIRSE DESDE EN LA MAÑANA,urgent,reporte,crisis_emocional,,
+se cayo de un techo y no responde,urgent,reporte,trauma,,
+doctora mi recien nacdio tiene fiebre desde hace dos dias me pueden marcar,urgent,reporte,pediatrico,llamada,
+por favor ayuda mi abueal tieen una herida con pus qué le puedo dar,pending,reporte,infeccion,asesoria,
+buenos días necesito srutir el medicamento de la presión,normal,medicamento,medicamento,medicamento,
+ME DULE LA MANO HACE COMO UNA HORA QUÉ DEBO HACER,pending,reporte,dolor,asesoria,
+MI RECIEN NACIDO TIENE FIEBRE NECESITAMOS TRASLADO AL HOSPITAL,urgent,reporte,pediatrico,traslado,
+quieroun control del azúúcar de mi vecina neceesitamos traslado al hospital,normal,reporte,cronico,traslado,
+perdón la molestia mi hijo dice que quiere morirse hace como una hora de 20 años,urgent,reporte,crisis_emocional,,20
+tengo un resfriado desde el domingo como lo llevamos al hospital,normal,reporte,respiratorio_leve,traslado,
+buenas número equivoocadooo,pending,desconocido,sin_clasificar,,
+quiero información de planificaciión familiar tengo 60,normal,reporte,preventivo,,60
+buenos días mi recién nacido tiene fiebre,urgent,reporte,pediatrico,,
+quiero morirme desde el domingo tengo 62 años,urgent,reporte,crisis_emocional,,62
+MI SUEGRO QUIERE INFORMACION DE PLANIFICACION FAMILIAR,normal,reporte,preventivo,,
+dra perdí mucha sngre desde ayerrr,urgent,reporte,sangrado,,
+me mordió un perro desdde hace dos días,pending,reporte,envenenamiento,,
+me duele la cintura cómo lo atiendo,pending,reporte,dolor,asesoria,
+URG mi nuera esta emabrazada y esta sangrando hace como una hora,urgent,reporte,embarazo,,
+me duele mucho la panza desde el domingo me pueden marcar,pending,reporte,digestivo,llamada,
+mi nieto perdio mucha sanngre,urgent,reporte,sangrado,,
+a mi nieto le duuele el hombro hace como una hora tiene 38 anos me pueden llamar,pending,reporte,dolor,llamada,38
+a mi nura le duele mucho la panza,pending,reporte,digestivo,,
+URG le dieron un balazo a mi papááá,urgent,reporte,trauma,,
+mi vecino tiene una herida con pus,pending,reporte,infeccion,,
+HOLA TENGO UNA HERIDA CON PUS TENGO 22 AÑOS CÓMO LO ATIENDO,pending,reporte,infeccion,asesoria,22
+una senora se quemo la mano con la estufa desde anoche de 89 anos vengan a mi casa,pending,reporte,trauma,visita,89
+me duele mucho la panza desde el domingo tengo 18 necesitamos traslado al hospital,pending,reporte,digestivo,traslado,18
+URG mi recién nacido tiene fiebre desde anoche,urgent,reporte,pediatrico,,
+quiero cita con el doctor,pending,cita_pedir,cita,cita,
+OLA QUIERO UN CONTROL DE MI AZUCAR,normal,reporte,cronico,,
+hola buenas me duee mucho el cuello desde en la mañana,pending,reporte,dolor,,
+a mi abuelo le duele la rodilla tiene 65 anos,pending,reporte,dolor,,65
+mi recien nacido tiene fiere,urgent,reporte,pediatrico,,
+buen díaaa,normal,saludo,,,
+hola buenas mi mama tiene el azucar baja y le tiemlan las mnaos,pending,reporte,cronico,,
+mi tia tiene una herida con pus desde esta maddrugada (19 anoos),pending,reporte,infeccion,,19
+me duele el hobmro dese esta madrugada (16 anos),pending,reporte,dolor,,16
+quiero un control de mi azucar tengo 48 anos,normal,reporte,cronico,,48
+me duele muhco la panza,pending,reporte,digestivo,,
+me sangra la nariz tengo 88 anos,pending,reporte,sangrado,,88
+URG buen dia a mi hija le dio un ataqeu y se cayo temblando hace rato,urgent,reporte,neurologico,,
+buens tardes doctr mi abuela tiene una herida con pus hace como una hora,pending,reporte,infeccion,,
+me late el corazon muy rapido y me duele el pecho,urgent,reporte,cardiaco,,
+mi suegro perdió mucha sangre llamen al doctor,urgent,reporte,sangrado,llamada,
+cual es el costo de una vacuna,normal,info,informacion,informacion,
+MI ABUELO SE TRAGÓ GASOLINA DESDE HACE UNA SEMANA,urgent,reporte,envenenamiento,,
+disculpe mi nura tiene el azucar baja y le tiemblan las manos tiene 86 anos,pending,reporte,cronico,,86
+TENGO UN RESFRIADO QUÉ LE PUEDO DAR,normal,reporte,respiratorio_leve,asesoria,
+me duele la rodilla desde hace 3 dias tengo 52,pending,reporte,dolor,,52
+ola beunas mi comaadre tiene una herida que no cierra hace como una hora tiene 42 anos me pueden marar,pending,reporte,trauma,llamada,42
+hola bueans tengo una herida que no cierra desde en la manana (43 anos),pending,reporte,trauma,,43
+me duele el hombro (59 anos) que me puedo tomar,pending,reporte,dolor,asesoria,59
+dr quiero información de planificación familiar,normal,reporte,preventivo,,
+buenas tardes hola buenas tardes,normal,saludo,,,
+buen dia quiero un control del auzcar de mi tia,normal,reporte,cronico,,
+necesitomas mi recta,normal,medicamento,medicamento,medicamento,
+hola bunas siento q me ahogo dede hace dos dias (27 anos) llamenme por favor,urgent,reporte,respiratorio,llamada,27
+mi tío se tragó gasolinaaa,urgent,reporte,envenenamiento,,
+URG dr no pueedo mover el brazo ni la pieerna de un lado,urgent,reporte,neurologico,,
+me duele mucoh el cuello dessde hace dos dias (90 anos) manden a un doctor,pending,reporte,dolor,visita,90
+doctor me sietno mareado,pending,reporte,mareo,,
+URG mi hermana dice q quiere morirse desde esta madrugada hablenme porfa,urgent,reporte,crisis_emocional,llamada,
+doctor me siento mareado tengo 63 anosss,pending,reporte,mareo,,63
+dotcora siento que me ahogo (41 aoñs) llámenme x fvr,urgent,reporte,respiratorio,llamada,41
+disculpe necesito cita con el medico lo antes posible,pending,cita_pedir,cita,cita,
+A MI PAPÁ LE DUELE MCUHO LA PANZA DESDE HACE 3 DÍAS Q DEBO HACER,pending,reporte,digestivo,asesoria,
+quiero agendar una cita pa mi hijo,pending,cita_pedir,cita,cita,
+gracias doctorrr,normal,agradecimiento,,,
+me quemé la mano con aceite hace como una hora tengo 36 manden una ambulancia,pending,reporte,trauma,traslado,36
+SIENTO QUE ME AHOGO HACE COMO UNA HORA TENGO 41 MANDEN A UN DR,urgent,reporte,respiratorio,visita,41
+tengo una herida con pus tengo 68 q debo hacer,pending,reporte,infeccion,asesoria,68
+buen dia a mi tia le dulee mucho la panza hace rato de 85 anos me pueden macar,pending,reporte,digestivo,llamada,85
+me siento mareado desde ayer (23 añños),pending,reporte,mareo,,23
+mi primo tiene el azucar baja y le tiemblan las manos me pueden llamar,pending,reporte,cronico,llamada,
+mi comadre quiere informacion de planificacion familiar desde hace una semana,normal,reporte,preventivo,,
+me duele la rodilla,pending,reporte,dolor,,
+me sangra la nariz desde hace una semana tengo 50 anos,pending,reporte,sangrado,,50
+TENGO UN RESFRIADO TENGO 90 PUEDE VENIR ALGUIEN A LA CASA,normal,reporte,respiratorio_leve,visita,90
+no puedo mover el brazo ni la pierna deun lado tengo 75 me pueden marcar,urgent,reporte,neurologico,llamada,75
+me sangra la nariz desde hace dos dias necesito una ambulaniaaa,pending,reporte,sangrado,traslado,
+"no tengo dificultad para resspirar, solo tos",normal,reporte,respiratorio_leve,,
+doctor a mi esposa le dio un ataque y se cayó temblando,urgent,reporte,neurologico,,
+a mi abuela le late el corazón muy rápido y le duele el pecho hace rato de 62 años vengan a mi casa,urgent,reporte,cardiaco,visita,62
+disculppe número equivocado,pending,desconocido,sin_clasificar,,
+a mi primo le duele la cintura,pending,reporte,dolor,,
+quiero informacion de planificacion familiar dedse esta madrugada como lo atiendo,normal,reporte,preventivo,asesoria,
+ncesito surtir el medicamento de la presion,normal,medicamento,medicamento,medicamento,
+perdí mucha sangre,urgent,reporte,sangrado,,
+tengo el azucar baja y me tiemblan las mnos vengan a mi casa,pending,reporte,cronico,visita,
+me late el corazon muy rapido y me duele el pecho tengo 57,urgent,reporte,cardiaco,,57
+doctora me late el corazón muy rápido y me duele el peho (34 aos),urgent,reporte,cardiaco,,34
+dra una señora tiene un resfriado desde esta marugada,normal,reporte,respiratorio_leve,,
+ola draaa,normal,saludo,,,
+a q hora abrne,normal,info_horario,informacion,informacion,
+me sangra la nariz me pueden marcar,pending,reporte,sangrado,llamada,
+buenos dias un senor tiene escalofrios y se sientecaliente,pending,reporte,fiebre,,
+A MI ABUELA LE DUELE LA CINTURA,pending,reporte,dolor,,
+buenas tardes me quemé la mano con aceite desde hace 3 días,pending,reporte,trauma,,
+TENGO ESCALORÍOS Y ME SIENTO CALENTE HÁBLENME PORFA,pending,reporte,fiebre,llamada,
+tengo una herida con pus hace como una hora (66 anos),pending,reporte,infeccion,,66
+tengo escalofríos y me siento caliente tengo 57 años q hago,pending,reporte,fiebre,asesoria,57
+hola buenas mi vecino tiene un resfriado,normal,reporte,respiratorio_leve,,
+NO TENGO DIFICLTAD PARA RESPIRAR SOLO TOS,normal,reporte,respiratorio_leve,,
+mi nieta tiene un resfriado tiene 87 anos,normal,reporte,respiratorio_leve,,87
+buenas quiero agendar una cita para mi hijo,pending,cita_pedir,cita,cita,
+doctora me sangra la nariz hace rato tengo 65 años,pending,reporte,sangrado,,65
+doctor quiero cancelar mi tuurno,pending,cita_cancelar,cita,cancelar cita,
+disculpe me mordio un perro desde el domingo tengo 74 anos pueden venir a verlo,pending,reporte,envenenamiento,visita,74
+MI TIA TIENE UN RESFRIADO,normal,reporte,respiratorio_leve,,
+donnde esta el cosultorio,normal,info,informacion,informacion,
+CITA no pdoré asistir a mi cita,pending,cita_cancelar,cita,cancelar cita,
+me moordio un perro deesde el domingo,pending,reporte,envenenamiento,,
+mi primo se está ahogando hace como una hora,urgent,reporte,respiratorio,,
+tengo escalofrios y me seinto caliente dese esta madrugada tengo 31,pending,reporte,fiebre,,31
+me siento mareado (42 años) necesito una ambulancia,pending,reporte,mareo,traslado,42
+a mi suegro le sangra la nariz hace rato (82 anos) como lo atiendo,pending,reporte,sangrado,asesoria,82
+perdón la molestia mi hija tiene escalofríos y se siente caliente desde ayer,pending,reporte,fiebre,,
+URG MI TÍA PERDIÓ MUCHA SANGRE (17 AÑOS) NECESITAMOS TRASLAADO AL HOSPITALLL,urgent,reporte,sangrado,traslado,17
+MI PRIMA ESTA EMBARAZADA Y ESTA SANGRANDO,urgent,reporte,embarazo,,
+tengo un resfriado q me puedo tomar,normal,reporte,respiratorio_leve,asesoria,
+doctora estoy embarazada y tengo nauseas,pending,reporte,embarazo,,
+quiero informacion de planificacion familiar me pueden llaamar,normal,reporte,preventivo,llamada,
+a una amiga le sangra la nriz,pending,reporte,sangrado,,
+TENGO ESCALOFRÍOS Y ME SIENTO CALIENTE DESDE AYER TENGO 43 NECESITAMOS TRASLADO AL HOSPITAL,pending,reporte,fiebre,traslado,43
+perdi mucha sangre desde esta madrugadame pueden llamar,urgent,reporte,sangrado,llamada,
+mi esposa perdio mucha sangre vsiitenme por favor,urgent,reporte,sangrado,visita,
+CITA quisiera cita con el dr,pending,cita_pedir,cita,cita,
+buenas tardes docctor mi nuera tiene un resfriado,normal,reporte,respiratorio_leve,,
+TENGO EL AZÚCAR BAJA Y ME TIEMBLAN LAS MANOS TENGO 27 LLAMEN AL DOCTOR,pending,reporte,cronico,llamada,27
+tengo un resfriado manden una ambulancia,normal,reporte,respiratorio_leve,traslado,
+atinden embarazaasss,normal,info,informacion,informacion,
+doctor me modrió un perrro teno 51 años q me puedo tomar,pending,reporte,envenenamiento,asesoria,51
+mi primo se quemo la mano con la estufa,pending,reporte,trauma,,
+por favor ayuda mi recien nacido tiene fierbe dsede hace dos dias,urgent,reporte,pediatrico,,
+hola buenas siento que me ahogo,urgent,reporte,respiratorio,,
+UN COMPANERO TIENE EL AZUCAR BAJA Y LE TIEMBLAN LAS MANOSDESDE HACE DOS DIAS,pending,reporte,cronico,,
+hola estoy embarazada y estoy sangrnado,urgent,reporte,embarazo,,
+URG mi nuera dice que quiere morirse desde en la maañna,urgent,reporte,crisis_emocional,,
+MI COMPADRE SE SIENTE MAREADO,pending,reporte,mareo,,
+me late el coraznó muy ráipdo y me duele el pecho me puedden marcarrr,urgent,reporte,cardiaco,llamada,
+buen día a mi esposa le duele la cintura de 61 años,pending,reporte,dolor,,61
+me mordio un perro desde en la mannaa hablenme porfa,pending,reporte,envenenamiento,llamada,
+me caí de una barda y me golpeé la cabeza desde el domingo tengo 52 cómo lo atiendo,urgent,reporte,trauma,asesoria,52
+URG perí mucha sangre,urgent,reporte,sangrado,,
+URG BUENAS NO ME ENTRA EL AIRE,urgent,reporte,respiratorio,,
+CITA por favor ayuda necesito otra hora para mi conuslta,pending,cita_cambiar,cita,cambiar cita,
+buenos dias a mi abeula le duuele mucho la panzadesde hace 3 dias necesiot una ambulancia,pending,reporte,digestivo,traslado,
+URG BUEN DIA MI PRIMA DICEQ QUIERE MORIRSE,urgent,reporte,crisis_emocional,,
+le mordio un perro a mi nieto como lo llevamos al hosppital,pending,reporte,envenenamiento,traslado,
+buenas tardes dr quiero informacion de planificacion familliar puede venir alguien a la casa,normal,reporte,preventivo,visita,
+buenas tardes dr me late el corazón muy rápido y me duele el pecho,urgent,reporte,cardiaco,,
+perdon la molestia me qumee la mano con aceite hay forma de llevarlo al hospital,pending,reporte,trauma,traslado,
+a mi tio le dio un ataque y se cayo temblando tiene 82 anos pueden venir a verllo,urgent,reporte,neurologico,visita,82
+URG dra me late el corazón muy rápido y me dueele el peecho desde esta madrugada,urgent,reporte,cardiaco,,
+disculpe me sangar la nariz q me puedo tomar,pending,reporte,sangrado,asesoria,
+quiero morirme desde esta madrugada llamenme por favor,urgent,reporte,crisis_emocional,llamada,
+"no se que hacer, mi papa se ve muy mal",pending,reporte,,asesoria,
+doctora a mi esposa le late el corazón muy rápido y le duele el pecho hace rato,urgent,reporte,cardiaco,,
+me siento muy mal de animo y quiero halbar con alguien,pending,reporte,,asesoria,
+tengo un resfriado (23 años) llámenme x favor,normal,reporte,respiratorio_leve,llamada,23
+URG siento q me ahogo teno 20 anos que le puedo darrr,urgent,reporte,respiratorio,asesoria,20
+LE MORDIÓ UN PERRO A MI VECNIA,pending,reporte,envenenamiento,,
+quiero un controldel azúcar de mi nieto me pueden marcaar,normal,reporte,cronico,llamada,
+mi tio tiene una herida con pus desde el domingo pueden venir a verlo,pending,reporte,infeccion,visita,
+le dieron un balazo a mi espsoa puede venir alguien a la casa,urgent,reporte,trauma,visita,
+perdón la molestia quiero morirme desde hace dos días tengo 58,urgent,reporte,crisis_emocional,,58
+hola me dieron un balazo desde en la mañana tengo 59 años,urgent,reporte,trauma,,59
+URG ME CAÍ DE UNA BARDA Y ME GOLPÉ LA CABEZA DESDE HACE 3 DÍAS,urgent,reporte,trauma,,
+A MI ABUELO LE LATE EL CORAZON MUY RAPIDO Y LE DUUELE EL PECHO DESDE ESTA MADRUGADA TIENE 87 ANOS,urgent,reporte,cardiaco,,87
+perdi muha sangre desde esta madrugada tengo 19,urgent,reporte,sangrado,,19
+a una señora le dio un ataque y se cayó temblando cómo lo llevamos al hosital,urgent,reporte,neurologico,traslado,
+hola necesito cancelar la cita de mañana,pending,cita_cancelar,cita,cancelar cita,
+una señora quiere información de planificación familiar de 59 años,normal,reporte,preventivo,,59
+me late el corazoon muy rapido y me duele el peho tengo 70 manden a un doctor,urgent,reporte,cardiaco,visita,70
+mi vecina esta embarazada y tiene nauseas hace como una hora,pending,reporte,embarazo,,
+me di un golpe en la rodilla desde esta madrugada tengo 80 cómo lo llevamos al hospital,pending,reporte,trauma,traslado,80
+ola buenas le mordioun perro a mi papa desde en la mnana tiene 56 anos llamen al doctor,pending,reporte,envenenamiento,llamada,56
+me caí de una barda y me golpeé la cabeza tengo 42 años hay forma de llevarlo al hospital,urgent,reporte,trauma,traslado,42
+me sangra la nariz tengo 54,pending,reporte,sangrado,,54
+buenas noches mi hermano perdió mucha sangre (63 años),urgent,reporte,sangrado,,63
+cuanto cuesta la consulta,normal,info,informacion,informacion,
+mi suegra dice q quiere morirse desed hace dos dias,urgent,reporte,crisis_emocional,,
+necesito otra hora pa mi consulta,pending,cita_cambiar,cita,cambiar cita,
+a que horaabren,normal,info_horario,informacion,informacion,
+buens noches un señor tene el azúcar baja y le tiemblan las manos,pending,reporte,cronico,,
+URG mi vecino no puede mover el braoz ni la pierna de un lado q le puedo dar,urgent,reporte,neurologico,asesoria,
+me duele mucho la panza desde esta madrugada,pending,reporte,digestivo,,
+doctora a mi tio le dio un ataque y se cayo temblando,urgent,reporte,neurologico,,
+perdón la molestia me sangra la nariz,pending,reporte,sangrado,,
+quiero un control del azucar de mi prima,normal,reporte,cronico,,
+URG perdon la molestia mi comadre dice q quiee morirse desde hace 3 dias (21 anos) manden una ambulancia,urgent,reporte,crisis_emocional,traslado,21
+perdón la molesttia perdí mucha sangre,urgent,reporte,sangrado,,
+mi hija no puede mover el brazo ni la pierna de un lado,urgent,reporte,neurologico,,
+tengo escalofrios y me siento caliente desde anoche tengo 57 anos,pending,reporte,fiebre,,57
+a mi hija le late el corazon muy rappido y le duele el pecho desde hace dos dias,urgent,reporte,cardiaco,,
+"el dolor de pecho ya se me quito, solo quiero una revision",pending,reporte,cardiaco,,
+mi recién nacido tiene fiebre desde hace una seana veengan a mi casaaa,urgent,reporte,pediatrico,visita,
+me siento mareado desde ayer,pending,reporte,mareo,,
+mi tio quiere informacion de planificacion familiar (28 anos),normal,reporte,preventivo,,28
+quiero un contol del azucar de mi papa desde hace dos dias,normal,reporte,cronico,,
+doctor mi tio se cayo de una barda y se golpeo la cabeza desde en la manana llamen al doctorrr,urgent,reporte,trauma,llamada,
+CITA buen dia pueden mover la cita de mananna,pending,cita_cambiar,cita,cambiar cita,
+me mordió un perro tengo 69 años,pending,reporte,envenenamiento,,69
+no puedo mover el brazo ni la pierna de un lado,urgent,reporte,neurologico,,
+perdon la molestia quiero agendar una cita pa mi hijo,pending,cita_pedir,cita,cita,
+ME DUELE MUCHO LA PANZA TENGO 87 ANOS,pending,reporte,digestivo,,87
+quiero un contol del azúcar de mi suegra hace rato,normal,reporte,cronico,,
+mi nurea tiene un resfriado hace rato (79 anos),normal,reporte,respiratorio_leve,,79
+por fvr ayuuda prueba,pending,desconocido,sin_clasificar,,
+le mordió un perro a mi vecina dede hace 3 días tine 29 años vengan a mi casa,pending,reporte,envenenamiento,visita,29
+BUENOS DÍAS HOLA DRA,normal,saludo,,,
+URG mi prima esta embarazada y esta sangrando desde ayer como lo atiendo,urgent,reporte,embarazo,asesoria,
+un companero quiere informacion de planificaciion familiar tiene 15 anos,normal,reporte,preventivo,,15
+me sangra la nariz tengo88 q hago,pending,reporte,sangrado,asesoria,88
+tengo un resfriadooo,normal,reporte,respiratorio_leve,,
+URG a mi vecina le late el corazon muy rapido y le duele el pecho tiene 34 anos,urgent,reporte,cardiaco,,34
+mi nieta se siente mareado desde hace 3 dias,pending,reporte,mareo,,
+me late el corazon muy rapido y me duele el pecho tengo 18,urgent,reporte,cardiaco,,18
+hola buenas estoy embarazaday estoy sangrando,urgent,reporte,embarazo,,
+buen día me duele mucho el cuello (22 añoss),pending,reporte,dolor,,22
+OLA MI PRIMO SE DIO UN GOLPE EN LA RODILLA (18 AÑS),pending,reporte,trauma,,18
+a mi mama le duele el hombro dsde anoche,pending,reporte,dolor,,
+tengo escalofríos y me siento caliente pueden venir a vrlo,pending,reporte,fiebre,visita,
+me late el corazon muy rapido y me duelle el pecho,urgent,reporte,cardiaco,,
+me siento mareado desde ayer tengo 19,pending,reporte,mareo,,19
+mi primo se cayó de una barda y se goleó la cabeza hace como una hora tiene 69 añosss,urgent,reporte,trauma,,69
+mi compadre dice que quiere morirse de 15 anos manden a un doctor,urgent,reporte,crisis_emocional,visita,15
+URG le mordio una serpiente de cascabel a una amiga desde ayer como lo atiendo,urgent,reporte,envenenamiento,asesoria,
+me sangra lanariz tengo 63 años,pending,reporte,sangrado,,63
+a mi abuelo le dio un ataque y se cayó temblando hace como una hora,urgent,reporte,neurologico,,
+me dieron un balazo que me puedo tomar,urgent,reporte,trauma,asesoria,
+mi sueggra está embarazada y tiene náuseas desde el domingo,pending,reporte,embarazo,,
+a un señor le duele la rodilla desde el domingo (61 años) cómo lo atiendo,pending,reporte,dolor,asesoria,61
+a un nino le late el corazon muy rapido y le duele el pecho desde hace una semana,urgent,reporte,cardiaco,,
+estoy embarazada y tegno nauseas tengo 59,pending,reporte,embarazo,,59
+atiienden embarazadas,normal,info,informacion,informacion,
+A UN NINO LE LATE EL CORAZON MUY RAPPIDO Y LE DUELE EL PECHO DESDE HACE UNA SEMANA,urgent,reporte,cardiaco,,
+perdi mucha sangre desde hace una semana,urgent,reporte,sangrado,,
+URG siento que me ahogo,urgent,reporte,respiratorio,,
+buenas tardes dr me late el corazón muy rápido y me duele el pechooo,urgent,reporte,cardiaco,,
+a mi hermano le dio un attaque y se cayo temblando desde el domnigo como lo llevamos al hospital,urgent,reporte,neurologico,traslado,
+disculpe ganaste un premio,pending,desconocido,sin_clasificar,,
+buenas tardes doctor tenngo un resfriado,normal,reporte,respiratorio_leve,,
+CITA quiero un turno,pending,cita_pedir,cita,cita,
+tegno un resfriado desde hace 3 días tengo 5888,normal,reporte,respiratorio_leve,,58
+buenas me siento mareado,pending,reporte,mareo,,
+por favor ayuda mi comadre perdio mucha sangre me pueden llamar,urgent,reporte,sangrado,llamada,
+tengo un resfriado desde el domingo (14 annos),normal,reporte,respiratorio_leve,,14
+le modio un perro a mi abuelo (29 anos) hablenme porfa,pending,reporte,envenenamiento,llamada,29
+mi bebe tiene fiebrre,urgent,reporte,pediatrico,,
+mi nieta perdió mucha sangre desde ayer manden a un doctor,urgent,reporte,sangrado,visita,
+URG DOCTOR A MI PRIMO LE LATE EL CORAZÓN MUY RÁIDO Y LE DUELE EL PECHO (60 AÑOS),urgent,reporte,cardiaco,,60
+URG mi recien nacido tiene fiebre manden una ambulancia,urgent,reporte,pediatrico,traslado,
+HOLA BUENAS PRDI MUCHA SANGRE (55 ANOS),urgent,reporte,sangrado,,55
+a mi suegro le duele mcuho la panza,pending,reporte,digestivo,,
+quiero información de planificación familiar desde en la mañana tengo 49,normal,reporte,preventivo,,49
+dr mi vecino tiene escalofrios y se siente caaliente desde hace 3 dias,pending,reporte,fiebre,,
+tengo una herida con pus vengan a mi casa,pending,reporte,infeccion,visita,
+por fvr ayuda abren los dmingos,normal,info_horario,informacion,informacion,
+número equiocado,pending,desconocido,sin_clasificar,,
+meduele mucho el cuello,pending,reporte,dolor,,
+dr se me acabó las pastillas de la diabetes,normal,medicamento,medicamento,medicamento,
+me late el corazón muy rápido y me duele el pecho (50 años),urgent,reporte,cardiaco,,50
+hola mi mama se seinte maerado desde hace dos dias me pueden llamar,pending,reporte,mareo,llamada,
+estoy embarazada y tengo nauseas,pending,reporte,embarazo,,
+mi hermana esta embarazada y esta sangrando desde anoche,urgent,reporte,embarazo,,
+dónde está el consultorio,normal,info,informacion,informacion,
+URG mi hermana perdio mucha sangre desde hace dos dias,urgent,reporte,sangrado,,
+me mordio un perro desde esta madrugada,pending,reporte,envenenamiento,,
+mi nuera tiene escalofríos y se siente caliente tiene 22 años,pending,reporte,fiebre,,22
+ganaste un premiooo,pending,desconocido,sin_clasificar,,
+me duele el hombro qué debo hacer,pending,reporte,dolor,asesoria,
+a mi prima le dio un ataque y se cayo temblando,urgent,reporte,neurologico,,
+me surgió algo y no puedo ir a mi cita,pending,cita_cancelar,cita,cancelar cita,
+URG le dieron un balazo a mi primo,urgent,reporte,trauma,,
+docctora me sangra la nariz,pending,reporte,sangrado,,
+grax doctorrr,normal,agradecimiento,,,
+ola mi recen nacido tiene fiebre me pueedn llamar,urgent,reporte,pediatrico,llamada,
+buenas tardes doctor necesito cambiar mi consulta,pending,cita_cambiar,cita,cambiar cita,
+disculpe me mordió una serpiente de cascabel desde esta madrugada tengo 17,urgent,reporte,envenenamiento,,17
+NECESITO MAS MI REECETA,normal,medicamento,medicamento,medicamento,
+URG buen día mi abuella dice que quiere morirse,urgent,reporte,crisis_emocional,,
+me sangra la nariz hace rato me pueden marcar,pending,reporte,sangrado,llamada,
+a mi esposa le duele muchho la panza,pending,reporte,digestivo,,
+quiero un cotnrol de mi azucar,normal,reporte,cronico,,
+mi recién naacido tiene fiebre,urgent,reporte,pediatrico,,
+un nino tiene el azuccar baja y le tiemblan las manos desde hace una semana,pending,reporte,cronico,,
+mi vecina esta embarazada y tiene nauseas desde esta madrugada,pending,reporte,embarazo,,
+ola le dieron un balazo a mi hija,urgent,reporte,trauma,,
+no me entra el aire desde hace dos días tengo 41 años,urgent,reporte,respiratorio,,41
+ME DEULE MUCHO LA PANZA LLÁMENME X FAVOR,pending,reporte,digestivo,llamada,
+a mi vecino no le entra el aire necestio una ambulancia,urgent,reporte,respiratorio,traslado,
+URG no puedo mover el brazo ni la pieerna de un lado necesitamos trslado al hospital,urgent,reporte,neurologico,traslado,
+mi mamá se quemó la mano conla estufa,pending,reporte,trauma,,
+una amiga se siente mareado (43 anos),pending,reporte,mareo,,43
+dra mi hermana se quemo la mano con aceite desde hace dos dias,pending,reporte,trauma,,
+necesito cambiar mi conslta,pending,cita_cambiar,cita,cambiar cita,
+A MI COOMPADRE NO LE ENTRA EL AIRE DESDE ESTA MADRUGADA,urgent,reporte,respiratorio,,
+perdon la molestia a mi hija le duele la rodilla hace como una hora de 22 anos,pending,reporte,dolor,,22
+quiero un control del azucar de mi hermana hace como una hora como lo llevamos al hospital,normal,reporte,cronico,traslado,
+disculpe buen dia,normal,saludo,,,
+a mi nieta le late el corazón muy rápido y le duele el pecho,urgent,reporte,cardiaco,,
+buenas tardes doctor me di un golpe en la rodilla desde hace una semanna,pending,reporte,trauma,,
+mi papa se siente mareado,pending,reporte,mareo,,
+tengo una herida con pusss,pending,reporte,infeccion,,
+el dolor de pecho ya se me qutio solo quiero una revision,pending,reporte,cardiaco,,
+abren los dominogs,normal,info_horario,informacion,informacion,
+me queme la mano con la estufa desde hace 3 dias como lo llevamos al hospitalll,pending,reporte,trauma,traslado,
+a mi nieta no le entar el aire desde ayer necesito una ambulancia,urgent,reporte,respiratorio,traslado,
+CITA buen dia quisiera cita con el dr,pending,cita_pedir,cita,cita,
+doctor pueden mover la cita de mañana,pending,cita_cambiar,cita,cambiar cita,
+URG mi recién nacido tieen fiebre q me puedo tomar,urgent,reporte,pediatrico,asesoria,
+me surgio algo y no puedo ir a mi cita,pending,cita_cancelar,cita,cancelar cita,
+me sangra la nariz dsde hace 3 dias tengo 15 anos necesito una ambulancia,pending,reporte,sangrado,traslado,15
+mi papa se trago cloro desde anoche,urgent,reporte,envenenamiento,,
+ola doctora,normal,saludo,,,
+mi esposo tiene un resfriadooo,normal,reporte,respiratorio_leve,,
+URG le dieron un balazo a mi suegra desde hace 3 días (35 años) llamen al dr,urgent,reporte,trauma,llamada,35
+tengo una hreida con pus tengo 36 anos,pending,reporte,infeccion,,36
+buenas noches cual es el costo de una vacuna,normal,info,informacion,informacion,
+docttor mi nuera esta embarazada y tiene naseas,pending,reporte,embarazo,,
+ola buenas mi prima está embarazada y tiene násueas,pending,reporte,embarazo,,
+buenos días me late el corazón muy rápido y me duele el pecho hace rato q debo hacer,urgent,reporte,cardiaco,asesoria,
+necestio cambiar mi coonsultaaa,pending,cita_cambiar,cita,cambiar cita,
+URG MI RECIIEN NACIDO TENE FEBRE VISITENME POR FAVOR,urgent,reporte,pediatrico,visita,
+URG un senor se trago gasolina,urgent,reporte,envenenamiento,,
+me late el corazon muy rapido y me duele el pecho hace como una hora puede venir alguien a la casa,urgent,reporte,cardiaco,visita,
+me cai de una barrda y me golpee la cabeza hace como una hora,urgent,reporte,trauma,,
+CITA quiero cita con el doctor,pending,cita_pedir,cita,cita,
+MI HIJA ESTÁ EMBARAZADA Y ESTÁ SANGRANDO HACE COMO UNA HORA TIENE 52 AÑOS,urgent,reporte,embarazo,,52
+mi hijo se cayo de una barda y se golpeo la cabeza,urgent,reporte,trauma,,
+URG estoy embarazada y estoy sangrando dessde en la manana q debo hacer,urgent,reporte,embarazo,asesoria,
+doctora quiero informacion de planificacion familiar tengo 79 necesito una ambulancia,normal,reporte,preventivo,traslado,79
+buen dia estoy embarazada y tengo naueas (30 anos) necesito una ambulancia,pending,reporte,embarazo,traslado,30
+mi esposo se siente mareado llamne al doctor,pending,reporte,mareo,llamada,
+bueas nochs a un nino le duele el hombro desde hace una semana,pending,reporte,dolor,,
+perdí mucha sangrre (51 años) pude venir alguien a la casa,urgent,reporte,sangrado,visita,51
+URG una senora perdio mucha sangre,urgent,reporte,sangrado,,
+hola dra,normal,saludo,,,
+LE DIERON UN BALAZO A UNA AMIGA DESDE AYER,urgent,reporte,trauma,,
+peerdi mucha sanrge desde en la manana,urgent,reporte,sangrado,,
+necesito cita con el médico lo antes posible,pending,cita_pedir,cita,cita,
+mi papá dice que quieer morirse dsde anoche cómo lo atiendo,urgent,reporte,crisis_emocional,asesoria,
+MI TIO TIENE UN RESFRIADO ME PUEDEN LLAMAR,normal,reporte,respiratorio_leve,llamada,
+dr mi abuelo quiere informacion de planificacion familiar hace rato,normal,reporte,preventivo,,
+x favor ayuda estoy embarazada y estoy sangrando tengo 26 anos,urgent,reporte,embarazo,,26
+MI ABUELA TIENE UNA HERIDA CON PUS HABLENNME PORFA,pending,reporte,infeccion,llamada,
+doctor siento q me ahogo desde esta madrugada (73 anos),urgent,reporte,respiratorio,,73
+quiero informacion de planificacion familiar hace rato (44 anos),normal,reporte,preventivo,,44
+me duele mucho la panza hace como una hora,pending,reporte,digestivo,,
+BUENAS TARDES MI TIA ESTA EMBARAZADA Y ESTA SANGRANDO DESDE HACE UNA SEMANA NECESITAMOS TRASLADO AL HOSPITAL,urgent,reporte,embarazo,traslado,
+me sangra la nariz hace como una hora (71 anos) q hago,pending,reporte,sangrado,asesoria,71
+quiero infrmacion de planificacion familir manden una ambulanciaaa,normal,reporte,preventivo,traslado,
+me qumela mano con la estufa hace rato,pending,reporte,trauma,,
+buenas trdes dr ok gracias,normal,agradecimiento,,,
+me dio un ataquey me cai temblando,urgent,reporte,neurologico,,
+quiero morirrme,urgent,reporte,crisis_emocional,,
+tengo el azucar baja y me tiemblan las manos desde hace 3 dias,pending,reporte,cronico,,
+perdon la molestia mi abuela tiene una herrida con pus necesitamos traslado alhospital,pending,reporte,infeccion,traslado,
+LE MORDIO UNA SERPIENTE DE CACSABEL A UN SENOR Q HAGO,urgent,reporte,envenenamiento,asesoria,
+buenas a mi prima le dio un ataque y se cayó temblando,urgent,reporte,neurologico,,
+doctor quiero informacion de planificacion familiar dsde hace 3 dias tengo 78 anos,normal,reporte,preventivo,,78
+quiero mi cita pa otro día,pending,cita_cambiar,cita,cambiar cita,
+me siento mareado desde en la manana tnego 24 me pueden marcar,pending,reporte,mareo,llamada,24
+URG buenas noches siento q me ahogo hace como una hora,urgent,reporte,respiratorio,,
+a mi nieto le duele mucho la panza desde eldomingo,pending,reporte,digestivo,,
+mi tío se tragó cloro,urgent,reporte,envenenamiento,,
+perdon la molestia a mi suegra le sagra la nariz desde el domngo tiene 59 anos q le puedo darrr,pending,reporte,sangrado,asesoria,59
+a mi tia le late el corazon muy rapido y le duele el pecho necesito una ambulancia,urgent,reporte,cardiaco,traslado,
+perdi mucha sanggre desde hace dos dias tengo 68 anos,urgent,reporte,sangrado,,68
+URG buenos días me deron un balao desde hace una semana me pueden marcar,urgent,reporte,trauma,llamada,
+me dueel el hombro teengo 38 necesito una ambulancia,pending,reporte,dolor,traslado,38
+A MI ABUELA LE LATE EL CORAZÓN MUY RÁPIDO Y LE DUELE EL PECHO DESDDE HACE 3 DÍAS MANDEN A UN DOCTOR,urgent,reporte,cardiaco,visita,
+quiero información de planificación familiar desde hace una semana,normal,reporte,preventivo,,
+tengo unresfriado tengo 32 háblenme porfa,normal,reporte,respiratorio_leve,llamada,32
+una amiga tiene una herida con pus (37 anos),pending,reporte,infeccion,,37
+me sangra la nariz desde ayer puede venir alguien a la casaaa,pending,reporte,sangrado,visita,
+quiero morirme necesito una ambulancia,urgent,reporte,crisis_emocional,traslado,
+hola necesito cambiar mi consulta,pending,cita_cambiar,cita,cambiar cita,
+URG a mi nuera le late el corazon muy rapido y le duele el pecho desde ayer de 20 anos hableenme porfa,urgent,reporte,cardiaco,llamada,20
+buenas tardes dr quiero un control del azcúar de mi tío desde hace dosdías necesito una ambulanciaaa,normal,reporte,cronico,traslado,
+me duele la cinntura llamen al doctor,pending,reporte,dolor,llamada,
+mi suegro se cayó de una barda y se golpóe la cabeza desde esta madrugada,urgent,reporte,trauma,,
+buenas noches quiero informacion de planificacion familiar tengo 25 anos como lo llevamos al hospitalll,normal,reporte,preventivo,traslado,25
+mi compadre se traggó cloro,urgent,reporte,envenenamiento,,
+necesito cita con el medico lo atnes posible,pending,cita_pedir,cita,cita,
+CITA quiero mi cita para otro dia,pending,cita_cambiar,cita,cambiar cita,
+CITA necesito una consulta,pending,cita_pedir,cita,cita,
+a un señor le sagra la nariz,pending,reporte,sangrado,,
+disculpe siento q me ahogo,urgent,reporte,respiratorio,,
+buenas noches mi vecina perdió muccha sangre de 50 años,urgent,reporte,sangrado,,50
+URG buenas tardes doctor a mi abuela le late el corazón muy rápido y le duelle el pecho (43 años) cómo lo llevamos al hosptal,urgent,reporte,cardiaco,traslado,43
+URG benas noches mi nuera dice qquiere morirse tine 22 anos,urgent,reporte,crisis_emocional,,22
+mi esposa tiene una herida con pus como lo llevamos al hospiatl,pending,reporte,infeccion,traslado,
+hola mi recien nacdo teine fiebre desde anoche,urgent,reporte,pediatrico,,
+hola cual es el coso de una vacuna,normal,info,informacion,informacion,
+tengo escalofrios y me siento caliente vengana mi casa,pending,reporte,fiebre,visita,
+buenas tegno escalofrios y me siento caliente desde anoche tengo 19,pending,reporte,fiebre,,19
+siento que me ahoo que debo hacer,urgent,reporte,respiratorio,asesoria,
+buen dia a mi vecino le duele la mano,pending,reporte,dolor,,
+a mi comadre le sangra la nariz hace como una hora de 53 anos,pending,reporte,sangrado,,53
+"no se q hacer, mi papa se ve muy malll",pending,reporte,,asesoria,
+tnego escalofríos y me siento caliente,pending,reporte,fiebre,,
+me duele mucho la panza (70 años),pending,reporte,digestivo,,70
+URG perdí mucha sangre tengo 40 qué me puedo tomar,urgent,reporte,sangrado,asesoria,40
+quiero un conrtol del azucar de un companero,normal,reporte,cronico,,
+estoy embarazada y tengo nauses,pending,reporte,embarazo,,
+necesito una consulta,pending,cita_pedir,cita,cita,
+mi recién nacido tiene fiebre desde en la maañana,urgent,reporte,pediatrico,,
+me sangra la nariz tengo 90 anos,pending,reporte,sangrado,,90
+me di un gole en la rodilla cómo lo atiendo,pending,reporte,trauma,asesoria,
+no puedo mover el brazo ni la piierna de un lado desde esta madrugada cómo lo llevamos al hospital,urgent,reporte,neurologico,traslado,
+quiero informacion de planifciacion familiar hace como una horaaa,normal,reporte,preventivo,,
+no sé q hacer mi papá se ve muy mal,pending,reporte,,asesoria,
+mi vecina se sientte mareado,pending,reporte,mareo,,
+BUENAS TARDES DOCTOR MI TIA QUIERE INFORMMACION DE PLANIFICACION FAMILIAR QUE DEBO HACER,normal,reporte,preventivo,asesoria,
+no me entra el aire,urgent,reporte,respiratorio,,
+hola buenas quiero anular mi cita,pending,cita_cancelar,cita,cancelar cita,
+estoy embarazada y estoy sangrando desde hace dos días tengo 16 años,urgent,reporte,embarazo,,16
+no puedo mover el brazo ni la pierna de un lado necesito una ambulancia,urgent,reporte,neurologico,traslado,
+mi abuelo quere información de planificación familiar,normal,reporte,preventivo,,
+buen día esstoy embarazada y tengo náuseas dedse en la mañana (85 años) llamne al doctor,pending,reporte,embarazo,llamada,85
+a mi primo le late el coarzon muy rapido y le duele el pecho (79 anos),urgent,reporte,cardiaco,,79
+una amiga perdio mucha sangre de 29 anosss,urgent,reporte,sangrado,,29
+mi vecino tiene una heria con pus tiene 61 años,pending,reporte,infeccion,,61
+a mi abuelo le duele la mano,pending,reporte,dolor,,
+URG siento que me ahogo hace como una hora,urgent,reporte,respiratorio,,
+quiero mi cita para otro diaaa,pending,cita_cambiar,cita,cambiar cita,
+mi comaadre tiene el azucar baja y le tiemblan las manos desde ayerrr,pending,reporte,cronico,,
+me late el corazón muy rápido y me duele el pecho q me puedo tomar,urgent,reporte,cardiaco,asesoria,
+perdón la molestia quiero morirme tengo 58 años visítenem x favor,urgent,reporte,crisis_emocional,visita,58
+tengo una herida con pus hace como una hora (28 anos) manden una ambulancia,pending,reporte,infeccion,traslado,28
+a mi esposa le duele mucho la panza,pending,reporte,digestivo,,
+perdon la molestia mi papa se esta ahoganod q le puedo dar,urgent,reporte,respiratorio,asesoria,
+mi esposo se siente mareado desde anoche,pending,reporte,mareo,,
+mi papa tiene un resfriado desde el domingo,normal,reporte,respiratorio_leve,,
+quiero información de planiifcación familiar me pueden llamar,normal,reporte,preventivo,llamada,
+URG mi recieen nacido teine fieber hace como una hora,urgent,reporte,pediatrico,,
+me deule mucho la paanza hace como una hora,pending,reporte,digestivo,,
+perdí mcuha sangre,urgent,reporte,sangrado,,
+me surgió algo y no puedo ir a mi citaaa,pending,cita_cancelar,cita,cancelar cita,
+buenas quiero informmacion de planificaccion familiar como lo atiendo,normal,reporte,preventivo,asesoria,
+hola buenas mi vecina quiere informaciion de planificacion familiar desde en la manana tiene 83 anos me pueden marcar,normal,reporte,preventivo,llamada,83
+cual es el costo de las mediicnas,normal,info,informacion,informacion,
+tnego un resfriado,normal,reporte,respiratorio_leve,,
+a mi mama leduele el hombro tiene 64 anos,pending,reporte,dolor,,64
+mi recién nacido tiene fiebre desde hace una semana llamen al dr,urgent,reporte,pediatrico,llamada,
+buenos dias le mordio una serpiente de cascabel a mi nieta,urgent,reporte,envenenamiento,,
+buneas tardes doctor necesito surtir mis pastillas,normal,medicamento,medicamento,medicamento,
+le mordio un perro a mi segra dsde hace dos dias me pueden llamar,pending,reporte,envenenamiento,llamada,
+mi bebe tiene fiebbre,urgent,reporte,pediatrico,,
+hola buenas quiero información de planificación familiar tnego 75 años,normal,reporte,preventivo,,75
+a que hora abrren,normal,info_horario,informacion,informacion,
+tengo un resfriado desde esta maddrugada llamen al doctor,normal,reporte,respiratorio_leve,llamada,
+una señora quiere información de planificación familiar,normal,reporte,preventivo,,
+buenas tardes mi vecina se siente mareado hace como una hora pueden venir a verlo,pending,reporte,mareo,visita,
+a q hora abren,normal,info_horario,informacion,informacion,
+BUENAS NOCHSE UN NINO SE SIENTE MAREADO DE 36 ANOS,pending,reporte,mareo,,36
+abren los dmoingos,normal,info_horario,informacion,informacion,
+buenas nocehs numero equivocado,pending,desconocido,sin_clasificar,,
