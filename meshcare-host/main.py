@@ -1,0 +1,756 @@
+"""MeshCare host v2 (paso 1): mensajes, casos, nodos con zona, personas y bitácora inmutable."""
+import asyncio, base64, hashlib, hmac, json, os, re, secrets, sqlite3, time, unicodedata, urllib.request, uuid
+from contextlib import asynccontextmanager, closing
+from datetime import datetime
+from pathlib import Path
+
+from fastapi import Depends, FastAPI, Header, HTTPException, Request, Response
+from fastapi.responses import FileResponse, RedirectResponse, StreamingResponse
+
+from triage import VERSION, analyze
+
+BASE = Path(__file__).parent
+DB = os.getenv("MESHCARE_DB", str(BASE / "meshcare_v2.db"))      # archivo nuevo: no choca con la BD vieja
+TOKEN = os.getenv("MESHCARE_TOKEN", "")                          # opcional: exige X-Token en /api/sms
+DEFAULT_NODE = os.getenv("DEFAULT_NODE", "villa-norte")          # nodo si el webhook no trae ?node=
+GATEWAY_URL = os.getenv("GATEWAY_URL", "")                       # se asigna al nodo DEFAULT_NODE
+GATEWAY_PATH = os.getenv("GATEWAY_PATH", "/message")
+GATEWAY_USER = os.getenv("GATEWAY_USER", "")
+GATEWAY_PASS = os.getenv("GATEWAY_PASS", "")
+RANK = {"normal": 0, "pending": 1, "urgent": 2}
+HEALTH_PATH = os.getenv("GATEWAY_HEALTH_PATH", "/health")        # ruta para saber si el Android sigue vivo
+FAILOVER_AFTER = int(os.getenv("FAILOVER_AFTER", "45"))          # seg. de espera antes de reenviar por otro nodo
+MONITOR_EVERY = int(os.getenv("MONITOR_EVERY", "20"))            # seg. entre revisiones de nodos
+OFFLINE_AFTER = 120                                              # seg. sin señal = nodo caído
+SESSION_HOURS = int(os.getenv("SESSION_HOURS", "12"))             # duración de una sesión
+ADMIN_NAME = os.getenv("ADMIN_NAME", "Administrador")             # usuario inicial (solo si no hay usuarios)
+ADMIN_PIN = os.getenv("ADMIN_PIN", "")                            # si se omite, se genera y se muestra en la terminal
+HOURS = os.getenv("CLINIC_HOURS", "")                            # opcional: "Lun a Vie 8:00 a 16:00" (respuesta automática)
+
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS nodes(code TEXT PRIMARY KEY, name TEXT, kind TEXT DEFAULT 'android',
+  gateway_url TEXT DEFAULT '', gateway_user TEXT DEFAULT '', gateway_pass TEXT DEFAULT '',
+  battery INTEGER, signal INTEGER, last_seen INTEGER, created_at INTEGER);
+CREATE TABLE IF NOT EXISTS persons(id INTEGER PRIMARY KEY AUTOINCREMENT, phone TEXT UNIQUE, name TEXT, age INTEGER,
+  zone_registered TEXT, consent_at INTEGER, created_at INTEGER);
+CREATE TABLE IF NOT EXISTS doctors(id INTEGER PRIMARY KEY, name TEXT, specialty TEXT, active INTEGER DEFAULT 1);
+CREATE TABLE IF NOT EXISTS cases(id INTEGER PRIMARY KEY AUTOINCREMENT, person_id INTEGER, phone TEXT, kind TEXT, body TEXT,
+  age INTEGER, symptoms TEXT, request TEXT, level TEXT, status TEXT DEFAULT 'new', doctor_id INTEGER, notes TEXT DEFAULT '',
+  node_code TEXT, zone TEXT, ai_level TEXT, ai_symptoms TEXT, ai_request TEXT, confirmed_by TEXT, confirmed_at INTEGER,
+  created_at INTEGER, updated_at INTEGER);
+CREATE TABLE IF NOT EXISTS messages(id INTEGER PRIMARY KEY AUTOINCREMENT, msg_id TEXT UNIQUE, case_id INTEGER,
+  direction TEXT, phone TEXT, body TEXT, node_code TEXT, sent_at INTEGER, node_at INTEGER, received_at INTEGER,
+  dup INTEGER DEFAULT 0);
+CREATE TABLE IF NOT EXISTS outbox(id INTEGER PRIMARY KEY AUTOINCREMENT, phone TEXT, body TEXT, node_code TEXT, case_id INTEGER,
+  send_at INTEGER, status TEXT DEFAULT 'pending', tries INTEGER DEFAULT 0, created_at INTEGER, sent_at INTEGER);
+CREATE TABLE IF NOT EXISTS audit(id INTEGER PRIMARY KEY AUTOINCREMENT, ts INTEGER, actor TEXT, action TEXT, case_id INTEGER,
+  field TEXT, old TEXT, new TEXT, detail TEXT);
+CREATE TABLE IF NOT EXISTS users(id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT UNIQUE, role TEXT, pin_salt TEXT, pin_hash TEXT,
+  doctor_id INTEGER, active INTEGER DEFAULT 1, failed INTEGER DEFAULT 0, locked_until INTEGER, created_at INTEGER);
+CREATE TABLE IF NOT EXISTS sessions(token TEXT PRIMARY KEY, user_id INTEGER, created_at INTEGER, expires_at INTEGER);
+CREATE INDEX IF NOT EXISTS ix_cases_phone ON cases(phone, status);
+CREATE INDEX IF NOT EXISTS ix_msgs_case ON messages(case_id);
+CREATE TRIGGER IF NOT EXISTS audit_no_update BEFORE UPDATE ON audit BEGIN SELECT RAISE(ABORT, 'audit es inmutable'); END;
+CREATE TRIGGER IF NOT EXISTS audit_no_delete BEFORE DELETE ON audit BEGIN SELECT RAISE(ABORT, 'audit es inmutable'); END;
+"""
+
+# ---------- base de datos ----------
+def db():
+    c = sqlite3.connect(DB, timeout=10)
+    c.row_factory = sqlite3.Row
+    c.execute("PRAGMA journal_mode=WAL")
+    return c
+
+def q(sql, args=(), write=False):
+    with closing(db()) as c:
+        cur = c.execute(sql, args)
+        if write:
+            c.commit()
+            return cur.lastrowid
+        return [dict(r) for r in cur.fetchall()]
+
+def one(sql, args=()):
+    r = q(sql, args)
+    return r[0] if r else None
+
+def init_db():
+    with closing(db()) as c:
+        c.executescript(SCHEMA)
+        for tbl, col in (("outbox", "orig_node TEXT"), ("outbox", "lease_until INTEGER"), ("cases", "category TEXT"),
+                         ("cases", "about TEXT"), ("cases", "about_detail TEXT"), ("cases", "confidence REAL"),
+                         ("cases", "reason TEXT"), ("cases", "needs_review INTEGER DEFAULT 0"), ("cases", "intent TEXT"),
+                         ("cases", "ai_source TEXT"), ("audit", "actor_id INTEGER")):
+            try:                                                  # columnas nuevas de los pasos 2 y 3
+                c.execute(f"ALTER TABLE {tbl} ADD COLUMN {col}")
+            except sqlite3.OperationalError:
+                pass
+        if not c.execute("SELECT 1 FROM doctors").fetchone():
+            c.executemany("INSERT INTO doctors(name,specialty,active) VALUES(?,?,?)", [
+                ("Laura Vega", "Medicina familiar", 1), ("Mateo Ruiz", "Cardiología", 1),
+                ("Sara León", "Medicina interna", 0), ("Iván Soto", "Urgencias", 1), ("Ana Costa", "Pediatría", 1)])
+        now = int(time.time())
+        if not c.execute("SELECT 1 FROM nodes WHERE code=?", (DEFAULT_NODE,)).fetchone():
+            c.execute("INSERT INTO nodes(code,name,created_at) VALUES(?,?,?)",
+                      (DEFAULT_NODE, DEFAULT_NODE.replace("-", " ").title(), now))
+        if GATEWAY_URL:
+            c.execute("UPDATE nodes SET gateway_url=?, gateway_user=?, gateway_pass=? WHERE code=?",
+                      (GATEWAY_URL, GATEWAY_USER, GATEWAY_PASS, DEFAULT_NODE))
+        if not c.execute("SELECT 1 FROM users").fetchone():      # primer arranque: crea al administrador inicial
+            pin = ADMIN_PIN or "".join(secrets.choice("0123456789") for _ in range(6))
+            salt, h = hash_pin(pin)
+            c.execute("INSERT INTO users(name,role,pin_salt,pin_hash,created_at) VALUES(?,?,?,?,?)", (ADMIN_NAME, "admin", salt, h, now))
+            print(f"\n  USUARIO INICIAL: {ADMIN_NAME}   PIN: {pin}   (cámbialo al entrar)\n")
+        c.commit()
+
+# ---------- utilidades ----------
+def asc(s):
+    return unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode()
+
+def norm(s):
+    return asc(s).lower().strip()
+
+def slug(s):
+    return re.sub(r"[^a-z0-9-]+", "-", norm(str(s))).strip("-")[:40] or DEFAULT_NODE
+
+def to_epoch(v):
+    if v in (None, ""):
+        return None
+    if isinstance(v, (int, float)) or str(v).isdigit():
+        t = int(float(v))
+        return t // 1000 if t > 10**11 else t
+    try:
+        return int(datetime.fromisoformat(str(v).replace("Z", "+00:00")).timestamp())
+    except ValueError:
+        return None
+
+# ---------- bitácora inmutable (quién hizo qué) ----------
+def log(actor, action, cid=None, field=None, old=None, new=None, detail=None):
+    """actor: texto ('sistema', un teléfono) o el usuario con sesión (dict)."""
+    s = lambda v: None if v is None else str(v)
+    aid, name = (actor["id"], actor["name"]) if isinstance(actor, dict) else (None, actor)
+    q("INSERT INTO audit(ts,actor,action,case_id,field,old,new,detail,actor_id) VALUES(?,?,?,?,?,?,?,?,?)",
+      (int(time.time()), name, action, cid, field, s(old), s(new), detail, aid), True)
+
+# ---------- parser y triage por reglas (paso 3 lo vuelve tolerante) ----------
+REPLIES = {
+    "URG": "MeshCare: recibimos tu alerta. Personal medico fue notificado. Si es grave acude a la clinica o llama al 911.",
+    "CITA": "MeshCare: recibimos tu solicitud de cita. Te confirmaremos por SMS.",
+    "CITA2": "MeshCare: recibimos tu solicitud sobre tu cita. Te confirmaremos por SMS.",
+    "GEN": "MeshCare: recibimos tu mensaje. Alguien de la clinica lo revisara.",
+    "REG": "MeshCare: registro recibido. Responde SI para aceptar el uso de tus datos en tu atencion.",
+    "TXT": "MeshCare: hola. Para una urgencia envia: URG edad y que pasa. Tambien puedes escribir libremente.",
+}
+FOLLOWUP = "MeshCare: no entendimos bien tu mensaje. Responde en un SMS: que pasa, edad y si quieres que te llamen o vayan."
+
+def ack_text(a):
+    if a["level"] == "urgent":
+        return REPLIES["URG"]
+    if a["intent"] == "cita_pedir":
+        return REPLIES["CITA"]
+    if a["intent"] in ("cita_cancelar", "cita_cambiar"):
+        return REPLIES["CITA2"]
+    return REPLIES["GEN"]
+
+def recently_replied(phone, secs=600):
+    """Evita responder en bucle con textos automáticos (saludos, horarios) a la misma persona."""
+    return bool(one("SELECT 1 FROM messages WHERE direction='out' AND case_id IS NULL AND phone=? AND received_at>?",
+                    (phone, int(time.time()) - secs)))
+
+def normalize(d):
+    """Acepta nuestro JSON {id,from,body,ts,sent_ts} y el de la app gateway ({payload:{...}})."""
+    p = d.get("payload") if isinstance(d.get("payload"), dict) else d
+    phone = str(p.get("from") or p.get("phoneNumber") or p.get("sender") or p.get("phone") or "?")
+    body = str(p.get("body") or p.get("message") or p.get("text") or "").strip()
+    node_at = to_epoch(p.get("ts") or p.get("receivedAt"))   # cuándo lo recibió el nodo
+    sent_at = to_epoch(p.get("sent_ts") or p.get("sentAt"))  # cuándo lo envió la persona (si se conoce)
+    mid = str(p.get("id") or p.get("messageId") or d.get("id")
+              or hashlib.sha1(f"{phone}|{body}|{node_at}".encode()).hexdigest()[:16])
+    return phone, body, sent_at, node_at, mid
+
+# ---------- tiempo real (SSE) ----------
+subs = set()
+
+def publish(**ev):
+    for qu in list(subs):
+        try:
+            qu.put_nowait(json.dumps(ev))
+        except asyncio.QueueFull:
+            pass
+
+# ---------- nodos y SMS salientes ----------
+def touch_node(code, now):
+    if not one("SELECT 1 FROM nodes WHERE code=?", (code,)):
+        q("INSERT INTO nodes(code,name,created_at) VALUES(?,?,?)", (code, code.replace("-", " ").title(), now), True)
+    q("UPDATE nodes SET last_seen=? WHERE code=?", (now, code), True)
+    return one("SELECT * FROM nodes WHERE code=?", (code,))
+
+def reply(phone, body, node, case_id=None, send_at=None):
+    """Encola un SMS por el nodo indicado y lo anota en el hilo del caso."""
+    now, body = int(time.time()), asc(body)
+    q("INSERT INTO outbox(phone,body,node_code,case_id,send_at,created_at) VALUES(?,?,?,?,?,?)",
+      (phone, body, node, case_id, send_at or now, now), True)
+    q("INSERT INTO messages(msg_id,case_id,direction,phone,body,node_code,received_at) VALUES(?,?,?,?,?,?,?)",
+      ("out-" + uuid.uuid4().hex[:12], case_id, "out", phone, body, node, now), True)
+
+def gateway_send(url, user, pw, phone, body):
+    data = json.dumps({"textMessage": {"text": body}, "phoneNumbers": [phone]}).encode()
+    req = urllib.request.Request(url.rstrip("/") + GATEWAY_PATH, data=data, headers={"Content-Type": "application/json"})
+    if user:
+        req.add_header("Authorization", "Basic " + base64.b64encode(f"{user}:{pw}".encode()).decode())
+    try:
+        with urllib.request.urlopen(req, timeout=8) as r:
+            return 200 <= r.status < 300
+    except Exception:
+        return False
+
+def gateway_alive(n):
+    req = urllib.request.Request(n["gateway_url"].rstrip("/") + HEALTH_PATH)
+    if n["gateway_user"]:
+        req.add_header("Authorization", "Basic " + base64.b64encode(
+            f"{n['gateway_user']}:{n['gateway_pass']}".encode()).decode())
+    try:
+        with urllib.request.urlopen(req, timeout=5) as r:
+            return 200 <= r.status < 300
+    except Exception:
+        return False
+
+def failover(now):
+    """SMS pendiente cuyo nodo está caído (o falla el envío): se pasa a otro nodo en línea que pueda enviarlo."""
+    alts = q("SELECT code FROM nodes WHERE last_seen>? AND (gateway_url!='' OR kind='esp32') ORDER BY last_seen DESC",
+             (now - OFFLINE_AFTER,))
+    if not alts:
+        return
+    stuck = q("""SELECT o.id, o.case_id, o.node_code FROM outbox o JOIN nodes n ON n.code=o.node_code
+                 WHERE o.status='pending' AND o.created_at<?
+                 AND (n.last_seen IS NULL OR n.last_seen<? OR o.tries>=3)""", (now - FAILOVER_AFTER, now - OFFLINE_AFTER))
+    for o in stuck:
+        alt = next((a["code"] for a in alts if a["code"] != o["node_code"]), None)
+        if alt:
+            q("UPDATE outbox SET node_code=?, orig_node=COALESCE(orig_node,?), tries=0, send_at=? WHERE id=?",
+              (alt, o["node_code"], now, o["id"]), True)
+            log("sistema", "SMS reenviado por otro nodo", o["case_id"], "nodo", o["node_code"], alt)
+            publish(t="node")
+
+async def outbox_worker():
+    while True:
+        await asyncio.sleep(3)
+        now = int(time.time())
+        q("UPDATE outbox SET status='pending' WHERE status='sending' AND lease_until<?", (now,), True)
+        q("UPDATE outbox SET status='expired' WHERE status='pending' AND created_at<?", (now - 86400,), True)
+        failover(now)
+        rows = q("""SELECT o.*, n.gateway_url g, n.gateway_user u, n.gateway_pass p FROM outbox o
+                    JOIN nodes n ON n.code=o.node_code
+                    WHERE o.status='pending' AND o.send_at<=? AND n.gateway_url!=''
+                    ORDER BY o.id LIMIT 5""", (now,))
+        for m in rows:
+            ok = await asyncio.to_thread(gateway_send, m["g"], m["u"], m["p"], m["phone"], m["body"])
+            if ok:
+                q("UPDATE outbox SET status='sent', sent_at=? WHERE id=?", (int(time.time()), m["id"]), True)
+            else:   # reintenta con pausa creciente (máx. 60 s); nunca se rinde antes de expirar a las 24 h
+                q("UPDATE outbox SET tries=tries+1, send_at=? WHERE id=?",
+                  (now + min(60, 5 * (m["tries"] + 1)), m["id"]), True)
+
+node_state = {}
+
+async def node_monitor():
+    """Pregunta a los nodos Android si siguen vivos y avisa a la clínica cuando un nodo cae o regresa."""
+    while True:
+        await asyncio.sleep(MONITOR_EVERY)
+        for n in q("SELECT * FROM nodes WHERE gateway_url!=''"):
+            if await asyncio.to_thread(gateway_alive, n):
+                q("UPDATE nodes SET last_seen=? WHERE code=?", (int(time.time()), n["code"]), True)
+        now = int(time.time())
+        for n in q("SELECT code,name,last_seen FROM nodes"):
+            on = bool(n["last_seen"]) and now - n["last_seen"] < OFFLINE_AFTER
+            if n["code"] in node_state and node_state[n["code"]] != on:
+                log("sistema", "nodo recuperado" if on else "nodo sin señal", detail=n["name"])
+                publish(t="node")
+            node_state[n["code"]] = on
+
+@asynccontextmanager
+async def lifespan(app):
+    init_db()
+    tasks = [asyncio.create_task(outbox_worker()), asyncio.create_task(node_monitor())]
+    yield
+    for t in tasks:
+        t.cancel()
+
+app = FastAPI(lifespan=lifespan)
+
+# ---------- ingesta de SMS ----------
+@app.post("/api/sms")
+async def sms_in(request: Request, node: str = "", x_token: str = Header(default="")):
+    """Webhook por nodo: http://HOST/api/sms?node=villa-norte  (sin ?node usa DEFAULT_NODE)."""
+    if TOKEN and x_token != TOKEN:
+        raise HTTPException(401, "token invalido")
+    d = await request.json()
+    phone, body, sent_at, node_at, mid = normalize(d)
+    if not body:
+        raise HTTPException(400, "mensaje vacio")
+    now = int(time.time())
+    code = slug(node or d.get("node") or DEFAULT_NODE)
+    nd = touch_node(code, now)
+    dup = bool(one("SELECT 1 FROM messages WHERE direction='in' AND phone=? AND lower(body)=lower(?) AND received_at>?",
+                   (phone, body, now - 60)))
+    echo = body.startswith("MeshCare:") or bool(one(      # eco: el teléfono recibió un SMS que enviamos nosotros
+        "SELECT 1 FROM messages WHERE direction='out' AND phone=? AND body=? AND received_at>?",
+        (phone, asc(body), now - 3600)))
+    dup = dup or echo                                     # se guarda, pero no crea ni modifica casos
+    try:
+        msg_row = q("INSERT INTO messages(msg_id,direction,phone,body,node_code,sent_at,node_at,received_at,dup) "
+                    "VALUES(?,?,?,?,?,?,?,?,?)", (mid, "in", phone, body, code, sent_at, node_at, now, int(dup)), True)
+    except sqlite3.IntegrityError:            # reintento del nodo (cola FIFO): ya lo teníamos
+        return {"ok": True, "duplicate": True}
+    if dup:                                   # texto idéntico en menos de 1 min: se guarda, no crea efectos
+        return {"ok": True, "duplicate": True, "stored": True}
+
+    a = analyze(body)
+    kind = a["kind"]
+    person = one("SELECT * FROM persons WHERE phone=?", (phone,))
+
+    if kind == "REG":                         # registro: nombre y edad opcionales
+        if person:
+            q("UPDATE persons SET name=COALESCE(NULLIF(?,''),name), age=COALESCE(?,age) WHERE id=?",
+              (a["symptoms"][:60], a["age"], person["id"]), True)
+        else:
+            q("INSERT INTO persons(phone,name,age,zone_registered,created_at) VALUES(?,?,?,?,?)",
+              (phone, a["symptoms"][:60], a["age"], nd["name"], now), True)
+        log(phone, "registro", detail=f"zona {nd['name']}")
+        reply(phone, REPLIES["REG"], code)
+        publish(t="person")
+        return {"ok": True, "registered": True}
+    if kind in ("SI", "NO"):                  # SI acepta consentimiento; citas se maneja en el paso 6
+        if kind == "SI" and person and not person["consent_at"]:
+            q("UPDATE persons SET consent_at=? WHERE id=?", (now, person["id"]), True)
+            log(phone, "consentimiento aceptado")
+            reply(phone, "MeshCare: gracias, consentimiento registrado.", code)
+        return {"ok": True}
+    if a["intent"] in ("agradecimiento", "opcion"):   # sin caso (las opciones 1/2/3 se usan en citas, paso 6)
+        return {"ok": True, "ignored": a["intent"]}
+    if a["intent"] == "saludo" or (a["intent"] == "info_horario" and HOURS):
+        if not recently_replied(phone):
+            reply(phone, f"MeshCare: horario de la clinica: {HOURS}" if a["intent"] == "info_horario" else REPLIES["TXT"], code)
+        return {"ok": True, "intent": a["intent"]}
+
+    cands = [t for t in (sent_at, node_at) if t and now - 7 * 86400 <= t <= now + 60]
+    created = min(cands + [now])              # el cronómetro cuenta desde el momento más antiguo confiable
+    op = one("SELECT * FROM cases WHERE phone=? AND status!='resolved' ORDER BY id DESC LIMIT 1", (phone,))
+    if op:                                    # misma persona con caso abierto: se agrupa
+        cid, new_level = op["id"], op["level"]
+        higher = RANK[a["level"]] > RANK[new_level]
+        if higher:
+            new_level = a["level"]            # la gravedad solo sube sola, nunca baja
+        syms = op["symptoms"] or ""
+        if a["symptoms"] and a["symptoms"].lower() not in syms.lower():
+            syms = f"{syms}; {a['symptoms']}".strip("; ")
+        cat = a["category"] if (higher or not op["category"]) else op["category"]
+        reason = op["reason"] or ""
+        if a["reason"] and a["reason"] not in reason:
+            reason = f"{reason} | {a['reason']}".strip(" |")
+        review = 0 if a["confidence"] >= 0.6 else (op["needs_review"] or 0)
+        q("""UPDATE cases SET level=?, symptoms=?, age=COALESCE(age,?),
+             request=CASE WHEN COALESCE(request,'')='' THEN ? ELSE request END, category=?, reason=?, needs_review=?,
+             about=COALESCE(NULLIF(about,''),?), about_detail=COALESCE(NULLIF(about_detail,''),?),
+             confidence=MAX(COALESCE(confidence,0),?), updated_at=? WHERE id=?""",
+          (new_level, syms, a["age"], a["request"], cat, reason, review, a["about"], a["about_detail"],
+           a["confidence"], now, cid), True)
+        if not op["confirmed_at"]:            # mientras nadie confirme, la sugerencia se mantiene al día
+            q("UPDATE cases SET ai_level=level, ai_symptoms=symptoms, ai_request=request WHERE id=?", (cid,), True)
+        q("UPDATE messages SET case_id=? WHERE id=?", (cid, msg_row), True)
+        log("sistema", "mensaje agregado", cid, detail=body[:80])
+        if new_level != op["level"]:
+            log("sistema", "gravedad subió", cid, "level", op["level"], new_level)
+            if op["confirmed_at"]:
+                q("UPDATE cases SET confirmed_by=NULL, confirmed_at=NULL WHERE id=?", (cid,), True)
+                log("sistema", "requiere nueva confirmación", cid, detail="la gravedad subió tras confirmar")
+        level, followup = new_level, bool(review) and new_level != "urgent"
+    else:
+        age = a["age"] if a["age"] is not None else (person["age"] if person else None)
+        cid = q("""INSERT INTO cases(person_id,phone,kind,body,age,symptoms,request,level,node_code,zone,
+                   ai_level,ai_symptoms,ai_request,category,about,about_detail,confidence,reason,needs_review,intent,
+                   created_at,updated_at) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                (person["id"] if person else None, phone, kind, body, age, a["symptoms"], a["request"], a["level"], code,
+                 nd["name"], a["level"], a["symptoms"], a["request"], a["category"], a["about"], a["about_detail"],
+                 a["confidence"], a["reason"], int(a["needs_review"]), a["intent"], created, now), True)
+        q("UPDATE messages SET case_id=? WHERE id=?", (cid, msg_row), True)
+        q("UPDATE cases SET ai_source=? WHERE id=?", (VERSION, cid), True)
+        log("sistema", "caso creado", cid, detail=f"sugerencia: {a['level']} · {a['category'] or '-'} · "
+            f"{a['symptoms'] or '-'} · confianza {a['confidence']:.0%}")
+        if a["human_only"]:                   # riesgo para la vida: sin plantilla automática, una persona llama ya
+            log("sistema", "riesgo para la vida: llamar de inmediato", cid)
+        else:
+            reply(phone, ack_text(a), code, cid)
+        level, followup = a["level"], a["needs_review"] and a["level"] != "urgent"
+    if followup and not one("SELECT 1 FROM messages WHERE direction='out' AND case_id=? AND body=?", (cid, asc(FOLLOWUP))):
+        reply(phone, FOLLOWUP, code, cid)     # urgente se revisa; lo demás se pregunta (una sola vez)
+    publish(t="case", id=cid, level=level)
+    return {"ok": True, "id": cid, "level": level}
+
+# ---------- sesión y permisos ----------
+ROLES = {"admin": "administración", "staff": "personal de salud"}
+SUMMARY = ("id", "level", "category", "symptoms", "age", "zone", "created_at", "status", "request", "doctor_id",
+           "needs_review", "about_detail")
+
+def sha(s):
+    return hashlib.sha256(s.encode()).hexdigest()
+
+def hash_pin(pin, salt=None):
+    salt = salt or secrets.token_hex(8)
+    return salt, hashlib.pbkdf2_hmac("sha256", str(pin).encode(), salt.encode(), 100_000).hex()
+
+def current_user(request: Request):
+    tok = request.cookies.get("mc_session")
+    if tok:
+        u = one("""SELECT u.* FROM sessions s JOIN users u ON u.id=s.user_id
+                   WHERE s.token=? AND s.expires_at>? AND u.active=1""", (sha(tok), int(time.time())))
+        if u:
+            return u
+    raise HTTPException(401, "inicia sesión")
+
+def need(*roles):
+    def dep(user=Depends(current_user)):
+        if roles and user["role"] not in roles:
+            raise HTTPException(403, "sin permiso")
+        return user
+    return dep
+
+def node_auth(x_token: str = Header(default="")):
+    if TOKEN and x_token != TOKEN:
+        raise HTTPException(401, "token invalido")
+
+def own_case(user, cid):
+    """El personal de salud solo toca los casos que tiene asignados."""
+    c = one("SELECT * FROM cases WHERE id=?", (cid,))
+    if not c:
+        raise HTTPException(404, "no encontrado")
+    if user["role"] == "staff" and c["doctor_id"] != user["doctor_id"]:
+        raise HTTPException(403, "este caso no está asignado a ti")
+    return c
+
+@app.get("/api/login/users")
+async def login_users():
+    return q("SELECT id, name, role FROM users WHERE active=1 ORDER BY name")
+
+@app.post("/api/login")
+async def login(request: Request, response: Response):
+    d = await request.json()
+    u, now = one("SELECT * FROM users WHERE id=? AND active=1", (d.get("user_id"),)), int(time.time())
+    if not u:
+        raise HTTPException(401, "usuario o PIN incorrecto")
+    if (u["locked_until"] or 0) > now:
+        raise HTTPException(429, "Demasiados intentos. Intenta de nuevo en unos minutos.")
+    if not hmac.compare_digest(hash_pin(d.get("pin", ""), u["pin_salt"])[1], u["pin_hash"]):
+        fails = (u["failed"] or 0) + 1
+        lock = now + 300 if fails >= 5 else None
+        q("UPDATE users SET failed=?, locked_until=? WHERE id=?", (0 if lock else fails, lock, u["id"]), True)
+        log(u["name"], "intento de sesión fallido" + (" (cuenta bloqueada 5 min)" if lock else ""))
+        raise HTTPException(401, "usuario o PIN incorrecto")
+    q("UPDATE users SET failed=0, locked_until=NULL WHERE id=?", (u["id"],), True)
+    tok = secrets.token_urlsafe(32)
+    q("INSERT INTO sessions(token,user_id,created_at,expires_at) VALUES(?,?,?,?)", (sha(tok), u["id"], now, now + SESSION_HOURS * 3600), True)
+    response.set_cookie("mc_session", tok, max_age=SESSION_HOURS * 3600, httponly=True, samesite="lax")
+    log(u, "inició sesión")
+    return {"ok": True, "role": u["role"], "name": u["name"]}
+
+@app.post("/api/logout")
+async def logout(request: Request, response: Response):
+    tok = request.cookies.get("mc_session")
+    if tok:
+        q("DELETE FROM sessions WHERE token=?", (sha(tok),), True)
+    response.delete_cookie("mc_session")
+    return {"ok": True}
+
+@app.get("/api/me")
+async def me(user=Depends(current_user)):
+    return {"id": user["id"], "name": user["name"], "role": user["role"], "doctor_id": user["doctor_id"]}
+
+@app.post("/api/me/pin")
+async def change_pin(request: Request, user=Depends(current_user)):
+    d = await request.json()
+    if not hmac.compare_digest(hash_pin(d.get("old", ""), user["pin_salt"])[1], user["pin_hash"]):
+        raise HTTPException(401, "el PIN actual no coincide")
+    if not re.fullmatch(r"\d{4,6}", str(d.get("new", ""))):
+        raise HTTPException(400, "el PIN nuevo debe tener de 4 a 6 dígitos")
+    salt, h = hash_pin(d["new"])
+    q("UPDATE users SET pin_salt=?, pin_hash=? WHERE id=?", (salt, h, user["id"]), True)
+    log(user, "cambió su PIN")
+    return {"ok": True}
+
+# ---------- usuarios (solo administración) ----------
+@app.get("/api/users")
+async def users(user=Depends(need("admin"))):
+    return q("""SELECT u.id,u.name,u.role,u.active,u.doctor_id,(COALESCE(u.locked_until,0)>?) AS locked,d.specialty
+                FROM users u LEFT JOIN doctors d ON d.id=u.doctor_id ORDER BY u.name""", (int(time.time()),))
+
+@app.post("/api/users")
+async def user_create(request: Request, user=Depends(need("admin"))):
+    d = await request.json()
+    name, role, pin = str(d.get("name", "")).strip()[:60], d.get("role"), str(d.get("pin", ""))
+    if not name or role not in ROLES or not re.fullmatch(r"\d{4,6}", pin):
+        raise HTTPException(400, "nombre, rol y PIN de 4 a 6 dígitos son obligatorios")
+    if one("SELECT 1 FROM users WHERE lower(name)=lower(?)", (name,)):
+        raise HTTPException(409, "ya existe un usuario con ese nombre")
+    doctor_id = None
+    if role == "staff":
+        if d.get("doctor_id"):
+            if not one("SELECT 1 FROM doctors WHERE id=?", (d["doctor_id"],)) or one("SELECT 1 FROM users WHERE doctor_id=?", (d["doctor_id"],)):
+                raise HTTPException(400, "ese médico no existe o ya tiene usuario")
+            doctor_id = int(d["doctor_id"])
+        else:
+            doctor_id = q("INSERT INTO doctors(name,specialty,active) VALUES(?,?,1)",
+                          (name, str(d.get("specialty", ""))[:60] or "Medicina general"), True)
+    salt, h = hash_pin(pin)
+    uid = q("INSERT INTO users(name,role,pin_salt,pin_hash,doctor_id,created_at) VALUES(?,?,?,?,?,?)",
+            (name, role, salt, h, doctor_id, int(time.time())), True)
+    log(user, "creó usuario", detail=f"{name} ({ROLES[role]})")
+    publish(t="doctor")
+    return {"ok": True, "id": uid}
+
+@app.patch("/api/users/{uid}")
+async def user_edit(uid: int, request: Request, user=Depends(need("admin"))):
+    d = await request.json()
+    u = one("SELECT * FROM users WHERE id=?", (uid,))
+    if not u:
+        raise HTTPException(404, "no encontrado")
+    if "active" in d and not int(d["active"]) and u["role"] == "admin" and \
+            not one("SELECT 1 FROM users WHERE role='admin' AND active=1 AND id!=?", (uid,)):
+        raise HTTPException(400, "no puedes desactivar al único administrador")
+    if "active" in d:
+        q("UPDATE users SET active=? WHERE id=?", (int(d["active"]), uid), True)
+        if not int(d["active"]):
+            q("DELETE FROM sessions WHERE user_id=?", (uid,), True)
+        log(user, "activó usuario" if int(d["active"]) else "desactivó usuario", detail=u["name"])
+    if "pin" in d:
+        if not re.fullmatch(r"\d{4,6}", str(d["pin"])):
+            raise HTTPException(400, "el PIN debe tener de 4 a 6 dígitos")
+        salt, h = hash_pin(d["pin"])
+        q("UPDATE users SET pin_salt=?, pin_hash=?, failed=0, locked_until=NULL WHERE id=?", (salt, h, uid), True)
+        q("DELETE FROM sessions WHERE user_id=?", (uid,), True)
+        log(user, "restableció el PIN de", detail=u["name"])
+    return {"ok": True}
+
+# ---------- casos ----------
+CASE_SQL = """SELECT c.*, d.name AS doctor, p.name AS person_name, p.zone_registered AS registered_zone,
+              n.name AS node_name FROM cases c LEFT JOIN doctors d ON d.id=c.doctor_id
+              LEFT JOIN persons p ON p.phone=c.phone LEFT JOIN nodes n ON n.code=c.node_code"""
+
+def summary(c):
+    return {**{k: c.get(k) for k in SUMMARY}, "restricted": True}
+
+@app.get("/api/cases")
+async def cases(doctor_id: int | None = None, status: str | None = None, user=Depends(current_user)):
+    sql, args = CASE_SQL + " WHERE 1=1", []
+    if doctor_id:
+        sql += " AND c.doctor_id=?"; args.append(doctor_id)
+    if status == "open":
+        sql += " AND c.status!='resolved'"
+    elif status:
+        sql += " AND c.status=?"; args.append(status)
+    sql += " ORDER BY CASE c.level WHEN 'urgent' THEN 0 WHEN 'pending' THEN 1 ELSE 2 END, c.created_at DESC LIMIT 200"
+    rows = q(sql, args)
+    if user["role"] == "staff":       # lo suyo completo; lo sin asignar, solo un resumen; lo ajeno no se ve
+        rows = [c if c["doctor_id"] == user["doctor_id"] else summary(c)
+                for c in rows if c["doctor_id"] == user["doctor_id"] or (c["doctor_id"] is None and c["status"] != "resolved")]
+    return rows
+
+@app.get("/api/cases/{cid}")
+async def case_detail(cid: int, user=Depends(current_user)):
+    c = one(CASE_SQL + " WHERE c.id=?", (cid,))
+    if not c:
+        raise HTTPException(404, "no encontrado")
+    if user["role"] == "staff" and c["doctor_id"] != user["doctor_id"]:
+        if c["doctor_id"] is None and c["status"] != "resolved":
+            return summary(c)
+        raise HTTPException(403, "este caso no está asignado a ti")
+    c["messages"] = q("SELECT * FROM messages WHERE case_id=? ORDER BY id", (cid,))
+    c["audit"] = q("SELECT * FROM audit WHERE case_id=? ORDER BY id", (cid,))
+    return c
+
+EDITABLE = ("level", "symptoms", "request", "age", "notes", "category", "about")
+
+def apply_edit(cid, d, actor):
+    c = one("SELECT * FROM cases WHERE id=?", (cid,))
+    for f in EDITABLE:
+        if f not in d:
+            continue
+        val = (int(d[f]) if str(d[f]).isdigit() else None) if f == "age" else str(d[f])
+        if f == "level" and val not in RANK:
+            continue
+        if val != c[f] and not (val == "" and c[f] is None):
+            q(f"UPDATE cases SET {f}=?, updated_at=? WHERE id=?", (val, int(time.time()), cid), True)
+            log(actor, "editó campo", cid, f, c[f], val)
+
+@app.patch("/api/cases/{cid}")
+async def edit(cid: int, request: Request, user=Depends(need("admin", "staff"))):
+    own_case(user, cid)
+    apply_edit(cid, await request.json(), user)
+    publish(t="case", id=cid, level="edit")
+    return {"ok": True}
+
+@app.post("/api/cases/{cid}/confirm")
+async def confirm(cid: int, request: Request, user=Depends(need("admin", "staff"))):
+    """Una persona confirma (con o sin cambios) la sugerencia. Lo que sugirió el sistema se conserva en ai_*."""
+    own_case(user, cid)
+    apply_edit(cid, await request.json(), user)
+    now = int(time.time())
+    q("UPDATE cases SET confirmed_by=?, confirmed_at=?, updated_at=? WHERE id=?", (user["name"], now, now, cid), True)
+    log(user, "confirmó sugerencia", cid)
+    publish(t="case", id=cid, level="confirmed")
+    return {"ok": True}
+
+@app.post("/api/cases/{cid}/assign")
+async def assign(cid: int, request: Request, user=Depends(need("admin", "staff"))):
+    d = await request.json()
+    c = one("SELECT * FROM cases WHERE id=?", (cid,))
+    if not c:
+        raise HTTPException(404, "no encontrado")
+    doc_id = d.get("doctor_id")
+    if user["role"] == "staff":        # el personal de salud solo puede tomar casos sin asignar (o ya suyos)
+        if c["doctor_id"] not in (None, user["doctor_id"]):
+            raise HTTPException(403, "este caso ya está asignado a otra persona")
+        doc_id = user["doctor_id"]
+    doc = one("SELECT * FROM doctors WHERE id=?", (doc_id,))
+    if not doc:
+        raise HTTPException(404, "médico no encontrado")
+    q("UPDATE cases SET doctor_id=?, status='assigned', updated_at=? WHERE id=?", (doc["id"], int(time.time()), cid), True)
+    log(user, "asignó médico" if user["role"] == "admin" else "tomó el caso", cid, "doctor_id", c["doctor_id"], doc["id"], doc["name"])
+    if c["level"] == "urgent":
+        reply(c["phone"], f"MeshCare: {doc['name']} atiende tu caso. Mantente en contacto.", c["node_code"], cid)
+    publish(t="case", id=cid, level="assigned")
+    return {"ok": True}
+
+@app.post("/api/cases/{cid}/resolve")
+async def resolve(cid: int, user=Depends(need("admin", "staff"))):
+    own_case(user, cid)
+    q("UPDATE cases SET status='resolved', updated_at=? WHERE id=?", (int(time.time()), cid), True)
+    log(user, "resolvió caso", cid)
+    publish(t="case", id=cid, level="resolved")
+    return {"ok": True}
+
+# ---------- médicos, nodos, personas, bitácora ----------
+@app.get("/api/doctors")
+async def doctors(user=Depends(current_user)):
+    return q("SELECT * FROM doctors ORDER BY id")
+
+@app.post("/api/doctors/{did}/toggle")
+async def toggle_doctor(did: int, user=Depends(need("admin"))):
+    q("UPDATE doctors SET active=1-active WHERE id=?", (did,), True)
+    log(user, "cambió disponibilidad de médico", detail=f"doctor {did}")
+    publish(t="doctor")
+    return {"ok": True}
+
+@app.get("/api/nodes")
+async def nodes(user=Depends(need("admin"))):
+    now = int(time.time())
+    rows = q("SELECT code,name,kind,battery,signal,last_seen,(gateway_url!='') AS has_gateway FROM nodes ORDER BY name")
+    today = {r["node_code"]: r["n"] for r in q(
+        "SELECT node_code, COUNT(*) n FROM messages WHERE direction='in' AND received_at>? GROUP BY node_code", (now - 86400,))}
+    queued = {r["node_code"]: r["n"] for r in q(
+        "SELECT node_code, COUNT(*) n FROM outbox WHERE status='pending' GROUP BY node_code")}
+    for r in rows:
+        r["online"] = bool(r["last_seen"]) and now - r["last_seen"] < OFFLINE_AFTER
+        r["msgs_today"], r["queued"] = today.get(r["code"], 0), queued.get(r["code"], 0)
+        r["stuck"] = r["queued"] > 0 and not r["online"]   # SMS en espera y el nodo no responde
+    return rows
+
+# Endpoints de máquina (nodos ESP32): se protegen con el token compartido MESHCARE_TOKEN, no con sesión.
+@app.post("/api/nodes/{code}/heartbeat", dependencies=[Depends(node_auth)])
+async def heartbeat(code: str, request: Request):
+    d = await request.json() if request.headers.get("content-length", "0") != "0" else {}
+    touch_node(slug(code), int(time.time()))
+    q("UPDATE nodes SET battery=COALESCE(?,battery), signal=COALESCE(?,signal) WHERE code=?",
+      (d.get("battery"), d.get("signal"), slug(code)), True)
+    publish(t="node")
+    return {"ok": True, "server_time": int(time.time())}   # el ESP32 usa server_time para ajustar su reloj
+
+@app.get("/api/nodes/{code}/outbox", dependencies=[Depends(node_auth)])
+async def node_pull(code: str):
+    """El ESP32 pregunta qué SMS enviar. Preguntar también cuenta como latido."""
+    code, now = slug(code), int(time.time())
+    touch_node(code, now)
+    q("UPDATE nodes SET kind='esp32' WHERE code=? AND gateway_url=''", (code,), True)
+    rows = q("SELECT id, phone, body FROM outbox WHERE node_code=? AND status='pending' AND send_at<=? ORDER BY id LIMIT 5",
+             (code, now))
+    for r in rows:   # se "presta" 60 s; si el ESP32 no confirma, vuelve a quedar pendiente
+        q("UPDATE outbox SET status='sending', lease_until=? WHERE id=?", (now + 60, r["id"]), True)
+    return {"server_time": now, "messages": rows}
+
+@app.post("/api/outbox/{oid}/ack", dependencies=[Depends(node_auth)])
+async def outbox_ack(oid: int, request: Request):
+    d = await request.json()
+    now = int(time.time())
+    if d.get("ok"):
+        q("UPDATE outbox SET status='sent', sent_at=? WHERE id=?", (now, oid), True)
+    else:
+        q("UPDATE outbox SET status='pending', tries=tries+1, send_at=? WHERE id=?", (now + 30, oid), True)
+    return {"ok": True}
+
+@app.patch("/api/nodes/{code}")
+async def patch_node(code: str, request: Request, user=Depends(need("admin"))):
+    d = await request.json()
+    for f in ("name", "kind", "gateway_url", "gateway_user", "gateway_pass"):
+        if f in d:
+            q(f"UPDATE nodes SET {f}=? WHERE code=?", (str(d[f]), code), True)
+    log(user, "editó nodo", detail=code)
+    return {"ok": True}
+
+@app.get("/api/persons")
+async def persons(user=Depends(need("admin"))):
+    return q("SELECT * FROM persons ORDER BY id DESC LIMIT 200")
+
+@app.get("/api/audit")
+async def audit(case_id: int | None = None, user=Depends(need("admin"))):
+    if case_id:
+        return q("SELECT * FROM audit WHERE case_id=? ORDER BY id", (case_id,))
+    return q("SELECT * FROM audit ORDER BY id DESC LIMIT 200")
+
+@app.get("/api/outbox")
+async def outbox(user=Depends(need("admin"))):
+    return q("SELECT * FROM outbox ORDER BY id DESC LIMIT 10")
+
+@app.get("/api/stream")
+async def stream(user=Depends(current_user)):
+    qu = asyncio.Queue(maxsize=50)
+    subs.add(qu)
+    async def gen():
+        try:
+            yield "retry: 2000\n\n"
+            while True:
+                try:
+                    yield f"data: {await asyncio.wait_for(qu.get(), 15)}\n\n"
+                except asyncio.TimeoutError:
+                    yield ": ping\n\n"
+        finally:
+            subs.discard(qu)
+    return StreamingResponse(gen(), media_type="text/event-stream",
+                             headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
+
+# ---------- vistas ----------
+def page(request, name, role):
+    try:
+        u = current_user(request)
+    except HTTPException:
+        return RedirectResponse("/login")
+    if u["role"] != role:
+        return RedirectResponse("/clinic" if u["role"] == "admin" else "/doctor")
+    return FileResponse(BASE / "static" / name)
+
+@app.get("/")
+async def root():
+    return RedirectResponse("/login")
+
+@app.get("/login")
+async def login_page():
+    return FileResponse(BASE / "static" / "login.html")
+
+@app.get("/clinic")
+async def clinic(request: Request):
+    return page(request, "clinic.html", "admin")
+
+@app.get("/doctor")
+async def doctor(request: Request):
+    return page(request, "doctor.html", "staff")
+
+@app.get("/favicon.ico")
+async def favicon():
+    return Response(status_code=204)
