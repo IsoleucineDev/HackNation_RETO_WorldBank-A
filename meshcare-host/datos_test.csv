@@ -1,0 +1,601 @@
+﻿texto,nivel,intencion,categoria,solicitud,edad
+mi bebe de 5 meses tiene fiebre desde anocheee,urgent,reporte,pediatrico,,0
+se me acabo la medicina,normal,medicamento,medicamento,medicamento,
+CITA me pueden pasar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
+TENGO DIARREA Y VÓMITO,pending,reporte,digestivo,,
+tengo diarrea y vomito manden a un doctorrr,pending,reporte,digestivo,visita,
+TENGO DIARREA Y VOMITO DESDE ANOCE LLAMEN AL DOCTOR,pending,reporte,digestivo,llamada,
+cancelen mi cita por fvr,pending,cita_cancelar,cita,cancelar cita,
+mi bebé de 5 meses tiene fiebre desde anoche,urgent,reporte,pediatrico,,0
+x favor ayuda quiero ponerme la vacuna de la gripa hay forma de llevarlo al hospitalll,normal,reporte,preventivo,traslado,
+URG mi mama dice q ya no quiere vivir tiene 84 anos que debo hacer,urgent,reporte,crisis_emocional,asesoria,84
+tengo convulsiones,urgent,reporte,neurologico,,
+BUENAS CUÁL ES EL HORARIO DE LA CLÍNICA,normal,info_horario,informacion,informacion,
+por favor manden una ambulancia mi papa no respira,urgent,reporte,respiratorio,traslado,
+tomé veneno x error,urgent,reporte,envenenamiento,,
+URG buenos días ya no quieor vivirrr,urgent,reporte,crisis_emocional,,
+quiero ponerme la vacuna de la gripa,normal,reporte,preventivo,,
+creo que me da un infartooo,urgent,reporte,cardiaco,,
+URG tengo convulsiones tengo 53 años,urgent,reporte,neurologico,,53
+muchas gracias dotorrr,normal,agradecimiento,,,
+tengo diarrea y vómto qué hago,pending,reporte,digestivo,asesoria,
+URG CREO QUE ME DA UN INFARTO PUEDEN VENIR A VERLO,urgent,reporte,cardiaco,visita,
+"por favor manden una ambulancia, mi papá no respira",urgent,reporte,respiratorio,traslado,
+CREO QUE ME DA UN INFARTO,urgent,reporte,cardiaco,,
+me pueden pasar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
+una señora dice q ya no quiere vivir dsede en la mañana,urgent,reporte,crisis_emocional,,
+hola cual es el horario de la clinicca,normal,info_horario,informacion,informacion,
+cuál es el horario de la cllínicaaa,normal,info_horario,informacion,informacion,
+ayuda por favor,pending,desconocido,ayuda,,
+x favor ayuad a mi hijo le duele la cabeza tiene 21 anos,pending,reporte,dolor,,21
+me duele mucho el estómago tengo 22 años llámenme por favor,pending,reporte,digestivo,llamada,22
+por favor ayuda a mi mama le duee la cabeza,pending,reporte,dolor,,
+me caí de un techo y no me pueddo mover,urgent,reporte,trauma,,
+BUENAS TARDES DOCTOR UN NINO DICE QUE YA NO QUIERE VIVIR DESDE AYER TIENE 49 ANOSSS,urgent,reporte,crisis_emocional,,49
+doctor me pueeden psaar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
+mi papá tiene convulsiones dessde hace una seana tiene 31 años qué le pueod darrr,urgent,reporte,neurologico,asesoria,31
+hola asdfgh,pending,desconocido,sin_clasificar,,
+mi bebe de 5 meses tiene fiebre desde anoche,urgent,reporte,pediatrico,,0
+tengo una herida que no cierra desde anoche llámenme x favor,pending,reporte,trauma,llamada,
+BUENAS TARDES DOCTOR QUIERO VACUNAR A MI HERMANA,normal,reporte,preventivo,,
+ya no quiero vivir manden una ambulancia,urgent,reporte,crisis_emocional,traslado,
+hola me duele mucho el estomago,pending,reporte,digestivo,,
+mi abuelo tieen diarrea y vomito,pending,reporte,digestivo,,
+mi esposa dice que ya no quiere vivir tiene 17 años,urgent,reporte,crisis_emocional,,17
+mi papa tiene una herida q no cierra dese hace una semana tiene 17 anos,pending,reporte,trauma,,17
+por faovr ayuda mi abuelo tomo veneno por error,urgent,reporte,envenenamiento,,
+buenas se me acabó la medicina,normal,medicamento,medicamento,medicamento,
+buenas mi mamá se cayó de un techo y no se puede mover tiene 73 años,urgent,reporte,trauma,,73
+CREO QUE A MI HIJO LE DA UN INFARTO DESDE HACE 3 DÍAS TIENE 50 AÑOS,urgent,reporte,cardiaco,,50
+creo q me da un infarto necesito una ambulancia,urgent,reporte,cardiaco,traslado,
+muchas gracas doctor,normal,agradecimiento,,,
+CANCELEN MI CITA POR FVORRR,pending,cita_cancelar,cita,cancelar cita,
+quiero vacuanr a mi hijo hace rato tiene 72 años,normal,reporte,preventivo,,72
+a mi vecino le duele mucho el estomago desde hace una semana tiene 61 anos,pending,reporte,digestivo,,61
+mensaje de pruea,pending,desconocido,sin_clasificar,,
+mi abuela tiene diarrea y vómito tiene 44 años,pending,reporte,digestivo,,44
+tengo diarra y vómito hace rato necesito una ambulancia,pending,reporte,digestivo,traslado,
+mi abuela tomó veenno x error desde hace una semana tiene 62 años me pueden llamar,urgent,reporte,envenenamiento,llamada,62
+doctor mensaje de pruba,pending,desconocido,sin_clasificar,,
+a un nino le duele la cabeza tinee 56 anos,pending,reporte,dolor,,56
+tengo diarrea y vómito tengo 19 años llámenme x fvr,pending,reporte,digestivo,llamada,19
+URG mi hermana tiee convulsiones desde anoche,urgent,reporte,neurologico,,
+buenas tardees doctro cuál es el horario de la clínica,normal,info_horario,informacion,informacion,
+quieero ponerme la vcauna de la gripa,normal,reporte,preventivo,,
+a mi mama le duelle mucho el estomago manden a un doctor,pending,reporte,digestivo,visita,
+"x fvr manden una ambulancia, mi papá no respira",urgent,reporte,respiratorio,traslado,
+cual es el horario de la clinica,normal,info_horario,informacion,informacion,
+x favor ayuda me duele mucho el estómaog pueden venir a verlo,pending,reporte,digestivo,visita,
+me caí de un techo y no me puedo mover tengo 76 años,urgent,reporte,trauma,,76
+URG un senor tiene convulsiones,urgent,reporte,neurologico,,
+URG CREO QUE A MI PAPA LE DA UN INFARRTO QUE LE PUEDO DAR,urgent,reporte,cardiaco,asesoria,
+buenoos días mi abuela tomó veneeno x error,urgent,reporte,envenenamiento,,
+buenas tardes doctor atienden niiños,normal,info,informacion,informacion,
+un nino tiene diarrea y vomiito hace rato,pending,reporte,digestivo,,
+URG ya no quiero vivir hace rato,urgent,reporte,crisis_emocional,,
+se me acabo la mdicina,normal,medicamento,medicamento,medicamento,
+me pueden dar cita con el doctor,pending,cita_pedir,cita,cita,
+hola tengo diarrea y vomito tengo 43 anos,pending,reporte,digestivo,,43
+mi hermano tiene una herida q no cierra,pending,reporte,trauma,,
+CUÁL ES EL HORARIO DE LA CLÍNICA,normal,info_horario,informacion,informacion,
+me duele la cabza hace rato,pending,reporte,dolor,,
+a mi abuelo le duele la cabezaaa,pending,reporte,dolor,,
+ya no quiero vivir desde hace 3 días qué debo hacer,urgent,reporte,crisis_emocional,asesoria,
+URG por fvr ayuda tomé veneno x error desde en la maññana tnego 73 años necesito una ambulancia,urgent,reporte,envenenamiento,traslado,73
+buenos días mi vecino tiene diarrea y vómito desde ayer tiene 46 años,pending,reporte,digestivo,,46
+buenas tardes doctor me duele mucho el estomago tengo 62 anos,pending,reporte,digestivo,,62
+me duee mucho el estomago tengo 52 anos,pending,reporte,digestivo,,52
+"sin fiebre ni vómito, pido receta de mi insulina",normal,medicamento,medicamento,medicamento,
+sin fiebre ni vómito pido receta de mi insulina,normal,medicamento,medicamento,medicamento,
+quiero ponerme la vacuna de la grippa,normal,reporte,preventivo,,
+mi vecina tiene diarrea y vómito q debo hacer,pending,reporte,digestivo,asesoria,
+A MI ESPOSO LE DUELE LA CABEZA DESDE ANOHE TIENE 65 ANOS,pending,reporte,dolor,,65
+POR FAVOR MANDEN UNA AMBULANCIIA MI PAPA NO RESPIRA,urgent,reporte,respiratorio,traslado,
+quiero vacunar a mi papá,normal,reporte,preventivo,,
+"sin fiebre ni vomito, pido receta de mi insulina",normal,medicamento,medicamento,medicamento,
+por favor manden una ambulancia mi papa no respiaaa,urgent,reporte,respiratorio,traslado,
+URG tome veneno por error,urgent,reporte,envenenamiento,,
+quiero ponerme la vacuna de la gripa desde ayer,normal,reporte,preventivo,,
+a mi hijo le dule la cabeza desde anoche,pending,reporte,dolor,,
+muchas gracias doctor,normal,agradecimiento,,,
+me duelle mucho el estómago tengo 70 años,pending,reporte,digestivo,,70
+buenas tardes doctor a mi abuela le dueele mucho el estómago,pending,reporte,digestivo,,
+"por fvr manden una ambulancia, mi papa no respira",urgent,reporte,respiratorio,traslado,
+me puden dar cita con el doctor,pending,cita_pedir,cita,cita,
+mi mamá dice que ya no quiere vivir qué hago,urgent,reporte,crisis_emocional,asesoria,
+URG creo que me da un infarto desde hace una semana vengan a mi casa,urgent,reporte,cardiaco,visita,
+a mi vecino le dulee la cabeza,pending,reporte,dolor,,
+mi esposa tiene convulionesss,urgent,reporte,neurologico,,
+x favor ayuda a mi vecina le duele mucho el estómago desde hace 3 días,pending,reporte,digestivo,,
+doctor tengo diarrea y vómito tengo 43 años manden una ambulancia,pending,reporte,digestivo,traslado,43
+doctor mi hija tiene convulsiones manden una ambulancia,urgent,reporte,neurologico,traslado,
+BUEANS TARDES DOCTOR QUIERO VACUNNAR A MI HIJA TIENE 73 ANOS,normal,reporte,preventivo,,73
+tengo convulsiones desde anoche tengo 77 anos,urgent,reporte,neurologico,,77
+qiero ponerme la vauna de la gripa manden a un doctor,normal,reporte,preventivo,visita,
+buenos días me caí de un techo y no me puedo mover tengo 57 años,urgent,reporte,trauma,,57
+CREO Q ME DA UN INFATO TENGO 72 AÑOS PUEDEN VEIR A VERLO,urgent,reporte,cardiaco,visita,72
+me puedne pasar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
+URG mi hijo dice que ya no quiere vivir desde hace 3 dias tienne 70 anos,urgent,reporte,crisis_emocional,,70
+CITA me pueden dar cita con el doctor,pending,cita_pedir,cita,cita,
+me cai de un techo y no me puedo moover tengo 37 anos llamen al doctor,urgent,reporte,trauma,llamada,37
+tome veneno por error,urgent,reporte,envenenamiento,,
+mi esposa tine convulssiones,urgent,reporte,neurologico,,
+tengo una herida que no cierra desde hace 3 díasss,pending,reporte,trauma,,
+buenos días a mi esposo le duele mucho el estómago,pending,reporte,digestivo,,
+buenas tardes doctor me pueden pasar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
+cancelen mi cita x fvaor,pending,cita_cancelar,cita,cancelar cita,
+asdfgh,pending,desconocido,sin_clasificar,,
+me pueden psar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
+por fvr ayuda me duele la cabeza,pending,reporte,dolor,,
+buenas tardes docctor quiero vacunar a mi hermana hace rato tiene 32 anos,normal,reporte,preventivo,,32
+creo q a mi esposo le da un inffarto desde en la mañana tiene 27 años,urgent,reporte,cardiaco,,27
+tengo una herida q no cierrra,pending,reporte,trauma,,
+hola,normal,saludo,,,
+una senora teine una heridda q no cierra,pending,reporte,trauma,,
+mi bebe de 5 meses tiene fiebre dese anoche,urgent,reporte,pediatrico,,0
+buenas me duele la cabeza que debo hacer,pending,reporte,dolor,asesoria,
+me duuele la cabeza tengo 87 años,pending,reporte,dolor,,87
+aienden ninos,normal,info,informacion,informacion,
+buenas tardes doctor quiero vacunar a mi hermana desde anoche tiene 81 anos,normal,reporte,preventivo,,81
+bueenas tardes docctor muchas gracias doctor,normal,agradecimiento,,,
+quiero vacunar a mi vecino,normal,reporte,preventivo,,
+URG tengo convulsiones desde en la manana,urgent,reporte,neurologico,,
+hola tengo diarrea y vomito tengo 34 anos,pending,reporte,digestivo,,34
+buenas quierro ponerme la vacuna de la gripa tengo 54 años,normal,reporte,preventivo,,54
+me duele la cabeza llammenme por favor,pending,reporte,dolor,llamada,
+creo que a una señora le da un infarto me pueden llamarrr,urgent,reporte,cardiaco,llamada,
+mi vecino tiene una herida que no cierra desde ayer vengan a mi casa,pending,reporte,trauma,visita,
+atienden nniosss,normal,info,informacion,informacion,
+URG mi papá tiene convulsiones,urgent,reporte,neurologico,,
+buenas se me acaob la mediciina,normal,medicamento,medicamento,medicamento,
+tengo una herida q no ciierra,pending,reporte,trauma,,
+buenas tardes docor tome veneno x error desde ayer tenggo 72 anos,urgent,reporte,envenenamiento,,72
+quiero ponerme la vacuna de la gripa tengo 12 años,normal,reporte,preventivo,,12
+mi esposo tiee diarrea y vomito,pending,reporte,digestivo,,
+quiero ponerme la vacuna de la gripa hace rato tengo 35 años,normal,reporte,preventivo,,35
+tengo una herida que no cierra desde ayer,pending,reporte,trauma,,
+quiero ponerme la vacuna de la gipa,normal,reporte,preventivo,,
+BUENOS DIAS ME PUDEN DAR CITA CON EL DOCTOR,pending,cita_pedir,cita,cita,
+ya no quiero vivir desde ayer,urgent,reporte,crisis_emocional,,
+ya no quiero viivir desde en la manaana que hago,urgent,reporte,crisis_emocional,asesoria,
+me duele la cabeza desde ayer tenngo 46 anos,pending,reporte,dolor,,46
+x fvr ayuda quiero vacunar a mi vecina tiene 71 anos,normal,reporte,preventivo,,71
+buenas tardes doctor ya no quiero vivir llameen al doctor,urgent,reporte,crisis_emocional,llamada,
+creo q me da un infarto tegno 81 años,urgent,reporte,cardiaco,,81
+me duele la cabeza,pending,reporte,dolor,,
+buenas tarddes doctor creo q me da un infarto tegno 31 anos,urgent,reporte,cardiaco,,31
+POR FVR AYUDA QUIERO VACUNAR A UN NIÑO DESDE HACE 3 DÍAS,normal,reporte,preventivo,,
+mi hijo se cayó de un techho y no se puede mover hay forma de llevrlo al hospittal,urgent,reporte,trauma,traslado,
+una senora tiene una herida q no cierra desde en la manana llamen al dooctor,pending,reporte,trauma,llamada,
+buenos dias cancelen mi cita por favor,pending,cita_cancelar,cita,cancelar cita,
+qiuero vacunar a mi hija neccesito una ambulancia,normal,reporte,preventivo,traslado,
+X FAVOR AYUDA CREO QUE ME DA UN INFARTO TNEGO 21 ANOS QUE DEBO HACEER,urgent,reporte,cardiaco,asesoria,21
+URG mi esposa tiene convulsiones,urgent,reporte,neurologico,,
+cncelen mi cita por fvr,pending,cita_cancelar,cita,cancelar cita,
+hola mi hija tiene diarrea y vómito tiene 80 años,pending,reporte,digestivo,,80
+quiero vacunar a una senora desde en la mannaa,normal,reporte,preventivo,,
+HOLA TOME VENENO POR ERROR DESDE HACE UNA SEMANA Q DEBO HAACER,urgent,reporte,envenenamiento,asesoria,
+mensaje de prueba,pending,desconocido,sin_clasificar,,
+doctor a mi esposa le duele la cabeza lllamenme por fvr,pending,reporte,dolor,llamada,
+POR FAVOR AYUUDA MI ABULEO TIENE DIARREA Y VOMITO DESDE ANNOCHE NECESITO UNA AMBULANNCIA,pending,reporte,digestivo,traslado,
+URG tomé veneno x error desde ayer,urgent,reporte,envenenamiento,,
+quiero vacunar a mi hija,normal,reporte,preventivo,,
+muchas garcias doctor,normal,agradecimiento,,,
+URG buenos días un niño tiene convulsiones,urgent,reporte,neurologico,,
+un niño tiene diarrea y vmito llamen al doctor,pending,reporte,digestivo,llamada,
+buenos dias a mi auela le duele la cabeza tiene 36 anos me pueden llamarrr,pending,reporte,dolor,llamada,36
+quieor ponerme la vacuna de la gripa tengo 16 anos,normal,reporte,preventivo,,16
+a mi esposa le duele la cabeza,pending,reporte,dolor,,
+x favor ayuda a mi hermana le duele mcuho el estomago desde hace una semana,pending,reporte,digestivo,,
+tengo convulsiones necesito una ambulancia,urgent,reporte,neurologico,traslado,
+tengo diarrea y vómito tengo 14 años,pending,reporte,digestivo,,14
+buenos dias me cai de un techo y no me puedo mover desde anoche tengo 45 anos,urgent,reporte,trauma,,45
+quiero ponerme la vacuna de la gripa desde hace una semana me pueden llamar,normal,reporte,preventivo,llamada,
+hola tengo diiarrea y vómito tnego 82 años qué le puedo dar,pending,reporte,digestivo,asesoria,82
+URG me cai de un techo y no me puedo mover necesito una ambulancia,urgent,reporte,trauma,traslado,
+MI VECINA TIENE DIARREA Y VOMITO TIENE 84 ANOS LLAMENME POR FAOR,pending,reporte,digestivo,llamada,84
+creo que me da un infarto desde en la manana tengo 79 anos,urgent,reporte,cardiaco,,79
+me duele la cabeza tengo 34 años,pending,reporte,dolor,,34
+qiero ponerme la vacuna de la gipa tengo 56 anos manden una ambulancia,normal,reporte,preventivo,traslado,56
+hola quiero ponerme la vacuna de la gripa llamen al doctor,normal,reporte,preventivo,llamada,
+quiero ponerme la vacuna de la gripa q le puedo dar,normal,reporte,preventivo,asesoria,
+"por fvr manden una ambulanica, mi papá no respira",urgent,reporte,respiratorio,traslado,
+buenas tardes doctor ya no quiero vivir desde ayer tengo 41 anos,urgent,reporte,crisis_emocional,,41
+tengo dairrea y vomito dsede hace una semana tengo 65 anos,pending,reporte,digestivo,,65
+doctor me pueden dar cita con el doctorrr,pending,cita_pedir,cita,cita,
+hola cancelen mi cita x favor,pending,cita_cancelar,cita,cancelar cita,
+doctor me pueden paasr la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
+MI VECINA SE CAYO DE UN TECHO Y NO SE PUEDE MOVER,urgent,reporte,trauma,,
+mi mamá tomó veneno por error tiene 14 años,urgent,reporte,envenenamiento,,14
+UNA SENORA DICE QUE YA NO QUIERE VIVIR HACE RATO TIENE 83 ANOS,urgent,reporte,crisis_emocional,,83
+tnego diarrea y vomito,pending,reporte,digestivo,,
+buenas tardes doctor asdfgh,pending,desconocido,sin_clasificar,,
+tengo diarrea y vomito hace rato,pending,reporte,digestivo,,
+se me acao la medicina,normal,medicamento,medicamento,medicamento,
+a mi mamá le dule mucho el estómago hace rato,pending,reporte,digestivo,,
+mi hijo se cayo de un techo y no se puede movr tiene 66 anos,urgent,reporte,trauma,,66
+cuál es el hoorario de la clnica,normal,info_horario,informacion,informacion,
+por fvr ayuda un niño tiene convulsiones,urgent,reporte,neurologico,,
+quiero ponerme la vacuna de la gripa vengan a mi casaaa,normal,reporte,preventivo,visita,
+a mi mamá le duele la cabeza desde hace una semana llámenme x favor,pending,reporte,dolor,llamada,
+mi hermaa tiene diarrea y vomito,pending,reporte,digestivo,,
+buenas mi abuela dice q ya no quiere vivri hace rato tieene 66 años,urgent,reporte,crisis_emocional,,66
+BUENAS TARDES DOCTOR MI PAPA TIENE UNA HERIDA Q NO CIERA,pending,reporte,trauma,,
+se me acabó la medicina,normal,medicamento,medicamento,medicamento,
+me pueden dar cita con el doctorrr,pending,cita_pedir,cita,cita,
+CITA cancelen mi cita por favor,pending,cita_cancelar,cita,cancelar cita,
+URG me caí de un tcho y no me puedo mover hace rato venggan a mi casa,urgent,reporte,trauma,visita,
+URG mi auela se cayó de un techo y no se puede mover desde anoche tiene 23 años q le puedo dar,urgent,reporte,trauma,asesoria,23
+creo q me da un infarto dedse ayer que debo hcaer,urgent,reporte,cardiaco,asesoria,
+doctor quiero vacunar a mi vecino,normal,reporte,preventivo,,
+URG ya no quiero vivir desde hace una semana tengo 67 anos,urgent,reporte,crisis_emocional,,67
+hola quiero vacunar a mi hija,normal,reporte,preventivo,,
+creo que me da un infarto tengo 90 años,urgent,reporte,cardiaco,,90
+buenas holaaa,normal,saludo,,,
+quiero vacunar a mi esposso,normal,reporte,preventivo,,
+BUENAS QUIERO VACUNAR A UN SENOR,normal,reporte,preventivo,,
+buenas tardes doctor mi abuela se cayó de un techo y no se puede mver tiene 48 años qué le pudo darrr,urgent,reporte,trauma,asesoria,48
+hola cuál es el horario de la clínica,normal,info_horario,informacion,informacion,
+buenos días me pueden dar cita con el doctor,pending,cita_pedir,cita,cita,
+a mi vecina le duele la cbaeza que hago,pending,reporte,dolor,asesoria,
+tengo diarrea y vomito desde anoche tengo 79 anos manden una ambulancia,pending,reporte,digestivo,traslado,79
+mi hijo tiene diarra y vómito desde hace 3 días llamen al doctor,pending,reporte,digestivo,llamada,
+quiero vacunar a mi hijo tine 20 anos,normal,reporte,preventivo,,20
+me dele la cbeza q hago,pending,reporte,dolor,asesoria,
+buenas mi hermano tiene darrea y vómito desde ayer tine 89 años,pending,reporte,digestivo,,89
+tengo una herida que no cierra desde hace una semaa tengo 88 anosss,pending,reporte,trauma,,88
+me dueel mucho el estómago desde hace una semana,pending,reporte,digestivo,,
+atienden niños,normal,info,informacion,informacion,
+mi papá tiene dirrea y vómito hay forma de llevarlo al hospital,pending,reporte,digestivo,traslado,
+URG ya no quiero vivir desde anoche tengo 48 añosss,urgent,reporte,crisis_emocional,,48
+HOLA QUIERO VACUNAR A MI ABUEELA DESDE EN LA MAÑANA,normal,reporte,preventivo,,
+mi bebe de 5 messes tiene fiebre desde annoche,urgent,reporte,pediatrico,,0
+mi veccina se cayo de un techo y no se puede mover desde en la manana tiene 29 anos manden una ambulancia,urgent,reporte,trauma,traslado,29
+doctor a un senor le duele mucho el estomago mannden a un doctor,pending,reporte,digestivo,visita,
+canceleen mi cita x favor,pending,cita_cancelar,cita,cancelar cita,
+mi mama tiene una herida que no cierra tiene 68 anos,pending,reporte,trauma,,68
+quiero vacunar a mi hijo dessde anoche necesito una ambulancia,normal,reporte,preventivo,traslado,
+mi abuelo tiene diarrea y vomitooo,pending,reporte,digestivo,,
+buenas quiero vacuunar a un senor desde ayer tiene 32 anos,normal,reporte,preventivo,,32
+un nino tene una herida q no cierra desde hace una semana,pending,reporte,trauma,,
+quiero vacunar a mi esposo tieen 20 años,normal,reporte,preventivo,,20
+cancelen mi cita x fvr,pending,cita_cancelar,cita,cancelar cita,
+buuenos dias atienden ninos,normal,info,informacion,informacion,
+mi esposa tiene diarrea y vomito desde en la mananna,pending,reporte,digestivo,,
+buenas tengo una herida que no cierra,pending,reporte,trauma,,
+cancelen mi cita x favor,pending,cita_cancelar,cita,cancelar cita,
+hola quiro vacunar a un nino hace rato tiene 72 anos que le puedo dar,normal,reporte,preventivo,asesoria,72
+buenas tareds docttor hola,normal,saludo,,,
+doctor mensaje de prueba,pending,desconocido,sin_clasificar,,
+un señor tiene convulsiones llámenme x favor,urgent,reporte,neurologico,llamada,
+tengo una herrida que no cierra desde anocheee,pending,reporte,trauma,,
+quiiero vacunar a una senora,normal,reporte,preventivo,,
+tengo una herida que no cierra tengo 67 años,pending,reporte,trauma,,67
+me caí de un techo y no me puedo mover desde ayer tnego 40 años,urgent,reporte,trauma,,40
+URG mi vecino tiene convulsiones,urgent,reporte,neurologico,,
+URG tengo convulsiones hace rato tengo 62 anos,urgent,reporte,neurologico,,62
+buens tengo convulsiones tengo 46 anos,urgent,reporte,neurologico,,46
+queiro vacunar a una senora,normal,reporte,preventivo,,
+cual es el horrio de la clinica,normal,info_horario,informacion,informacion,
+una senora tomo veneno por errr tiene 27 anos llamen al doctor,urgent,reporte,envenenamiento,llamada,27
+quiero vacunar a mi hijo,normal,reporte,preventivo,,
+ayuda por fvr,pending,desconocido,ayuda,,
+buennos dias tome veneno x error q hago,urgent,reporte,envenenamiento,asesoria,
+a mi hija le duele mucho el estómago desde hace 3 días tiene 51 años llámenmme por fvrrr,pending,reporte,digestivo,llamada,51
+URG BUENOS DIAS MI MAMA DICE Q YA NO QUIERE VIVIR HACE RATO,urgent,reporte,crisis_emocional,,
+me duele la cabeza q hago,pending,reporte,dolor,asesoria,
+MI ABUELO TOMO VENENO X ERRR DESDE HACE 3 DIAS,urgent,reporte,envenenamiento,,
+URG ME CAI DE UN TECHO Y NO ME PUEDO MOVER HACE RATO,urgent,reporte,trauma,,
+cual es el horarrio de la clinica,normal,info_horario,informacion,informacion,
+creo q a mi esposa le da un infarto manden a un doctor,urgent,reporte,cardiaco,visita,
+creo q me da un infarot dese hace una semana tengo 21 anos,urgent,reporte,cardiaco,,21
+x fvr ayuda mi abula tiene convulsiones q le puedo dar,urgent,reporte,neurologico,asesoria,
+doctor me pueden pasar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
+bunas tengo diarrea y vomito desde hace una semana,pending,reporte,digestivo,,
+quierro ponerme la vacuna de la gripa desde hace una semana,normal,reporte,preventivo,,
+tengo convulsiones qué debo hacer,urgent,reporte,neurologico,asesoria,
+tomé veneno x error desde en la mañana hay fora de levarlo al hospital,urgent,reporte,envenenamiento,traslado,
+buenas quiero ponerme la vacuna de la gripa desde anoche qué le puedo dar,normal,reporte,preventivo,asesoria,
+cuál es el horraio de la clínica,normal,info_horario,informacion,informacion,
+creo q me da un infarto dsede hace una semana que le puedo dar,urgent,reporte,cardiaco,asesoria,
+x fvr ayuda una senora tiene una herida que no cierra,pending,reporte,trauma,,
+hola me pueden dar cita con el doctor,pending,cita_pedir,cita,cita,
+doctor quiero ponerme la vacuna de la gripa,normal,reporte,preventivo,,
+quiero ponerme la vacunna de la gripa desde ayer,normal,reporte,preventivo,,
+quiero ponerme la vacuna de la gripa desde hace una semana,normal,reporte,preventivo,,
+URG tengo convulsiones me pueden llamar,urgent,reporte,neurologico,llamada,
+un nino tiene diarrea y vomitto llamenme x favor,pending,reporte,digestivo,llamada,
+buenos días muchas gracias doctor,normal,agradecimiento,,,
+tengo convulsiones dese hace una semana,urgent,reporte,neurologico,,
+mi aubelo tiene una herida que no cierra tiene 66 anos manden a un doctor,pending,reporte,trauma,visita,66
+quiero vacunar a mi hija tieene 55 años,normal,reporte,preventivo,,55
+cancelen mi cita por favor,pending,cita_cancelar,cita,cancelar cita,
+quiero ponerme la vacunna de la gripa hace rato,normal,reporte,preventivo,,
+me duele mucho el esotmago tengo 73 anos,pending,reporte,digestivo,,73
+buenos días quiero ponerme la vacunna de la gripa,normal,reporte,preventivo,,
+hola quiero ponerme la vacuuna de la gripa hace rato tengo 38 anos necesito una ambulancia,normal,reporte,preventivo,traslado,38
+buenas tardes doctor mi esposa dice q ya no quiere vivir desde en la manana tiene 61 anos,urgent,reporte,crisis_emocional,,61
+doctor me duele la cabeza desde ayer tengo 24 años,pending,reporte,dolor,,24
+doctor tengo una herida q no cierra desde ayer,pending,reporte,trauma,,
+doctor atienden ninos,normal,info,informacion,informacion,
+"por favor manden una ambulancia, mi papa no respira",urgent,reporte,respiratorio,traslado,
+mi abuuela tienne diarreea y vómito,pending,reporte,digestivo,,
+buenas se me acabo la medicina,normal,medicamento,medicamento,medicamento,
+buenas tardes doctor a mi papa le duele la cabeza,pending,reporte,dolor,,
+hola quiero vacunar a mi hermana desde anoche,normal,reporte,preventivo,,
+URG por favor ayuda ya no quiero vivir neccesito una ambulancia,urgent,reporte,crisis_emocional,traslado,
+URG buenas mi abueelo se cayo de un techo y no se pudee movre hace rato,urgent,reporte,trauma,,
+mi abuelo tieene convulsiones hace rato,urgent,reporte,neurologico,,
+buenos días me duele la cabeza pueden venir a verlo,pending,reporte,dolor,visita,
+queiro ponerme la vcuna de la gripa tengo 71 anos,normal,reporte,preventivo,,71
+mi bebé de 5 meses tinee fiebre desde anoche,urgent,reporte,pediatrico,,0
+CITA CANCELEN MI CITA POR FVR,pending,cita_cancelar,cita,cancelar cita,
+mi hermana tiene una herida que no cieerra,pending,reporte,trauma,,
+docor cual es el horario de la clinicaaa,normal,info_horario,informacion,informacion,
+tengo diarrea y vómitto desde hace una semana q debo hacer,pending,reporte,digestivo,asesoria,
+me duele mucho el estomago desde hace una semaana,pending,reporte,digestivo,,
+por fvr ayuda un niño se cayó de un techo y no se puede mover tiene 22 años,urgent,reporte,trauma,,22
+un señor tiene una herida que no cierra desed ayer,pending,reporte,trauma,,
+sin fiebre ni vomito pido reeta de mi insulina,normal,medicamento,medicamento,medicamento,
+x favro ayuda a mi vecina le duele mucho el estómago desde hace una semana,pending,reporte,digestivo,,
+me duele la cabeza necesito una ambulancia,pending,reporte,dolor,traslado,
+hola tengo una herida q no cierrra,pending,reporte,trauma,,
+quieor vacunar a mi vecina desde en la mañana vengaan a mi casa,normal,reporte,preventivo,visita,
+me duele la cabeza desde en la mañana qué hago,pending,reporte,dolor,asesoria,
+me duele la cabeza desde en la manana tengo 41 anos,pending,reporte,dolor,,41
+tengo una herida que no cierra desde ayer vengan a mi casa,pending,reporte,trauma,visita,
+a mi mamá le duele mucho el estómaog desde anoche manden una ambulancia,pending,reporte,digestivo,traslado,
+buenas a mi hijo le duele mucho el estomaog,pending,reporte,digestivo,,
+me caí de un techo y no me puedo mover tengo 35 años lámenme x favor,urgent,reporte,trauma,llamada,35
+ya no quiero vivir tengo 58 años necesito una ambulancia,urgent,reporte,crisis_emocional,traslado,58
+a mi hija le duele mucho el estómago desde anoche,pending,reporte,digestivo,,
+ya no quiero viviir tenog 62 anos manden una ambulancia,urgent,reporte,crisis_emocional,traslado,62
+quiero vacunar a mi abuela desde ayer vengn a mi casa,normal,reporte,preventivo,visita,
+mucas gracias doctor,normal,agradecimiento,,,
+creo que a mi vecina le da un infarto,urgent,reporte,cardiaco,,
+QUIERO PONERME LA VACUNA DE LA GRIPA TENGO 70 ANOS,normal,reporte,preventivo,,70
+me pueden pasar la cita a otra horaaa,pending,cita_cambiar,cita,cambiar cita,
+buenas tardes doctor creo que a mi vecina le da un infarto desde hace una semana manden a un doctoor,urgent,reporte,cardiaco,visita,
+DOCTOR TOME VENENO X ERROR DSEDE ANOCHE,urgent,reporte,envenenamiento,,
+me cai de un tceho y no me pueod mover que le puedo dar,urgent,reporte,trauma,asesoria,
+hola cancelen mi cita por fvr,pending,cita_cancelar,cita,cancelar cita,
+mi bebé de 5 mess tiene fierbe desde anoche,urgent,reporte,pediatrico,,0
+buenas mi abuelo dice que ya no quiere vivir hace rato,urgent,reporte,crisis_emocional,,
+URG tengo convulsionse tengo 32 anos,urgent,reporte,neurologico,,32
+URG por fvr ayda tome veneno x errro,urgent,reporte,envenenamiento,,
+a mi vecino le duele mucho el estomao llamen al doctor,pending,reporte,digestivo,llamada,
+buenas tardes doctoor tengo convulsiones q hago,urgent,reporte,neurologico,asesoria,
+quiero vacuanr a mi hijaaa,normal,reporte,preventivo,,
+x fvr ayda mi mama dice q ya no quiere vivir desed anoche,urgent,reporte,crisis_emocional,,
+doctor creo que me da un infarto desde hace una semaan llamen al doctor,urgent,reporte,cardiaco,llamada,
+atienden ninos,normal,info,informacion,informacion,
+mi abuela tiene una herida q no cierra hace rato tiene 35 anos q le puedo darrr,pending,reporte,trauma,asesoria,35
+quiero vacunar a mi abuea,normal,reporte,preventivo,,
+mi esposa tiene convulsiones desde hace una semana llamenme por fvr,urgent,reporte,neurologico,llamada,
+mi papá tomó veneno por error vengan a mi casa,urgent,reporte,envenenamiento,visita,
+me pueeden dar cita con el doctor,pending,cita_pedir,cita,cita,
+me cai de un techo y no me puedo mover desde hace 3 dias tengo 80 anos manden a un doctor,urgent,reporte,trauma,visita,80
+tome veneno por error desde anoche llamen al doctor,urgent,reporte,envenenamiento,llamada,
+creo q a mi vecina le da un infarto hay forma de llevarlo al hosital,urgent,reporte,cardiaco,traslado,
+URG creo q a una senora le da un infarto tinee 90 anos,urgent,reporte,cardiaco,,90
+quiero vacunar a un nino dede hace una semana,normal,reporte,preventivo,,
+quieero ponerme la vacuna de la gripa tengo 84 años me pueden llamar,normal,reporte,preventivo,llamada,84
+BUENOS DÍAS TOMÉ VENENO POR ERROR PUEDEN VENIR A VERLO,urgent,reporte,envenenamiento,visita,
+"sin fiebre ni vómito, pido recta de mi insuina",normal,medicamento,medicamento,medicamento,
+mi papa tiene diarrea y vomito tiene 79 anos,pending,reporte,digestivo,,79
+CITA doctor cancelen mi cita por fvr,pending,cita_cancelar,cita,cancelar cita,
+muchas gacias doctor,normal,agradecimiento,,,
+creo que a mi hermana le da un infarto tiene 72 años,urgent,reporte,cardiaco,,72
+mi hermana dice q ya no quiere vivir tiene 62 años qué le puedo dar,urgent,reporte,crisis_emocional,asesoria,62
+me deule la cabeza hace rato necesito una ambulancia,pending,reporte,dolor,traslado,
+mi hija dice que ya no quiere vviir hace rato tiene 20 años q debo hacer,urgent,reporte,crisis_emocional,asesoria,20
+me duele la cabezza desde anohce teno 90 años,pending,reporte,dolor,,90
+buenas creo q me da un infarto tengo 80 años,urgent,reporte,cardiaco,,80
+a mi hijo le duele la cabza desde anoche,pending,reporte,dolor,,
+me duele la cabeaz desde en la manana vengan a mi casa,pending,reporte,dolor,visita,
+por favor ayuda tengo diarrea y vómmito desde anohce,pending,reporte,digestivo,,
+URG tome veeno por error tengo 64 anos,urgent,reporte,envenenamiento,,64
+mi vecina tiene una herida q no cierra desde hace una semana,pending,reporte,trauma,,
+qiuero ponerme la vacua de la gripa desde anocheee,normal,reporte,preventivo,,
+tengo una herida que no cierra,pending,reporte,trauma,,
+doctor me duele la cabeza tengo 41 años,pending,reporte,dolor,,41
+muchas graicas doctor,normal,agradecimiento,,,
+tengo una herida q no cierra desde hace una semana hay forma de llevarlo al hospital,pending,reporte,trauma,traslado,
+bueas tardes doctor atienden niños,normal,info,informacion,informacion,
+buenos días quiero vacunar a mi mamá desde hace una semaana,normal,reporte,preventivo,,
+x favor ayyuda me duele mucho el estomago hace rato tengo 47 anos,pending,reporte,digestivo,,47
+benas quiero vacunar a mi abuelo dedse ayer tiene 17 anos,normal,reporte,preventivo,,17
+TENGO DIARREA Y VÓMITO DESDE HACE UNA SEMANA VENGAN A MI CASA,pending,reporte,digestivo,visita,
+cancelen mi cita x fvrrr,pending,cita_cancelar,cita,cancelar cita,
+por fvr ayuda quiero vacunar a mi hermana,normal,reporte,preventivo,,
+mi esposo dice que ya no quiere vivir,urgent,reporte,crisis_emocional,,
+buenas me caí de un techo y no me puedo mover tengo 66 años,urgent,reporte,trauma,,66
+URG MI VECINO TIENE CONVULSIONES TIENE 50 AÑOS,urgent,reporte,neurologico,,50
+se me acabo la mediccina,normal,medicamento,medicamento,medicamento,
+doctor me caí de un techo y no me puedo mover desde anoche maden a un doctorrr,urgent,reporte,trauma,visita,
+quiero ponerme la vacuna de la gripa desde ayerrr,normal,reporte,preventivo,,
+buenas mi papa tiene diarrea y vommito,pending,reporte,digestivo,,
+sin fiebre ni vomito pido recetta de mi insulna,normal,medicamento,medicamento,medicamento,
+me duele mucho el estomago,pending,reporte,digestivo,,
+tengo diarrea y vomito q hago,pending,reporte,digestivo,asesoria,
+mi mamá se cayó de un techo y no se puede mover,urgent,reporte,trauma,,
+mi esposo tomó veneno por error desde anoche necesito una ambuancia,urgent,reporte,envenenamiento,traslado,
+TEGO UNA HERIDA QUE NO CIERRA DESDE ANOCHE NECESITO UNA AMBULANCIA,pending,reporte,trauma,traslado,
+buenas tardes doctor mi hermano tiene diarrea y vomito tiene 27 anos,pending,reporte,digestivo,,27
+URG buenos dias tome veneno por error hace rato tegno 86 anos que hago,urgent,reporte,envenenamiento,asesoria,86
+tengo diarrea y vomito tengo 20 anos,pending,reporte,digestivo,,20
+me cai de un techo y no me puedo mover llamen al doctor,urgent,reporte,trauma,llamada,
+URG una senora dice q ya no quiere vivir desde en la manana tiene 14 anosss,urgent,reporte,crisis_emocional,,14
+a una senora le duele la cabeza desde anoche tiene 90 anos q debo hacer,pending,reporte,dolor,asesoria,90
+un niño tiene diarrea y vómito,pending,reporte,digestivo,,
+hola mensaje de prueba,pending,desconocido,sin_clasificar,,
+me duele mucho el estómago desde en la mañana manden a un doctor,pending,reporte,digestivo,visita,
+un nino tiene una herrida q no cierra,pending,reporte,trauma,,
+A UNA SEÑORA LE DEULE MUCHO EL ESTÓMAGO DESDE HACE 3 DÍAS TIENE 24 AÑOS,pending,reporte,digestivo,,24
+buenos dias tome veneno por error,urgent,reporte,envenenamiento,,
+hola me duele la cabeza desde anoche tengo 26 anos q le puedo dar,pending,reporte,dolor,asesoria,26
+buenas tardes doctor cncelen mi cita x favor,pending,cita_cancelar,cita,cancelar cita,
+URG mi vecina dice q ya no quiere vvir q hago,urgent,reporte,crisis_emocional,asesoria,
+mi hermana tomó veneno x error tiene 72 años qué hago,urgent,reporte,envenenamiento,asesoria,72
+buenas tardes docctor se me acabo la medicina,normal,medicamento,medicamento,medicamento,
+tengo diarrea y vómito deesde anoche necesito una ambulancia,pending,reporte,digestivo,traslado,
+por fvr ayuda hola,normal,saludo,,,
+mi abuela tiene diarreea y vomito hay forma de llevarlo al hospitalll,pending,reporte,digestivo,traslado,
+buenas trdes doctor me duele mucho el estomago tengo 64 anos necesito una ammbulancia,pending,reporte,digestivo,traslado,64
+tengo una herida q no cierra,pending,reporte,trauma,,
+SE ME ACAO LA MEDICINAAA,normal,medicamento,medicamento,medicamento,
+buenas tardes docctor cancelen mi cita por fvr,pending,cita_cancelar,cita,cancelar cita,
+hola cancelen mi cita por favor,pending,cita_cancelar,cita,cancelar cita,
+creo que a mi vecino le da un infarto desde ayer tiene 54 anos llamenme por favor,urgent,reporte,cardiaco,llamada,54
+URG mi vecino tiene convulsiones manden una ambulancia,urgent,reporte,neurologico,traslado,
+ya no quiero vivir desde ayer qué hago,urgent,reporte,crisis_emocional,asesoria,
+tengo diarrea y vomito vengan a mi casa,pending,reporte,digestivo,visita,
+hola ya no quiero vivir me pueden llamar,urgent,reporte,crisis_emocional,llamada,
+buens dias mi hijo tiene diarrea y vomito hay forrma de llevarlo al hospital,pending,reporte,digestivo,traslado,
+por faovr ayuda me duele mucho el estómago hace rato,pending,reporte,digestivo,,
+buenas tardes doctor a mi esposa le duele mucho el estómgao desde anoche tiene 64 años,pending,reporte,digestivo,,64
+buenas me pueden dar cita con el doctor,pending,cita_pedir,cita,cita,
+hola quiero vacunar a mi mama,normal,reporte,preventivo,,
+SIN FIEBRE NI VOMITO PIDO RECETA DE MI INSULINA,normal,medicamento,medicamento,medicamento,
+quiero vacunar a mi papá llamen al doctor,normal,reporte,preventivo,llamada,
+buenas quiero vacunar a mi espsa,normal,reporte,preventivo,,
+tengo una herida q no cierra tengo 88 anos,pending,reporte,trauma,,88
+A UNA SENORA LE DUELE LA CABEZA DESSDE EN LA MANANA,pending,reporte,dolor,,
+URG mi vecino dice que ya no quiere vviir desde hace una semana hay forma de llevarlo al hospital,urgent,reporte,crisis_emocional,traslado,
+URG doctor ya no quiero vivir qué le puedo darrr,urgent,reporte,crisis_emocional,asesoria,
+me duele mucho el estomago tengo 72 anos necesito una ambulancia,pending,reporte,digestivo,traslado,72
+creo que a un nino le da un infarto que hago,urgent,reporte,cardiaco,asesoria,
+quiero vacunar a mi vecino vengan a mi casa,normal,reporte,preventivo,visita,
+creo que a mi hija le da un infarto dessde en la manana tiene 51 anos,urgent,reporte,cardiaco,,51
+URG buenos dias tengo convulsiones que le puedo dar,urgent,reporte,neurologico,asesoria,
+mi papá tomó veneno x error,urgent,reporte,envenenamiento,,
+buenas quiero pnerme la vacuna de la gripa desde hace 3 dias llamenme por fvr,normal,reporte,preventivo,llamada,
+doctor me cai de un techo y no me puedo mover,urgent,reporte,trauma,,
+quiero vacunar a mi esposo desde hace 3 dias pueden venir a verlo,normal,reporte,preventivo,visita,
+me dule la cabeza,pending,reporte,dolor,,
+CITA hola cancelen mi cita por favor,pending,cita_cancelar,cita,cancelar cita,
+A MI ESPOSO LE DELE MUHO EL ESTÓMAGO,pending,reporte,digestivo,,
+a mi esposo le duele la cabeza desed hace 3 dias,pending,reporte,dolor,,
+me caí de un techo y no me puedo mover,urgent,reporte,trauma,,
+me duele mucho el estomago tengo 63 anos,pending,reporte,digestivo,,63
+a un nino le duee la cabeza deesde anoche q le puedo dar,pending,reporte,dolor,asesoria,
+por fvr ayuda quiero vacunar a mi vecina,normal,reporte,preventivo,,
+buenos días mensaje de prueba,pending,desconocido,sin_clasificar,,
+URG un nino dice que ya no quiere vivir tiene 26 anos,urgent,reporte,crisis_emocional,,26
+CITA doctor me pueden dar cita con el doctor,pending,cita_pedir,cita,cita,
+mi hermano tiene una herida q no cierra hace rato,pending,reporte,trauma,,
+buuenos dias me pueden dar cita con el doctor,pending,cita_pedir,cita,cita,
+tengo una herida que no cierra tengo 85 anos que le puedo darrr,pending,reporte,trauma,asesoria,85
+mi papá se cayó de un techo y no se puede mover tiene 26 años,urgent,reporte,trauma,,26
+buenas tardes doctor tengo diarrea y vómito tengo 40 años q debo hacer,pending,reporte,digestivo,asesoria,40
+buenas tengo diarrea y vomito desde hace una semana llamen al doctor,pending,reporte,digestivo,llamada,
+mi abuela tiene convulsionesss,urgent,reporte,neurologico,,
+por fvr ayuda quiero ponerme la vacuna de la gripa tego 83 anos,normal,reporte,preventivo,,83
+hola mi esposo se cayo de un techo y no se puede mover hace rato,urgent,reporte,trauma,,
+tomé veneno por error hace rato tenngo 66 años,urgent,reporte,envenenamiento,,66
+quiero ponerme la vacuna de la gripa tengo 66 anos,normal,reporte,preventivo,,66
+queiro ponerme la vacuna de la gripa deesde hace 3 dias,normal,reporte,preventivo,,
+creo q a mi hija le da un infarto,urgent,reporte,cardiaco,,
+quiero vacunar a mi vecina,normal,reporte,preventivo,,
+buenos dias a un nino le duele mucho el estomago desde hace 3 dias,pending,reporte,digestivo,,
+buenas tardes doctor me dueele la cabeza,pending,reporte,dolor,,
+URG un nino dice que ya no quiere vivir desde ayer,urgent,reporte,crisis_emocional,,
+x fvr ayuda mi hermano tiene una herida que no cierra manden a un doctor,pending,reporte,trauma,visita,
+doctor me caí de un techo y no me puedo mover,urgent,reporte,trauma,,
+hola me duele mucho el estómago,pending,reporte,digestivo,,
+mi mama dice que ya no quiere vivir hace rato tienne 53 anos,urgent,reporte,crisis_emocional,,53
+mi hermano tiene una herida que no cierra tiene 13 anos q debo hacer,pending,reporte,trauma,asesoria,13
+a mi vecino le duele la cabeza tiene 13 anos,pending,reporte,dolor,,13
+buenas creo que me da un infarto dede hace 3 días tengo 84 años,urgent,reporte,cardiaco,,84
+buennos dias quiero vaucnar a mi papa desde hace una semana,normal,reporte,preventivo,,
+por fvr ayuad a mi vecnia le duele mucho el estomago,pending,reporte,digestivo,,
+buenas tardes doctor me duele la cabeza,pending,reporte,dolor,,
+buenas tarrdes doctor quiero vacunar a mi vecina tiene 64 años,normal,reporte,preventivo,,64
+quiero vacunar a mi vcino,normal,reporte,preventivo,,
+buenas trdes doctor creo que me da un infarto tengo 69 años,urgent,reporte,cardiaco,,69
+mi mamá tiee una herida que no cierra desde hace una semana,pending,reporte,trauma,,
+ya no quiero vivir desde ayer hay foma de llevarlo al hospital,urgent,reporte,crisis_emocional,traslado,
+hola tomé veneno por error tengo 58 años,urgent,reporte,envenenamiento,,58
+buenas a mi hija le deule la cabeza,pending,reporte,dolor,,
+quiero ponerme la vacuna de la gripa desde hace 3 dias,normal,reporte,preventivo,,
+hola mi abuela tiene una herida que no cierra hace rato tiene 69 anos,pending,reporte,trauma,,69
+por favor ayuda me pueden pasar la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
+por favor ayuda mensaje de prueba,pending,desconocido,sin_clasificar,,
+muchas gracias doctorrr,normal,agradecimiento,,,
+hola hola,normal,saludo,,,
+a mi abuea le duele la cabeza tiene 46 años,pending,reporte,dolor,,46
+quiero ponerme la vacna de la gripa desde ayer tengo 87 años,normal,reporte,preventivo,,87
+me duele mucho el estómago,pending,reporte,digestivo,,
+URG un nino dice que ya no quiere vivir desed en la manana q hago,urgent,reporte,crisis_emocional,asesoria,
+me pueden dar cita con el docor,pending,cita_pedir,cita,cita,
+a un señor le duele mucho el estómago tiene 23 años me pueden llamar,pending,reporte,digestivo,llamada,23
+un senor tomo venno x erorr tiene 60 anos,urgent,reporte,envenenamiento,,60
+caneclen mi cita x favor,pending,cita_cancelar,cita,cancelar cita,
+buenas tardes doctor mi papá dice que ya no quiere vivir vengan a mi casa,urgent,reporte,crisis_emocional,visita,
+a mi abuela le duele la cabeza q le puedo dar,pending,reporte,dolor,asesoria,
+buenas tardes doctor creo q me da un infarto tengo 31 años pueden venir a verlo,urgent,reporte,cardiaco,visita,31
+URG buenos días me caí de un teccho y no me puedo mover,urgent,reporte,trauma,,
+quieo ponerme la vacuna de la gripa q le puedo dar,normal,reporte,preventivo,asesoria,
+hola me pueden paasr la cita a otra hora,pending,cita_cambiar,cita,cambiar cita,
+UN SENOR TIENE DIARREA Y VOMITO TIEEN 25 ANOS Q LE PUEDO DAR,pending,reporte,digestivo,asesoria,25
+QUIERO PONERME LA VACUNA DE LA GRIPA MANDEN UNA AMBULANCIA,normal,reporte,preventivo,traslado,
+URG tome veneno x error desde ayer,urgent,reporte,envenenamiento,,
+URG buenos días creo que a mi mamá le da un infarto,urgent,reporte,cardiaco,,
+atienden nios,normal,info,informacion,informacion,
+mi hermana dice q ya no quire vivir,urgent,reporte,crisis_emocional,,
+mi abuela tiene una herida que no cierra me pueden llamar,pending,reporte,trauma,llamada,
+creo q a mi papá le da un infarto,urgent,reporte,cardiaco,,
+atienden ninso,normal,info,informacion,informacion,
+a mi abuela le duele mucho el estomago tiene 36 anos,pending,reporte,digestivo,,36
+a mi hija le duele mucho el estomago,pending,reporte,digestivo,,
+un nino se cayo de un techo y no se puede mover,urgent,reporte,trauma,,
+quiero ponerme la vacuna de la gripa tengo 85 años,normal,reporte,preventivo,,85
+ayuda por favr,pending,desconocido,ayuda,,
+mi vecino tiene una heerida que no cierra tiene 67 años llamen al doctor,pending,reporte,trauma,llamada,67
+x favvor ayuda a mi hija le duele la cabeza dese ayer tiene 54 anos manden a un doctor,pending,reporte,dolor,visita,54
+BUENAS MI HIJO TIENE DIARREA Y VOMITTO TIENE 53 ANOS,pending,reporte,digestivo,,53
+A UNA SENOORA LE DUELE MUCHO EL ESTOMAGO,pending,reporte,digestivo,,
+mi abuela tiene una herida que no cierra manden a un doctor,pending,reporte,trauma,visita,
+tomé veneno por error desde hace una semaa tengo 19 años,urgent,reporte,envenenamiento,,19
+mi esposa tiene una herda que no cierra,pending,reporte,trauma,,
+me caí de un techo y no me puedo mover tengo 69 años vengan a mi casa,urgent,reporte,trauma,visita,69
+hola a un nino le duele la cabeza desde hace una smana,pending,reporte,dolor,,
+ya no quiero vivir necesito una ambulancia,urgent,reporte,crisis_emocional,traslado,
+MI ESPOSO TIENE UNA HERIDA QUE NO CIERRA VENAN A MI CASA,pending,reporte,trauma,visita,
+me duele la cabeza tengo 30 anos,pending,reporte,dolor,,30
+buenas quiero ponerme la vaccuna de la gripa,normal,reporte,preventivo,,
+CITA cancelen mi cita x favor,pending,cita_cancelar,cita,cancelar cita,
+URG creo q me da un infarto,urgent,reporte,cardiaco,,
+a mi esposo le deule muho el estomago que le puedo darrr,pending,reporte,digestivo,asesoria,
+me duele la cabeza tengo 37 anosss,pending,reporte,dolor,,37
+tengo convulsiones tengo 78 años,urgent,reporte,neurologico,,78
+mi bebé de 5 meses tiene fiebre dede anohe,urgent,reporte,pediatrico,,0
+bueans tadres dotcor tengo diarrea y vomito,pending,reporte,digestivo,,
+tengo convulsiones vegnan a mi casa,urgent,reporte,neurologico,visita,
+BUENAS MENSAJE DE PRUBA,pending,desconocido,sin_clasificar,,
+buenos dias me duele mucho el estomago,pending,reporte,digestivo,,
+mi vecina se cayó de un techo y no se puede mover desde hace 3 días,urgent,reporte,trauma,,
+un nino tiene diarrea y vomito tiene 33 anos pueden venir a verlo,pending,reporte,digestivo,visita,33
+MI PAPA TIENE CONVULSIONES HACE RATO TIENE 47 ANOS,urgent,reporte,neurologico,,47
+un seonr dice que ya no quiere vivir desde hace 3 dias tinee 65 anos,urgent,reporte,crisis_emocional,,65
+TOME VENENO X ERROR Q HAGO,urgent,reporte,envenenamiento,asesoria,
+URG creo q a un senor le da un infarto,urgent,reporte,cardiaco,,
+quiro vacunar a mi vecio desde hace 3 dias,normal,reporte,preventivo,,
+buenas tengo una herida que no cierar desde en la manana,pending,reporte,trauma,,
+mi abuela se cayo de un techo y no se puede mover tiene 31 anos q hago,urgent,reporte,trauma,asesoria,31
+muchas grcias doctor,normal,agradecimiento,,,
+mi bebe de 5 meses tine fiebre desde anoche,urgent,reporte,pediatrico,,0
+me pueden dar cita con el docttor,pending,cita_pedir,cita,cita,
+URG buenos dias ya no quiero vvir desde ayerrr,urgent,reporte,crisis_emocional,,
+URG buenos dias tengo convulsiones desde ayer tengo 50 anos llamen al dotcor,urgent,reporte,neurologico,llamada,50
+mi hijo tiene una herida que no cirera tiene 14 anos,pending,reporte,trauma,,14
+a mi hermnaa le duele mucho el estomago desde hace una semana tiene 12 anos,pending,reporte,digestivo,,12
+tenggo diarrea y vómito tengo 31 años qué debo hacer,pending,reporte,digestivo,asesoria,31
+creo que me da un ifarto desde anoche,urgent,reporte,cardiaco,,
+un sennor tienne una herida q no cierra desde en la manana vengan a mi casa,pending,reporte,trauma,visita,
+ME DUELE MUCO EL ESTÓMAGO,pending,reporte,digestivo,,
+un senor tiene diarrea y vomito hace rato que hago,pending,reporte,digestivo,asesoria,
+a mi esposo le duele la cabezaaa,pending,reporte,dolor,,
+BUENAS TARDES DOCTOR TOMÉ VENENO POR ERROR DESDE ANOCHE TENGO 72 AÑOS ME PUEDEN LLAMARRR,urgent,reporte,envenenamiento,llamada,72
+mi hermano tiene diarrea y vómito hace rato tiene 70 años llámenme x favor,pending,reporte,digestivo,llamada,70
+quiero ponerme la vacuna de la grripa desde anoche que debo hacer,normal,reporte,preventivo,asesoria,
