@@ -1,0 +1,289 @@
+﻿texto,nivel_real,nivel_reglas,nivel_modelo,p_urgente,intencion_real,intencion_reglas,intencion_modelo,baja_confianza
+toso con sangre desde esta madrugada (70 anos),urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+ME QUEME EL BRAZO CON LA ESTUFA DESDE HACE UNA SEMANA TENGO 42 LLAMEN AL DOCTOR,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+buenos días me picó un zancudo y se me hinchó desde ayer qué debo hacer,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+doctora necesito cancelarmi consulta,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+buenas tardes a que hora atiendeen,normal,normal,normal,0.0,info_horario,info,info_horario,0
+buenos dias buenas tadres doctora,normal,pending,normal,0.001,saludo,desconocido,saludo,0
+buenas tardes a mi hijo le falta mucho el aire desde el domingo,urgent,pending,urgent,0.997,reporte,desconocido,reporte,0
+tengo un absceso tengo 40,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+buenos dias tengo un absceso desde ayer tengo 33,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+buenas tares a q hora atienden,normal,normal,normal,0.0,info_horario,info,info_horario,0
+hola no le encuentro senntido a seguir viviedo hace como una hora,urgent,pending,urgent,0.993,reporte,desconocido,reporte,0
+tengo un absceso desde el domingo (90 anos))),pending,pending,pending,0.0,reporte,desconocido,reporte,0
+me corte profundo y no deja de sangrar vengan a mi casa,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+quieo anular mi turno,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+le pico una avispa a mi nieta desde ayer vengan a mi casa,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+estoy sangrando mucho desde hace 3 dias vengan a mi casaaa,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+a mi esposo le dulee el peho y suda frio,urgent,pending,urgent,0.995,reporte,desconocido,reporte,0
+una amiga repsira muy feo y le silba el pceho (51 anos) que me puedo tomar,urgent,pending,urgent,0.988,reporte,desconocido,reporte,0
+mi vecina se cayo de un andamio y se glopeo la cabeza hace rato manden una ambulancia,urgent,pending,urgent,0.998,reporte,reporte,reporte,0
+dr tegno catarro,normal,pending,normal,0.0,reporte,desconocido,reporte,0
+me pico una abeja tengo 68,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+buenas tardes no para de sangrrar mi herida (27 años) manden a un doctor,urgent,pending,urgent,0.995,reporte,reporte,reporte,0
+a mi abuuela le dio un ataque de asma y no mejora me pueden llamar,urgent,normal,urgent,1.0,reporte,reporte,reporte,0
+hsta q hora atienden,normal,normal,normal,0.0,info_horario,info,info_horario,0
+me davueltas la cabeza llamen al doctor,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+a una señora le cuesta muho respirar,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+me picó un zancudo y se me hinchó necesito una ambulanica,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+mi vecina qiuere quitarse la vida deesde hace dos días de70 años,urgent,pending,urgent,0.995,reporte,desconocido,reporte,0
+mi hija no quiere seguir viviendo desde el domingo de 36 años,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+vomite sangre que hago,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+ola buenas un nino vomto sngre dedse hace una semana que debo haccer,urgent,pending,urgent,0.721,reporte,reporte,reporte,0
+CITA quieromoevr mi consulta,pending,pending,pending,0.0,cita_cambiar,cita_pedir,cita_cambiar,0
+mihija se quemo la pierna con la estufa hace rato (73 anos) pueden venir a verlo,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+buenos días tengo catarro hace como una hora manden una ambulancia,normal,pending,normal,0.0,reporte,desconocido,reporte,0
+dr a mi papa le pico un zancudo y se le hincho,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+doctor mi bebe se puso morado hace rato llamenme por favor,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+bueas muy amablle,normal,pending,normal,0.003,agradecimiento,desconocido,agradecimiento,0
+a qué hora abrn mñaana,normal,pending,normal,0.0,info_horario,desconocido,info_horario,0
+HOLA ME DA VUELTAS LA CABEA HACE COMO UNA HORA TENGO 39,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+esty sin aire (43 anos),urgent,pending,urgent,0.996,reporte,desconocido,reporte,0
+tengo catarro vengan a mi casaaa,normal,pending,normal,0.0,reporte,desconocido,reporte,0
+a mi abuelo le da vueltas la cabeza desde hace una semanaaa,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+mi nieta se quemo el brazo con la estufa desde el domingo tiene 41 anos que hago,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+mi nuera se quemo el brazo con agua caliente desde en la manana (48 anos) q me pueddo tomar,pending,pending,pending,0.005,reporte,desconocido,reporte,0
+quiero el control de nino sano de mi hermano,normal,pending,normal,0.0,reporte,desconocido,reporte,0
+mi prima tiene un absceso (45 anos) pueden venir a verlo,pending,pending,pending,0.002,reporte,desconocido,reporte,0
+QUIERO ANLAR MI CONUSLTA,pending,pending,pending,0.027,cita_cancelar,cita_pedir,cita_cancelar,0
+hola buenas tengo la nariztapada,normal,pending,normal,0.0,reporte,desconocido,reporte,0
+no le encuentro sentido a seguuir viviendo desde anohe tengo 20 años manden a un doctor,urgent,pending,urgent,0.997,reporte,desconocido,reporte,0
+perdon la molestia gracias por su ayuda,normal,pending,normal,0.0,agradecimiento,reporte,agradecimiento,0
+mi prima se qumo la mano con agua caliente (83 anos),pending,pending,pending,0.002,reporte,desconocido,reporte,0
+tome muchas pastillas por errro,urgent,normal,urgent,0.995,reporte,medicamento,reporte,0
+mi comadre tomo gasolina por error,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+MI BEBÉ DE 10 MESS ESTÁ CALIENTE Y NO QUIERE COMER DESDE EL DOMINGO,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+me pico un zancudo y se me hincho desde el domingo,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+buenas noches mi primo tuvo un choque y no puede mover la pierna desde hace dos días de 34 años,urgent,pending,urgent,0.998,reporte,desconocido,reporte,0
+mi tio tose con sangre,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+un compañero se tragó muchas pastillas vengan a mi casa,urgent,normal,urgent,1.0,reporte,medicamento,reporte,0
+mi nuera tose con sangre que le puedo dar,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+buenas noches estoy embarazada y me duele muchisimo el vientre desde hace dos dias tengo 83,urgent,pending,urgent,0.996,reporte,reporte,reporte,0
+docor ya va a ncer mi bebé desde esta madrugada me pueden marcar,urgent,pending,urgent,0.998,reporte,reporte,reporte,0
+a mi suegro le duele la garganta desde hace 3 días (56 añs),normal,pending,normal,0.0,reporte,reporte,reporte,0
+un nino se cayo de un caballo y no se puede mover desed hace dos dias tiene 24 anos que le puedo dar,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+mi suegra dice q ya no aguanta mas y quiere acabar con todo,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+mi nieto dice que ya no aguanta mas y quiere acabar con todo de 57 anos,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+UNA SENORA TIENE DOLLOR EN EL PECHO Q SE LE VA AL BRRAZO DESDE HACE DOS DIAS,urgent,pending,urgent,0.997,reporte,reporte,reporte,0
+hola buenas estoy embarazada y no siento que se mueva el bebe tengo 40 me pueden marcar,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+MI HIJA DICE Q SE QUIERE MATAR PUEDE VENIR ALGUIEN A LA CASA,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+perdi el conocimiento desde hace dos dias teno 86,urgent,pending,urgent,0.995,reporte,desconocido,reporte,0
+mi primo dice q ya no aguanta más y quiere acabar con todo dede hace dos días,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+ME QUEMÉ LA MANO CON LA PLANCHA LLÁMENME POR FVR,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+buenas noches a mi hermanale falta mucho el aire desde el domingooo,urgent,pending,urgent,0.996,reporte,desconocido,reporte,0
+ya no tengo el medicamento de la presiión,normal,normal,normal,0.0,medicamento,reporte,medicamento,0
+mepicó una avispa,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+doctra tengo un absceso como lo atiendo,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+buen dia me pico una abja tengo 27 anos,pending,pending,pending,0.004,reporte,desconocido,reporte,0
+buenas noches mi hermano respira muy feo y le silba el pecho tiene 49 anos necesito una ambulancia,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+a mi abuelo le dueelel tobillo de 62 anos llamen al doctor,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+x fvr ayuda abren los sabados,normal,pending,normal,0.0,info_horario,info_horario,info_horario,0
+mi hermano habla de hacerse daño desde en la mañana vengan a mi casa,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+BUENAS TARDES DR ME DA VUELTAS LA CABEZA HACE RATO,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+tengocongestión naal tengo 50 años,normal,pending,normal,0.001,reporte,desconocido,reporte,0
+a mi comadre le duele la graganta desde el domingode 67 anos,normal,pending,normal,0.01,reporte,reporte,reporte,0
+quiro el control de nino sano llamen al doctor,normal,pending,normal,0.0,reporte,desconocido,reporte,0
+a mi papa le cuesta mucho respirar desde hace dos dias necesito una ambulancia,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+hola me picó una avispa (72 años),pending,pending,pending,0.0,reporte,desconocido,reporte,0
+a mi abuelo le dueel muhco el pecho y el brazzo izquierdo desde anoche hablenme porfa,urgent,pending,urgent,0.998,reporte,desconocido,reporte,0
+por fvr ayuda un nino tuvo un choque y no puede mover la pierna desde ayer que le puedo dar,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+buenas trades doctor hola,normal,pending,normal,0.005,saludo,desconocido,saludo,0
+x favor auyda me picó un escorpión cómo lo atiendo,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+mi segra estornuda mucho,normal,pending,normal,0.0,reporte,desconocido,reporte,0
+MI BEBÉ SE PUSO MORRADO QUÉ DEBO HACER,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+BUENAS NOCHES ME QUEME EL BRAO CON LA ESTUFA TENGO 87,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+dissculpe mi herana respirra muy feo y le silba el pecho q debo hacer,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+le pico una abeja a una senora desde anoche,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+mi bebe se puso morado desde anocheee,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+DOCTOR ME CAI DE UN CABALLO Y NO ME PUEDO MOVRE TENGO 82 ANOS VISITENME POR FAVOR,urgent,pending,urgent,0.998,reporte,reporte,reporte,0
+MI SUEGRO SE QUEMO TODO EL CUERPO LLAMEN AL DR,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+DRA CUATNO CBORAN X LAS MEDICIINAS,normal,normal,normal,0.0,info,medicamento,info,0
+buenas tardes dr me corté con un cuchillo dessde el domingo qué me puedo tomar,pending,pending,pending,0.005,reporte,desconocido,reporte,0
+me quemé todo el cuerpo dese hace una semana tengo 71 necesitamos traslado al hospital,urgent,pending,urgent,0.993,reporte,desconocido,reporte,0
+por favor ayuda ya no tengo el medicamento de lapresion,normal,pending,normal,0.0,medicamento,reporte,medicamento,0
+CITA buneas no me va a dar tiempo de ir a mi cita,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+disculpe mi nieto dice que ya no quiere vivir desde hace dos días qué hago,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+le pico una abeja a mi abuela necesitamos traslado al hospital,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+hola me quemé la pierna con la plancha (84 años),pending,pending,pending,0.0,reporte,desconocido,reporte,0
+buen día me quemé la mano con la plancha,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+le pico una abeja a mi yero desde ayer llamen al doctor,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+buenas tardes dr no le ecuentro sentido a seguir viviendo desde hace 3 días,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+a mi papá le dio un ataque de asma y no mejora qué debo hacer,urgent,normal,urgent,1.0,reporte,reporte,reporte,0
+mi prma se trago pesticida desde anoche mandeen una ambulancia,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+mi mama estornuda mucho desde anoche,normal,pending,normal,0.0,reporte,desconocido,reporte,0
+A MI ESPOSA SE LE INLFAMO EL PIE DESDE ANOCHE TIENE 20 ANOS COMO LO ATIENNDO,pending,pending,pending,0.016,reporte,desconocido,reporte,0
+me queme la pierna con agua caliente dessde anoche tengo 67 anos,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+me picó un zancudo y se me hinchó desde el domingo tengo 87,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+perdon la molestia un nino se quemo todo el cuerpo,urgent,pending,urgent,0.997,reporte,reporte,reporte,0
+buenos dias tengo dloor en el pecho q se me va al brazo tengo 39,urgent,pending,urgent,0.997,reporte,reporte,reporte,0
+se me rompió la fuentte tenggo 87,urgent,pending,urgent,0.988,reporte,desconocido,reporte,0
+tengo la nariz tapada tengo 16,normal,pending,normal,0.0,reporte,desconocido,reporte,0
+estoy embarazada y no siiento que se mueva el bebe tengo 78 anos necesitamos traslado al hospitalll,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+hola mi prima se quemo el brazzo con aceite de 62 anos llamen al dr,pending,pending,pending,0.01,reporte,desconocido,reporte,0
+mi compadre se corto profundo y no deja de sangrar manden una ambulancia,urgent,normal,urgent,1.0,reporte,info,reporte,0
+hola buenas mi mama resipra muy feo y le silba el pecho,urgent,pending,urgent,0.997,reporte,desconocido,reporte,0
+buen dia ya va a nacer mi bebe puede venir alguien a la casa,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+buen día no quiero seeguir viviedno me pueden marcar,urgent,pending,urgent,0.989,reporte,desconocido,reporte,0
+qué días atinden,normal,normal,normal,0.001,info_horario,info,info_horario,0
+A MI ABUELA LE DUELE LA GARGANTA DESDE ANOCHE (77 ANOS),normal,pending,normal,0.0,reporte,reporte,reporte,0
+mi tío está sangrando mucho desde ayer de 27 años,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+BUENAS TARDES MI COMADRE DICE QUE SE QUIERE MATAR DE 75 ANOS NECESITO UNA AMBULANCIA,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+CITA quiero anular mi tuno,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+tengo dolor fuerte en el pecho tengo 59 hablenme porfaaa,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+ya no tegno el medicamento de la presion,normal,normal,normal,0.0,medicamento,reporte,medicamento,0
+buenas noches mi primo se cortó proofundo y no deja de sanggrar de 61 añosss,urgent,normal,urgent,0.976,reporte,info,reporte,0
+mi abuelo dice que ya no aguanta más y quiere acabar con todo desde hace dos días qué me peudo tomar,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+a mi compadre le da vueltas la cabeza (65 años),pending,pending,pending,0.0,reporte,desconocido,reporte,0
+estoy sangrado mucho tengo 2444,urgent,pending,urgent,0.959,reporte,reporte,reporte,0
+a mi hija le cuesta mucho respirar,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+buenas hay doctor disponible hoy,pending,pending,pending,0.001,cita_pedir,desconocido,cita_pedir,0
+buenas me deule mucho la rodillla desde ayer tengo 21,pending,pending,pending,0.002,reporte,desconocido,reporte,0
+CITA buenos dias pueedenreprogramar la cita de manana,pending,pending,pending,0.0,cita_cambiar,cita_pedir,cita_cambiar,0
+mi yeno estornuda mucho desde hace una semana me pueden marcar,normal,pending,normal,0.001,reporte,desconocido,reporte,0
+perrdon la molestia a que hora atienden,normal,pending,normal,0.0,info_horario,reporte,info_horario,0
+un niño quiere quitarse la vida desde hace una semaana de 82 añosvisítenme x favor,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+hola buenas buenos días dctor,normal,pending,normal,0.001,saludo,desconocido,saludo,0
+DOTCOR TOME CLORO POR ERROR DESDE EL DOMINGO,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+hola buenas qué servicios ofrecen,normal,pending,normal,0.0,info,desconocido,info,0
+mi nieta se trago pesticida desde ayer tiene 80 anos necesito una ambulancia,urgent,pending,urgent,0.998,reporte,desconocido,reporte,0
+buen día un niñoestá sangrando mucho tiene 72 años,urgent,pending,urgent,0.991,reporte,reporte,reporte,0
+me picó una abeja manden una ambulanciaaa,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+mi bebé se pusomorado,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+buens tardes me corté con un cuchillo (78 añoss),pending,pending,pending,0.003,reporte,desconocido,reporte,0
+perdon la molestia mi hermana siente oppresion en el pecho hace como una hora,urgent,pending,urgent,0.988,reporte,reporte,reporte,0
+hola un senor no quiere seguir viviendo desde en la manana,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+buen dia me queeme el brazo con la estufa me pueden marcar,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+quieero anular mi consulta,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+me sietno afiebrado dedse el domingo tengo 36,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+DOCTORA NO LE PARA DE SALIR SANGRE A MI HIJA (69 ANOS))),urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+buenas noches mi nuerra se corto profundo y no deja de sangrar,urgent,normal,urgent,1.0,reporte,info,reporte,0
+a una senora le duele el pceho y suda frio desde anche de 13 anos,urgent,pending,urgent,0.988,reporte,reporte,reporte,0
+TIENEN CIATS ESTA SEAMNA,pending,pending,pending,0.02,cita_pedir,desconocido,cita_pedir,0
+una amiga habla de hacerse daño de 22 años q me puedo tomar,urgent,pending,urgent,0.998,reporte,desconocido,reporte,0
+me qeme el brazo con la plancha dsede hace 3 dias necesito una ambulancia,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+quiro anular la cita de manana,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+a mi nuuera le dioun ataque de asma y no mejora peude venir alguien a la casa,urgent,normal,urgent,0.983,reporte,reporte,reporte,0
+a mi primo le duele la garganta hablenme porfa,normal,pending,normal,0.0,reporte,reporte,reporte,0
+mi tia dice q no le encuentra sntido a seguir viviendo,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+me corté profundo y no deja de sangrar desdde anoche tengo 42,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+mi hijo estornuda mcuho desde esta madrugada (35 años),normal,pending,normal,0.0,reporte,desconocido,reporte,0
+queiro anular mi turnooo,pending,pending,pending,0.001,cita_cancelar,cita_pedir,cita_cancelar,0
+donnde queda el centro de salud,normal,pending,normal,0.0,info,desconocido,info,0
+hola mi comadre se tocrio el tobillo desde en la manana hay forrma de llevarlo al hospitalll,pending,pending,pending,0.05,reporte,desconocido,reporte,0
+ESTOY SAANGRANDO MUCHO DESDE ESTA MADRUGADA,urgent,pending,urgent,0.986,reporte,reporte,reporte,0
+buenas tardes doctor me da vueltas la cabeza (29 años) qué debo hacer,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+a un compñero le dio un ataque de asma y no mejora de 44 años pueden venir a verlo,urgent,normal,urgent,0.999,reporte,reporte,reporte,0
+buenas tares estoy embarazada y me duele muchisimo el vientre desde el domingooo,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+buenas noches me siento afiebradooo,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+a mi primo se le ciera la garganta y no pasa el aire (13 anos),urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+buenos días mi tío no puee hablar bien y tiene la cara cheuca hace como una hora,urgent,pending,urgent,0.912,reporte,desconocido,reporte,0
+mi niieto esta sin aire dessde el domingo puedde venir algguien a la casa,urgent,pending,urgent,0.961,reporte,desconocido,reporte,0
+buenas tardes doctor dónde queda el consultorio,normal,pending,normal,0.0,info,cita_pedir,info,0
+x favor ayuda donde queda el centro de sauld,normal,pending,normal,0.0,info,reporte,info,0
+ya no teno lamedicina,normal,pending,normal,0.002,medicamento,desconocido,medicamento,0
+hola buenas una seora se cayo de un arbol y no se puede mover desde hace dos dias q me puedo tomarrr,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+mi papa se quemo la pierna con agua caliente desde el domingo,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+doctor mi nieta se cortó profundo y no deja de sangrar de 56 años,urgent,normal,urgent,1.0,reporte,info,reporte,0
+buenas tardes mi hija se cayo de un caballo y se golpeo la cabeza,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+tomé raticida por error desde ayer (78 años)pueden venir a verlo,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+buenas noches mi mamá se quemó la mano con la plancha,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+a mi vecina leda vueltas la cabeza desde anochhe (19 años) manden a un dr,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+mi papá tiene un absceso hace rato,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+CITA ya no voy a ir a mi consulat,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+disculpe tengo la nariz tapada desde hace 3 dias tengo 37 anos llamen al dr,normal,pending,normal,0.0,reporte,desconocido,reporte,0
+quuiero adelantar mi consulta,pending,pending,pending,0.0,cita_cambiar,cita_pedir,cita_cambiar,0
+doctor le pico una avisspa a mi compadre tiene 76 anos,pending,pending,pending,0.002,reporte,desconocido,reporte,0
+mi suegra se quemó la mano con la plancha (51 años),pending,pending,pending,0.0,reporte,desconocido,reporte,0
+perdon la molestia estoy sangrando mucho manden a un dr,urgent,pending,urgent,0.998,reporte,reporte,reporte,0
+ami hijo le da vueltas la cabeza desde esta madrugada (78 anos) como lo atiendo,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+tengo un absceso desde ayer tengo 36 que le puedo dar,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+A MI COMPADRE NO LE PA DE SANGRAR LA HERIDA PUEDE VENIR ALGUIEN A LA CASA,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+disculpe a mi tia le pico un zancudo y se le hincho desde en la manana q me puedo tomar,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+vomite sangre tengo 59 anos vengan a mi casa,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+mi vecino no deja de vomitar desde esta marugada,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+tomé cloro por errro desde hace dos días tengo 29,urgent,pending,urgent,0.885,reporte,desconocido,reporte,0
+buenas me falta mucho el aire,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+YA VA A NACER MI BEBÉ TENGO 77,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+buenas tareds doctor a mi suegro le falta mucho el aire desde ayer (65 annos))),urgent,pending,urgent,0.995,reporte,desconocido,reporte,0
+me pico un zancudo y se me hincho tengo 12 anos q me puedo tomar,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+mi abuuelo dice queya no aguanta mas y quiere acabar con todo desde hace una semana de 21 anos puede venir alguien a la casa,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+hola buenas me caí de una barda y no me pueedo mover,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+mi mamá ya no se desmaya pero sigue mraeada,pending,pending,pending,0.002,reporte,desconocido,reporte,0
+mi primo se quemo el brazo con la plancha de 69 anos,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+me da vueltas la cabeza tengo 28 anos manden a un doctor,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+me caí de un andamio y me golpeé la cabeza desde hace3 días tego 29,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+por favor ayuda quiero controlar mi presión,normal,pending,normal,0.0,reporte,reporte,reporte,0
+mi esposa habla de hacerse dano desde hace una semana pueden venir a verlooo,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+a mi yerno le duele mucho el pecho y el brazo izquierrdo llamen al docor,urgent,pending,urgent,0.994,reporte,reporte,reporte,0
+una senora tiene la nariz tapada desde en la manana,normal,pending,normal,0.0,reporte,desconocido,reporte,0
+mi nuera dice q siente que le aplastan el pecho (44 años) cómo lo atiendo,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+por fvr ayuda mi nuera tiene congestion nasal tiene 52 anos necesito una ambulancia,normal,pending,normal,0.0,reporte,reporte,reporte,0
+hola un compañero está sangrando mucho,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+buenas tardes tengo un absceso manden una ambulancia,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+a mi papa se le cierra la garganta y no pasa el aire hace como una hora,urgent,normal,urgent,1.0,reporte,info_horario,reporte,0
+bueenas tardes mi vecino tose con sangre desde el domingo,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+mi hermano se cayo de unabarda y no se puede mover,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+ola bueans hola buen dia,normal,pending,normal,0.001,saludo,desconocido,saludo,0
+me corte con un cuchillo dedse esta madrugada llamen al dr,pending,pending,pending,0.009,reporte,desconocido,reporte,0
+a mi compadre le falta mucho el aire desde ayer de 61 anos,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+no dejo de vomtar desde ayer (38 anos),pending,pending,pending,0.022,reporte,desconocido,reporte,0
+doctora mi vecino se cayo de un arbol y no se puede mover hace como una hora,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+DISCULPE MI TIO DICE QUE YA NO AUANTA MAS Y QUIERE ACABAR CON TODO QUE ME PUEDO TOMAR,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+mi hermana tiene cataro desde hace una semanaaa,normal,pending,normal,0.012,reporte,desconocido,reporte,0
+dr me picó una avispa,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+mi suegro dice que se quiere matar,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+me queme el brazo con agua caliente hace como una hora,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+mi bebe se puso mordo hace como una hora hay forma de llevarlo al hosital,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+dr qdocumentos necesito llevar,normal,pending,normal,0.001,info,desconocido,info,0
+me dueel la garganta llamen al doctor,normal,pending,normal,0.0,reporte,desconocido,reporte,0
+perdon la molestia quiero ponerme la vacuna de la girpa hace como una hora,normal,pending,normal,0.0,reporte,reporte,reporte,0
+me qudee sin mi receat,normal,pending,normal,0.036,medicamento,desconocido,medicamento,0
+me dulee el codo (17 años))),pending,pending,pending,0.001,reporte,desconocido,reporte,0
+perdón la molestia quiero ponerme la vacuna de el tétanos desde hace dos días tengo 36 me pueden llamarrr,normal,pending,normal,0.0,reporte,reporte,reporte,0
+a un niño le picó un zaancudo y se le hinchó desde hace una semana necesitamos traslado al hospital,pending,pending,pending,0.005,reporte,desconocido,reporte,0
+mi suegra quiere su control de embarazo desde ayer,normal,pending,normal,0.0,reporte,reporte,reporte,0
+buenas noches ya va a nacer mi bebé llámenme por favor,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+a una amia le duele la garganta,normal,pending,normal,0.0,reporte,reporte,reporte,0
+me quemé la pierna con la plancha desde hace 3 días qué le puedo dar,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+perdon la molestia se me acabo mi innsulina,normal,pending,normal,0.002,medicamento,medicamento,medicamento,0
+CITA buenas quiero anular mi turno,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+buenas tardes me cayó una pared encma desde hace una semana pueden venir a verlo,urgent,pending,urgent,0.977,reporte,desconocido,reporte,0
+buen dia mi tia habla de hacerse dano tiene 31 anos,urgent,pending,urgent,0.997,reporte,desconocido,reporte,0
+sinto opresión en el pceho dede hace dos días tengo 28,urgent,pending,urgent,0.926,reporte,desconocido,reporte,0
+me picó una avspa desde hace 3 días,pending,pending,pending,0.005,reporte,desconocido,reporte,0
+le pico una avspa a mi hijo desde ayer,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+buenas nochhes mi nuera no quiere seguir viviendo desdde esta madrugada tiene 32 anos,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+me da vueltas la cabeza desde en la manana tengo 17 hay forma de llevarlo al hospital,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+buenas mi tia tiene catarro desde esta madrugada (38 anos),normal,pending,normal,0.0,reporte,desconocido,reporte,0
+me pico una abeja tenggo 2555,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+ya va a nacer mi bebe hace rato (42 anos),urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+me duele mucho el pecho y el brazo izquierdo dsede en la manana me pueden llamar,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+ola mi tía se quemó la mano con agua calliente,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+me corté profundo y no deja de sangrar desde ayer visítenme x fvr,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+un compañero tiene la nariz tapada háblenme porfa,normal,pending,normal,0.0,reporte,desconocido,reporte,0
+DOCTOR ME PICO UNA AVISPA HACE COMO UNA HORAAA,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+mi yerno se cayó de un árbol y se golpeó la cabeza desde esta madrugada,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+doctor ya va a nacer el bebe de mi esposa vengan a mi casa,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+perdon la molestia horariio de atencion,normal,pending,normal,0.001,info_horario,info_horario,info_horario,0
+por fvr ayuda buenos dias doctor,normal,pending,normal,0.002,saludo,reporte,saludo,0
+perdón la molestia mi primo dice q no le encuentra sentiddo a seguir viviendo necesito una ambulancia,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+disculpe mi nuera se quemo el brazo con la estufa,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+mi abuelo no quiere segiur viviendo desde en la mnaana pueden venir a verlo,urgent,pending,urgent,0.998,reporte,desconocido,reporte,0
+me caí de un árbol y no me puedo mover tengo 45 años,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+buuenas noches me queme la mano con la planca desde en la manana,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+buenos dias quiero adellantar mi consulta,pending,pending,pending,0.0,cita_cambiar,cita_pedir,cita_cambiar,0
+toso con sangre desde anoche tengo 27 años,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+doctora una amiga se quuemo el brazo con la placnha hace como una hora,pending,pending,pending,0.006,reporte,desconocido,reporte,0
+me dulee el pehco y sudo frío tengo 41 años necesitamos traslado al hospiital,urgent,pending,urgent,0.975,reporte,desconocido,reporte,0
+perdon la molestia a q hora abren manana,normal,pending,normal,0.0,info_horario,info_horario,info_horario,0
+buen día a mi hija se le rmopió la fuennte desde hace 3 días (78 años) necesitamos traslado al hospital,urgent,pending,urgent,0.828,reporte,desconocido,reporte,0
+buen dia me pico un escorpion y me siento muy mal desde ayer,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+me duele mucho el pecho y el brazo izquierdo desde hace una semana necesitamos traslado al hospital,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+mi nieto no quiere seguir viviendo desde anoche,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+ya va a nacer el bebé de mi vecina desde hace dos días,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+hola buenas le picó una abeaj ami tía q me puedo tomar,pending,pending,pending,0.017,reporte,desconocido,reporte,0
+disculep no le para de salir sangre a un niño,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+me cai de un arbol y me golpee la cabeza desde ayer (67 anos) vengan a mi casa,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+hola mi papa se cayo de un techo y se golpeo la cbaeza hace rato de 56 anos,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+mi hijo se siente afiebrado desde anoche,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+le pico una abeja a mi nieta tiene 84 anos,pending,pending,pending,0.0,reporte,desconocido,reporte,0
