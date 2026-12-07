@@ -1,0 +1,390 @@
+﻿texto,nivel_real,nivel_reglas,nivel_modelo,p_urgente,intencion_real,intencion_reglas,intencion_modelo,baja_confianza
+se me acabo la medicina,normal,normal,normal,0.075,medicamento,medicamento,medicamento,1
+TENGO DIARREA Y VÓMITO,pending,pending,urgent,0.502,reporte,reporte,reporte,1
+tengo diarrea y vomito manden a un doctorrr,pending,pending,urgent,0.603,reporte,reporte,reporte,0
+TENGO DIARREA Y VOMITO DESDE ANOCE LLAMEN AL DOCTOR,pending,pending,urgent,0.818,reporte,reporte,reporte,0
+x favor ayuda quiero ponerme la vacuna de la gripa hay forma de llevarlo al hospitalll,normal,pending,normal,0.027,reporte,reporte,reporte,0
+BUENAS CUÁL ES EL HORARIO DE LA CLÍNICA,normal,normal,normal,0.002,info_horario,info_horario,info,0
+tomé veneno x error,urgent,urgent,normal,0.186,reporte,reporte,reporte,1
+URG buenos días ya no quieor vivirrr,urgent,urgent,urgent,0.404,reporte,reporte,reporte,1
+creo que me da un infartooo,urgent,urgent,normal,0.152,reporte,reporte,reporte,0
+muchas gracias dotorrr,normal,pending,normal,0.02,agradecimiento,reporte,agradecimiento,0
+tengo diarrea y vómto qué hago,pending,pending,pending,0.219,reporte,reporte,reporte,1
+CREO QUE ME DA UN INFARTO,urgent,urgent,normal,0.152,reporte,reporte,reporte,0
+me pueden pasar la cita a otra hora,pending,pending,pending,0.043,cita_cambiar,cita_cambiar,cita_cambiar,1
+una señora dice q ya no quiere vivir dsede en la mañana,urgent,pending,urgent,0.612,reporte,desconocido,reporte,0
+hola cual es el horario de la clinicca,normal,normal,normal,0.009,info_horario,info_horario,info,0
+cuál es el horario de la cllínicaaa,normal,normal,normal,0.008,info_horario,info_horario,info,0
+ayuda por favor,pending,pending,pending,0.106,desconocido,reporte,desconocido,1
+por favor ayuda a mi mama le duee la cabeza,pending,pending,pending,0.084,reporte,reporte,reporte,1
+me caí de un techo y no me pueddo mover,urgent,pending,urgent,0.322,reporte,reporte,reporte,1
+BUENAS TARDES DOCTOR UN NINO DICE QUE YA NO QUIERE VIVIR DESDE AYER TIENE 49 ANOSSS,urgent,pending,urgent,0.332,reporte,desconocido,reporte,1
+doctor me pueeden psaar la cita a otra hora,pending,pending,pending,0.062,cita_cambiar,cita_cambiar,info_horario,1
+tengo una herida que no cierra desde anoche llámenme x favor,pending,pending,urgent,0.76,reporte,info_horario,reporte,0
+BUENAS TARDES DOCTOR QUIERO VACUNAR A MI HERMANA,normal,normal,normal,0.121,reporte,reporte,reporte,1
+ya no quiero vivir manden una ambulancia,urgent,urgent,urgent,0.302,reporte,reporte,reporte,1
+mi abuelo tieen diarrea y vomito,pending,pending,urgent,0.624,reporte,reporte,reporte,0
+mi esposa dice que ya no quiere vivir tiene 17 años,urgent,pending,urgent,0.4,reporte,desconocido,reporte,1
+mi papa tiene una herida q no cierra dese hace una semana tiene 17 anos,pending,pending,urgent,0.566,reporte,info_horario,reporte,1
+por faovr ayuda mi abuelo tomo veneno por error,urgent,urgent,pending,0.254,reporte,reporte,reporte,1
+buenas se me acabó la medicina,normal,normal,normal,0.043,medicamento,medicamento,medicamento,1
+buenas mi mamá se cayó de un techo y no se puede mover tiene 73 años,urgent,pending,pending,0.212,reporte,reporte,reporte,0
+CREO QUE A MI HIJO LE DA UN INFARTO DESDE HACE 3 DÍAS TIENE 50 AÑOS,urgent,urgent,urgent,0.594,reporte,reporte,reporte,1
+creo q me da un infarto necesito una ambulancia,urgent,urgent,normal,0.175,reporte,reporte,reporte,0
+muchas gracas doctor,normal,pending,normal,0.058,agradecimiento,desconocido,agradecimiento,0
+quiero vacuanr a mi hijo hace rato tiene 72 años,normal,normal,urgent,0.446,reporte,reporte,reporte,1
+a mi vecino le duele mucho el estomago desde hace una semana tiene 61 anos,pending,pending,urgent,0.31,reporte,reporte,reporte,0
+mensaje de pruea,pending,pending,normal,0.1,desconocido,desconocido,reporte,1
+mi abuela tiene diarrea y vómito tiene 44 años,pending,pending,urgent,0.45,reporte,reporte,reporte,1
+tengo diarra y vómito hace rato necesito una ambulancia,pending,pending,urgent,0.567,reporte,reporte,reporte,1
+mi abuela tomó veenno x error desde hace una semana tiene 62 años me pueden llamar,urgent,pending,urgent,0.512,reporte,desconocido,reporte,1
+doctor mensaje de pruba,pending,pending,normal,0.127,desconocido,desconocido,desconocido,1
+tengo diarrea y vómito tengo 19 años llámenme x fvr,pending,pending,urgent,0.637,reporte,reporte,reporte,0
+buenas tardees doctro cuál es el horario de la clínica,normal,normal,normal,0.003,info_horario,info_horario,info,0
+a mi mama le duelle mucho el estomago manden a un doctor,pending,pending,urgent,0.442,reporte,reporte,reporte,1
+cual es el horario de la clinica,normal,normal,normal,0.003,info_horario,info_horario,info,0
+x favor ayuda me duele mucho el estómaog pueden venir a verlo,pending,pending,pending,0.169,reporte,reporte,reporte,1
+me caí de un techo y no me puedo mover tengo 76 años,urgent,pending,urgent,0.56,reporte,reporte,reporte,1
+buenoos días mi abuela tomó veneeno x error,urgent,urgent,normal,0.148,reporte,reporte,reporte,1
+buenas tardes doctor atienden niiños,normal,normal,normal,0.053,info,info,desconocido,0
+un nino tiene diarrea y vomiito hace rato,pending,pending,urgent,0.518,reporte,reporte,reporte,1
+se me acabo la mdicina,normal,normal,normal,0.09,medicamento,medicamento,reporte,1
+me pueden dar cita con el doctor,pending,pending,pending,0.003,cita_pedir,cita_pedir,reporte,1
+hola tengo diarrea y vomito tengo 43 anos,pending,pending,urgent,0.4,reporte,reporte,reporte,1
+mi hermano tiene una herida q no cierra,pending,pending,urgent,0.548,reporte,info_horario,reporte,1
+CUÁL ES EL HORARIO DE LA CLÍNICA,normal,normal,normal,0.003,info_horario,info_horario,info,0
+ya no quiero vivir desde hace 3 días qué debo hacer,urgent,urgent,normal,0.199,reporte,reporte,reporte,1
+buenos días mi vecino tiene diarrea y vómito desde ayer tiene 46 años,pending,pending,urgent,0.546,reporte,reporte,reporte,1
+me duee mucho el estomago tengo 52 anos,pending,pending,pending,0.281,reporte,desconocido,reporte,0
+"sin fiebre ni vómito, pido receta de mi insulina",normal,normal,normal,0.025,medicamento,reporte,medicamento,0
+sin fiebre ni vómito pido receta de mi insulina,normal,normal,normal,0.025,medicamento,reporte,medicamento,0
+mi vecina tiene diarrea y vómito q debo hacer,pending,pending,urgent,0.444,reporte,reporte,reporte,1
+quiero vacunar a mi papá,normal,normal,normal,0.175,reporte,reporte,reporte,1
+"sin fiebre ni vomito, pido receta de mi insulina",normal,normal,normal,0.025,medicamento,reporte,medicamento,0
+por favor manden una ambulancia mi papa no respiaaa,urgent,pending,urgent,0.811,reporte,desconocido,reporte,0
+a mi hijo le dule la cabeza desde anoche,pending,pending,urgent,0.562,reporte,desconocido,reporte,1
+me puden dar cita con el doctor,pending,pending,pending,0.005,cita_pedir,cita_pedir,cita_pedir,1
+mi mamá dice que ya no quiere vivir qué hago,urgent,pending,urgent,0.418,reporte,desconocido,reporte,1
+a mi vecino le dulee la cabeza,pending,pending,normal,0.193,reporte,desconocido,reporte,1
+mi esposa tiene convulionesss,urgent,urgent,pending,0.269,reporte,reporte,reporte,1
+doctor tengo diarrea y vómito tengo 43 años manden una ambulancia,pending,pending,urgent,0.674,reporte,reporte,reporte,0
+BUEANS TARDES DOCTOR QUIERO VACUNNAR A MI HIJA TIENE 73 ANOS,normal,normal,normal,0.172,reporte,reporte,reporte,1
+buenos días me caí de un techo y no me puedo mover tengo 57 años,urgent,pending,urgent,0.44,reporte,reporte,reporte,1
+CREO Q ME DA UN INFATO TENGO 72 AÑOS PUEDEN VEIR A VERLO,urgent,urgent,normal,0.232,reporte,reporte,reporte,1
+me puedne pasar la cita a otra hora,pending,pending,pending,0.047,cita_cambiar,cita_cambiar,info_horario,1
+CITA me pueden dar cita con el doctor,pending,pending,pending,0.001,cita_pedir,cita_pedir,cita_cambiar,1
+me cai de un techo y no me puedo moover tengo 37 anos llamen al doctor,urgent,pending,urgent,0.767,reporte,reporte,reporte,0
+tome veneno por error,urgent,urgent,normal,0.186,reporte,reporte,reporte,1
+mi esposa tine convulssiones,urgent,urgent,urgent,0.59,reporte,reporte,reporte,1
+tengo una herida que no cierra desde hace 3 díasss,pending,pending,urgent,0.649,reporte,info_horario,reporte,0
+buenas tardes doctor me pueden pasar la cita a otra hora,pending,pending,pending,0.04,cita_cambiar,cita_cambiar,cita_cambiar,1
+asdfgh,pending,pending,normal,0.153,desconocido,desconocido,desconocido,1
+me pueden psar la cita a otra hora,pending,pending,pending,0.047,cita_cambiar,cita_cambiar,cita_cambiar,1
+buenas tardes docctor quiero vacunar a mi hermana hace rato tiene 32 anos,normal,normal,urgent,0.364,reporte,reporte,reporte,1
+creo q a mi esposo le da un inffarto desde en la mañana tiene 27 años,urgent,urgent,urgent,0.572,reporte,reporte,reporte,1
+tengo una herida q no cierrra,pending,pending,urgent,0.498,reporte,reporte,reporte,1
+hola,normal,normal,pending,0.033,saludo,saludo,desconocido,0
+una senora teine una heridda q no cierra,pending,pending,urgent,0.46,reporte,info_horario,reporte,1
+aienden ninos,normal,normal,normal,0.234,info,info,reporte,1
+buenas tardes doctor quiero vacunar a mi hermana desde anoche tiene 81 anos,normal,normal,urgent,0.332,reporte,reporte,reporte,1
+bueenas tardes docctor muchas gracias doctor,normal,pending,normal,0.016,agradecimiento,desconocido,agradecimiento,0
+quiero vacunar a mi vecino,normal,normal,normal,0.197,reporte,reporte,reporte,1
+hola tengo diarrea y vomito tengo 34 anos,pending,pending,urgent,0.354,reporte,reporte,reporte,1
+creo que a una señora le da un infarto me pueden llamarrr,urgent,urgent,urgent,0.51,reporte,reporte,reporte,1
+mi vecino tiene una herida que no cierra desde ayer vengan a mi casa,pending,pending,urgent,0.732,reporte,info_horario,reporte,0
+atienden nniosss,normal,normal,normal,0.075,info,info,info_horario,1
+buenas se me acaob la mediciina,normal,normal,normal,0.08,medicamento,medicamento,desconocido,1
+tengo una herida q no ciierra,pending,pending,urgent,0.533,reporte,info_horario,reporte,1
+buenas tardes docor tome veneno x error desde ayer tenggo 72 anos,urgent,urgent,normal,0.192,reporte,reporte,reporte,1
+mi esposo tiee diarrea y vomito,pending,pending,urgent,0.542,reporte,reporte,reporte,1
+tengo una herida que no cierra desde ayer,pending,pending,urgent,0.652,reporte,info_horario,reporte,0
+BUENOS DIAS ME PUDEN DAR CITA CON EL DOCTOR,pending,pending,pending,0.009,cita_pedir,cita_pedir,reporte,1
+ya no quiero vivir desde ayer,urgent,urgent,normal,0.195,reporte,reporte,reporte,1
+ya no quiero viivir desde en la manaana que hago,urgent,pending,urgent,0.351,reporte,desconocido,reporte,1
+x fvr ayuda quiero vacunar a mi vecina tiene 71 anos,normal,pending,normal,0.187,reporte,reporte,reporte,1
+buenas tardes doctor ya no quiero vivir llameen al doctor,urgent,urgent,normal,0.087,reporte,reporte,desconocido,1
+creo q me da un infarto tegno 81 años,urgent,urgent,urgent,0.343,reporte,reporte,reporte,1
+buenas tarddes doctor creo q me da un infarto tegno 31 anos,urgent,urgent,normal,0.206,reporte,reporte,reporte,1
+POR FVR AYUDA QUIERO VACUNAR A UN NIÑO DESDE HACE 3 DÍAS,normal,pending,normal,0.23,reporte,reporte,reporte,1
+mi hijo se cayó de un techho y no se puede mover hay forma de llevrlo al hospittal,urgent,pending,urgent,0.39,reporte,reporte,reporte,1
+una senora tiene una herida q no cierra desde en la manana llamen al dooctor,pending,pending,urgent,0.826,reporte,info_horario,reporte,0
+qiuero vacunar a mi hija neccesito una ambulancia,normal,normal,normal,0.281,reporte,reporte,reporte,1
+X FAVOR AYUDA CREO QUE ME DA UN INFARTO TNEGO 21 ANOS QUE DEBO HACEER,urgent,urgent,normal,0.183,reporte,reporte,reporte,1
+hola mi hija tiene diarrea y vómito tiene 80 años,pending,pending,urgent,0.442,reporte,reporte,reporte,1
+quiero vacunar a una senora desde en la mannaa,normal,normal,urgent,0.509,reporte,reporte,reporte,1
+HOLA TOME VENENO POR ERROR DESDE HACE UNA SEMANA Q DEBO HAACER,urgent,urgent,pending,0.241,reporte,reporte,reporte,1
+mensaje de prueba,pending,pending,normal,0.121,desconocido,desconocido,reporte,0
+POR FAVOR AYUUDA MI ABULEO TIENE DIARREA Y VOMITO DESDE ANNOCHE NECESITO UNA AMBULANNCIA,pending,pending,urgent,0.413,reporte,reporte,reporte,1
+quiero vacunar a mi hija,normal,normal,normal,0.27,reporte,reporte,reporte,1
+muchas garcias doctor,normal,pending,normal,0.044,agradecimiento,desconocido,agradecimiento,1
+un niño tiene diarrea y vmito llamen al doctor,pending,pending,urgent,0.434,reporte,reporte,reporte,1
+x favor ayuda a mi hermana le duele mcuho el estomago desde hace una semana,pending,pending,urgent,0.336,reporte,reporte,reporte,1
+tengo diarrea y vómito tengo 14 años,pending,pending,urgent,0.464,reporte,reporte,reporte,1
+buenos dias me cai de un techo y no me puedo mover desde anoche tengo 45 anos,urgent,pending,urgent,0.597,reporte,reporte,reporte,1
+hola tengo diiarrea y vómito tnego 82 años qué le puedo dar,pending,pending,urgent,0.474,reporte,reporte,reporte,1
+MI VECINA TIENE DIARREA Y VOMITO TIENE 84 ANOS LLAMENME POR FAOR,pending,pending,urgent,0.573,reporte,reporte,reporte,1
+creo que me da un infarto desde en la manana tengo 79 anos,urgent,urgent,urgent,0.578,reporte,reporte,reporte,1
+qiero ponerme la vacuna de la gipa tengo 56 anos manden una ambulancia,normal,normal,normal,0.249,reporte,reporte,reporte,1
+buenas tardes doctor ya no quiero vivir desde ayer tengo 41 anos,urgent,urgent,normal,0.126,reporte,reporte,reporte,1
+tengo dairrea y vomito dsede hace una semana tengo 65 anos,pending,pending,urgent,0.72,reporte,reporte,reporte,0
+doctor me pueden dar cita con el doctorrr,pending,pending,pending,0.008,cita_pedir,cita_pedir,reporte,1
+doctor me pueden paasr la cita a otra hora,pending,pending,pending,0.049,cita_cambiar,cita_cambiar,cita_cambiar,1
+MI VECINA SE CAYO DE UN TECHO Y NO SE PUEDE MOVER,urgent,pending,urgent,0.321,reporte,reporte,reporte,0
+mi mamá tomó veneno por error tiene 14 años,urgent,urgent,pending,0.16,reporte,reporte,reporte,0
+UNA SENORA DICE QUE YA NO QUIERE VIVIR HACE RATO TIENE 83 ANOS,urgent,pending,urgent,0.676,reporte,desconocido,reporte,0
+tnego diarrea y vomito,pending,pending,urgent,0.43,reporte,reporte,reporte,1
+buenas tardes doctor asdfgh,pending,pending,normal,0.052,desconocido,desconocido,desconocido,1
+tengo diarrea y vomito hace rato,pending,pending,urgent,0.723,reporte,reporte,reporte,0
+se me acao la medicina,normal,normal,pending,0.134,medicamento,medicamento,reporte,1
+a mi mamá le dule mucho el estómago hace rato,pending,pending,urgent,0.526,reporte,desconocido,reporte,1
+mi hijo se cayo de un techo y no se puede movr tiene 66 anos,urgent,pending,urgent,0.439,reporte,reporte,reporte,1
+cuál es el hoorario de la clnica,normal,normal,normal,0.023,info_horario,info_horario,info,0
+mi hermaa tiene diarrea y vomito,pending,pending,urgent,0.484,reporte,reporte,reporte,1
+buenas mi abuela dice q ya no quiere vivri hace rato tieene 66 años,urgent,pending,urgent,0.37,reporte,desconocido,reporte,1
+BUENAS TARDES DOCTOR MI PAPA TIENE UNA HERIDA Q NO CIERA,pending,pending,urgent,0.372,reporte,reporte,reporte,1
+se me acabó la medicina,normal,normal,normal,0.075,medicamento,medicamento,medicamento,1
+me pueden dar cita con el doctorrr,pending,pending,pending,0.003,cita_pedir,cita_pedir,reporte,1
+creo q me da un infarto dedse ayer que debo hcaer,urgent,urgent,normal,0.227,reporte,reporte,reporte,1
+doctor quiero vacunar a mi vecino,normal,normal,normal,0.169,reporte,reporte,reporte,1
+hola quiero vacunar a mi hija,normal,normal,pending,0.136,reporte,reporte,reporte,1
+creo que me da un infarto tengo 90 años,urgent,urgent,normal,0.293,reporte,reporte,reporte,1
+buenas holaaa,normal,normal,pending,0.018,saludo,saludo,desconocido,0
+quiero vacunar a mi esposso,normal,normal,normal,0.17,reporte,reporte,reporte,1
+buenas tardes doctor mi abuela se cayó de un techo y no se puede mver tiene 48 años qué le pudo darrr,urgent,pending,pending,0.232,reporte,reporte,reporte,0
+hola cuál es el horario de la clínica,normal,normal,normal,0.003,info_horario,info_horario,info,0
+buenos días me pueden dar cita con el doctor,pending,pending,pending,0.008,cita_pedir,cita_pedir,reporte,1
+tengo diarrea y vomito desde anoche tengo 79 anos manden una ambulancia,pending,pending,urgent,0.86,reporte,reporte,reporte,0
+mi hijo tiene diarra y vómito desde hace 3 días llamen al doctor,pending,pending,urgent,0.895,reporte,reporte,reporte,0
+quiero vacunar a mi hijo tine 20 anos,normal,normal,urgent,0.52,reporte,reporte,reporte,1
+me dele la cbeza q hago,pending,pending,pending,0.138,reporte,desconocido,reporte,1
+buenas mi hermano tiene darrea y vómito desde ayer tine 89 años,pending,pending,urgent,0.605,reporte,reporte,reporte,0
+tengo una herida que no cierra desde hace una semaa tengo 88 anosss,pending,pending,urgent,0.601,reporte,info_horario,reporte,0
+me dueel mucho el estómago desde hace una semana,pending,pending,urgent,0.45,reporte,desconocido,reporte,1
+atienden niños,normal,normal,normal,0.102,info,info,info_horario,1
+mi papá tiene dirrea y vómito hay forma de llevarlo al hospital,pending,pending,urgent,0.565,reporte,reporte,reporte,1
+HOLA QUIERO VACUNAR A MI ABUEELA DESDE EN LA MAÑANA,normal,normal,pending,0.298,reporte,reporte,reporte,1
+mi bebe de 5 messes tiene fiebre desde annoche,urgent,urgent,urgent,0.437,reporte,reporte,reporte,1
+mi veccina se cayo de un techo y no se puede mover desde en la manana tiene 29 anos manden una ambulancia,urgent,pending,urgent,0.53,reporte,reporte,reporte,1
+doctor a un senor le duele mucho el estomago mannden a un doctor,pending,pending,pending,0.246,reporte,reporte,reporte,1
+mi mama tiene una herida que no cierra tiene 68 anos,pending,pending,urgent,0.494,reporte,info_horario,reporte,1
+quiero vacunar a mi hijo dessde anoche necesito una ambulancia,normal,normal,urgent,0.579,reporte,reporte,reporte,1
+mi abuelo tiene diarrea y vomitooo,pending,pending,urgent,0.595,reporte,reporte,reporte,1
+buenas quiero vacuunar a un senor desde ayer tiene 32 anos,normal,normal,urgent,0.324,reporte,reporte,reporte,1
+un nino tene una herida q no cierra desde hace una semana,pending,pending,urgent,0.76,reporte,info_horario,reporte,0
+quiero vacunar a mi esposo tieen 20 años,normal,normal,urgent,0.33,reporte,reporte,reporte,1
+buuenos dias atienden ninos,normal,normal,normal,0.087,info,info,reporte,1
+mi esposa tiene diarrea y vomito desde en la mananna,pending,pending,urgent,0.59,reporte,reporte,reporte,1
+buenas tengo una herida que no cierra,pending,pending,urgent,0.364,reporte,info_horario,reporte,1
+hola quiro vacunar a un nino hace rato tiene 72 anos que le puedo dar,normal,normal,urgent,0.437,reporte,reporte,reporte,1
+buenas tareds docttor hola,normal,pending,pending,0.079,saludo,desconocido,desconocido,1
+doctor mensaje de prueba,pending,pending,normal,0.121,desconocido,desconocido,reporte,1
+tengo una herrida que no cierra desde anocheee,pending,pending,urgent,0.639,reporte,info_horario,reporte,0
+quiiero vacunar a una senora,normal,normal,urgent,0.32,reporte,reporte,reporte,1
+tengo una herida que no cierra tengo 67 años,pending,pending,urgent,0.501,reporte,info_horario,reporte,1
+me caí de un techo y no me puedo mover desde ayer tnego 40 años,urgent,pending,urgent,0.576,reporte,reporte,reporte,1
+queiro vacunar a una senora,normal,normal,urgent,0.331,reporte,reporte,reporte,1
+cual es el horrio de la clinica,normal,normal,normal,0.003,info_horario,info_horario,info,0
+una senora tomo veneno por errr tiene 27 anos llamen al doctor,urgent,urgent,urgent,0.599,reporte,reporte,reporte,1
+quiero vacunar a mi hijo,normal,normal,urgent,0.415,reporte,reporte,reporte,1
+ayuda por fvr,pending,pending,normal,0.128,desconocido,reporte,desconocido,1
+buennos dias tome veneno x error q hago,urgent,urgent,normal,0.142,reporte,reporte,reporte,1
+a mi hija le duele mucho el estómago desde hace 3 días tiene 51 años llámenmme por fvrrr,pending,pending,urgent,0.443,reporte,reporte,reporte,1
+MI ABUELO TOMO VENENO X ERRR DESDE HACE 3 DIAS,urgent,urgent,urgent,0.588,reporte,reporte,reporte,1
+cual es el horarrio de la clinica,normal,normal,normal,0.003,info_horario,info_horario,info,0
+creo q a mi esposa le da un infarto manden a un doctor,urgent,urgent,urgent,0.419,reporte,reporte,reporte,1
+creo q me da un infarot dese hace una semana tengo 21 anos,urgent,urgent,urgent,0.395,reporte,reporte,reporte,1
+doctor me pueden pasar la cita a otra hora,pending,pending,pending,0.057,cita_cambiar,cita_cambiar,cita_cambiar,1
+bunas tengo diarrea y vomito desde hace una semana,pending,pending,urgent,0.615,reporte,reporte,reporte,0
+tomé veneno x error desde en la mañana hay fora de levarlo al hospital,urgent,urgent,urgent,0.404,reporte,reporte,reporte,1
+cuál es el horraio de la clínica,normal,normal,normal,0.003,info_horario,info_horario,info,0
+creo q me da un infarto dsede hace una semana que le puedo dar,urgent,urgent,urgent,0.543,reporte,reporte,reporte,1
+x fvr ayuda una senora tiene una herida que no cierra,pending,pending,urgent,0.448,reporte,info_horario,reporte,1
+hola me pueden dar cita con el doctor,pending,pending,pending,0.003,cita_pedir,cita_pedir,reporte,1
+un nino tiene diarrea y vomitto llamenme x favor,pending,pending,urgent,0.359,reporte,reporte,reporte,1
+mi aubelo tiene una herida que no cierra tiene 66 anos manden a un doctor,pending,pending,urgent,0.606,reporte,info_horario,reporte,0
+quiero vacunar a mi hija tieene 55 años,normal,normal,pending,0.248,reporte,reporte,reporte,1
+buenas tardes doctor mi esposa dice q ya no quiere vivir desde en la manana tiene 61 anos,urgent,pending,urgent,0.467,reporte,desconocido,reporte,1
+doctor tengo una herida q no cierra desde ayer,pending,pending,urgent,0.568,reporte,info_horario,reporte,1
+doctor atienden ninos,normal,normal,normal,0.098,info,info,info_horario,1
+mi abuuela tienne diarreea y vómito,pending,pending,urgent,0.443,reporte,reporte,reporte,1
+buenas se me acabo la medicina,normal,normal,normal,0.043,medicamento,medicamento,medicamento,1
+hola quiero vacunar a mi hermana desde anoche,normal,normal,urgent,0.49,reporte,reporte,reporte,1
+URG por favor ayuda ya no quiero vivir neccesito una ambulancia,urgent,urgent,urgent,0.321,reporte,reporte,reporte,1
+buenos días me duele la cabeza pueden venir a verlo,pending,pending,normal,0.033,reporte,reporte,reporte,1
+mi hermana tiene una herida que no cieerra,pending,pending,urgent,0.524,reporte,info_horario,reporte,1
+docor cual es el horario de la clinicaaa,normal,pending,normal,0.002,info_horario,info_horario,info,0
+tengo diarrea y vómitto desde hace una semana q debo hacer,pending,pending,urgent,0.486,reporte,reporte,reporte,1
+por fvr ayuda un niño se cayó de un techo y no se puede mover tiene 22 años,urgent,pending,pending,0.256,reporte,reporte,reporte,0
+un señor tiene una herida que no cierra desed ayer,pending,pending,urgent,0.545,reporte,info_horario,reporte,1
+sin fiebre ni vomito pido reeta de mi insulina,normal,normal,normal,0.052,medicamento,reporte,medicamento,0
+quieor vacunar a mi vecina desde en la mañana vengaan a mi casa,normal,normal,urgent,0.626,reporte,reporte,reporte,0
+tengo una herida que no cierra desde ayer vengan a mi casa,pending,pending,urgent,0.751,reporte,info_horario,reporte,0
+a mi mamá le duele mucho el estómaog desde anoche manden una ambulancia,pending,pending,urgent,0.6,reporte,reporte,reporte,1
+me caí de un techo y no me puedo mover tengo 35 años lámenme x favor,urgent,pending,urgent,0.519,reporte,reporte,reporte,1
+ya no quiero vivir tengo 58 años necesito una ambulancia,urgent,urgent,normal,0.179,reporte,reporte,reporte,1
+a mi hija le duele mucho el estómago desde anoche,pending,pending,urgent,0.492,reporte,reporte,reporte,1
+ya no quiero viviir tenog 62 anos manden una ambulancia,urgent,pending,urgent,0.488,reporte,desconocido,reporte,1
+quiero vacunar a mi abuela desde ayer vengn a mi casa,normal,normal,urgent,0.357,reporte,reporte,reporte,1
+mucas gracias doctor,normal,pending,normal,0.006,agradecimiento,desconocido,agradecimiento,0
+creo que a mi vecina le da un infarto,urgent,urgent,urgent,0.373,reporte,reporte,reporte,1
+me pueden pasar la cita a otra horaaa,pending,pending,pending,0.043,cita_cambiar,cita_cambiar,cita_cambiar,1
+buenas tardes doctor creo que a mi vecina le da un infarto desde hace una semana manden a un doctoor,urgent,urgent,urgent,0.412,reporte,reporte,reporte,1
+DOCTOR TOME VENENO X ERROR DSEDE ANOCHE,urgent,urgent,urgent,0.334,reporte,reporte,reporte,1
+me cai de un tceho y no me pueod mover que le puedo dar,urgent,pending,pending,0.238,reporte,reporte,reporte,1
+buenas mi abuelo dice que ya no quiere vivir hace rato,urgent,pending,urgent,0.497,reporte,desconocido,reporte,1
+a mi vecino le duele mucho el estomao llamen al doctor,pending,pending,urgent,0.478,reporte,reporte,reporte,1
+buenas tardes doctoor tengo convulsiones q hago,urgent,urgent,urgent,0.484,reporte,reporte,reporte,1
+quiero vacuanr a mi hijaaa,normal,normal,normal,0.2,reporte,reporte,reporte,1
+x fvr ayda mi mama dice q ya no quiere vivir desed anoche,urgent,pending,urgent,0.5,reporte,desconocido,reporte,1
+atienden ninos,normal,normal,normal,0.102,info,info,info_horario,1
+mi abuela tiene una herida q no cierra hace rato tiene 35 anos q le puedo darrr,pending,pending,urgent,0.701,reporte,info_horario,reporte,0
+quiero vacunar a mi abuea,normal,normal,normal,0.126,reporte,reporte,reporte,1
+mi papá tomó veneno por error vengan a mi casa,urgent,urgent,urgent,0.447,reporte,reporte,reporte,1
+me pueeden dar cita con el doctor,pending,pending,pending,0.006,cita_pedir,cita_pedir,reporte,1
+me cai de un techo y no me puedo mover desde hace 3 dias tengo 80 anos manden a un doctor,urgent,pending,urgent,0.653,reporte,reporte,reporte,0
+creo q a mi vecina le da un infarto hay forma de llevarlo al hosital,urgent,urgent,urgent,0.384,reporte,reporte,reporte,1
+quiero vacunar a un nino dede hace una semana,normal,normal,urgent,0.302,reporte,reporte,reporte,1
+BUENOS DÍAS TOMÉ VENENO POR ERROR PUEDEN VENIR A VERLO,urgent,urgent,normal,0.143,reporte,reporte,reporte,0
+"sin fiebre ni vómito, pido recta de mi insuina",normal,normal,normal,0.159,medicamento,reporte,reporte,1
+mi papa tiene diarrea y vomito tiene 79 anos,pending,pending,urgent,0.556,reporte,reporte,reporte,1
+muchas gacias doctor,normal,pending,normal,0.032,agradecimiento,desconocido,agradecimiento,0
+creo que a mi hermana le da un infarto tiene 72 años,urgent,urgent,urgent,0.422,reporte,reporte,reporte,1
+mi hermana dice q ya no quiere vivir tiene 62 años qué le puedo dar,urgent,pending,urgent,0.696,reporte,desconocido,reporte,0
+me deule la cabeza hace rato necesito una ambulancia,pending,pending,normal,0.261,reporte,desconocido,reporte,1
+mi hija dice que ya no quiere vviir hace rato tiene 20 años q debo hacer,urgent,pending,urgent,0.649,reporte,desconocido,reporte,0
+buenas creo q me da un infarto tengo 80 años,urgent,urgent,normal,0.207,reporte,reporte,reporte,1
+por favor ayuda tengo diarrea y vómmito desde anohce,pending,pending,pending,0.274,reporte,reporte,reporte,1
+mi vecina tiene una herida q no cierra desde hace una semana,pending,pending,urgent,0.652,reporte,info_horario,reporte,0
+tengo una herida que no cierra,pending,pending,urgent,0.523,reporte,info_horario,reporte,1
+muchas graicas doctor,normal,pending,normal,0.063,agradecimiento,desconocido,desconocido,1
+tengo una herida q no cierra desde hace una semana hay forma de llevarlo al hospital,pending,pending,urgent,0.661,reporte,info_horario,reporte,0
+bueas tardes doctor atienden niños,normal,normal,normal,0.068,info,info,desconocido,1
+buenos días quiero vacunar a mi mamá desde hace una semaana,normal,normal,pending,0.231,reporte,reporte,reporte,1
+benas quiero vacunar a mi abuelo dedse ayer tiene 17 anos,normal,normal,normal,0.234,reporte,reporte,reporte,1
+TENGO DIARREA Y VÓMITO DESDE HACE UNA SEMANA VENGAN A MI CASA,pending,pending,urgent,0.751,reporte,reporte,reporte,0
+por fvr ayuda quiero vacunar a mi hermana,normal,pending,normal,0.229,reporte,reporte,reporte,1
+mi esposo dice que ya no quiere vivir,urgent,pending,urgent,0.43,reporte,desconocido,reporte,1
+buenas me caí de un techo y no me puedo mover tengo 66 años,urgent,pending,urgent,0.394,reporte,reporte,reporte,1
+se me acabo la mediccina,normal,normal,normal,0.079,medicamento,medicamento,medicamento,1
+doctor me caí de un techo y no me puedo mover desde anoche maden a un doctorrr,urgent,pending,urgent,0.597,reporte,reporte,reporte,1
+buenas mi papa tiene diarrea y vommito,pending,pending,pending,0.144,reporte,reporte,reporte,1
+sin fiebre ni vomito pido recetta de mi insulna,normal,normal,normal,0.111,medicamento,reporte,medicamento,0
+tengo diarrea y vomito q hago,pending,pending,urgent,0.524,reporte,reporte,reporte,1
+mi mamá se cayó de un techo y no se puede mover,urgent,pending,pending,0.212,reporte,reporte,reporte,0
+mi esposo tomó veneno por error desde anoche necesito una ambuancia,urgent,urgent,urgent,0.364,reporte,reporte,reporte,1
+TEGO UNA HERIDA QUE NO CIERRA DESDE ANOCHE NECESITO UNA AMBULANCIA,pending,pending,urgent,0.668,reporte,info_horario,reporte,0
+buenas tardes doctor mi hermano tiene diarrea y vomito tiene 27 anos,pending,pending,urgent,0.443,reporte,reporte,reporte,1
+tengo diarrea y vomito tengo 20 anos,pending,pending,urgent,0.629,reporte,reporte,reporte,0
+me cai de un techo y no me puedo mover llamen al doctor,urgent,pending,urgent,0.707,reporte,reporte,reporte,0
+un niño tiene diarrea y vómito,pending,pending,urgent,0.436,reporte,reporte,reporte,1
+hola mensaje de prueba,pending,pending,pending,0.073,desconocido,desconocido,desconocido,1
+me duele mucho el estómago desde en la mañana manden a un doctor,pending,pending,urgent,0.4,reporte,reporte,reporte,1
+un nino tiene una herrida q no cierra,pending,pending,pending,0.261,reporte,info_horario,reporte,1
+A UNA SEÑORA LE DEULE MUCHO EL ESTÓMAGO DESDE HACE 3 DÍAS TIENE 24 AÑOS,pending,pending,urgent,0.647,reporte,desconocido,reporte,0
+buenos dias tome veneno por error,urgent,urgent,normal,0.102,reporte,reporte,saludo,0
+buenas tardes doctor cncelen mi cita x favor,pending,pending,pending,0.007,cita_cancelar,cita_cancelar,cita_cancelar,1
+mi hermana tomó veneno x error tiene 72 años qué hago,urgent,urgent,urgent,0.333,reporte,reporte,reporte,1
+buenas tardes docctor se me acabo la medicina,normal,normal,normal,0.045,medicamento,medicamento,reporte,1
+tengo diarrea y vómito deesde anoche necesito una ambulancia,pending,pending,urgent,0.513,reporte,reporte,reporte,1
+por fvr ayuda hola,normal,pending,normal,0.077,saludo,reporte,desconocido,1
+mi abuela tiene diarreea y vomito hay forma de llevarlo al hospitalll,pending,pending,urgent,0.499,reporte,reporte,reporte,1
+tengo una herida q no cierra,pending,pending,urgent,0.523,reporte,info_horario,reporte,1
+SE ME ACAO LA MEDICINAAA,normal,normal,pending,0.134,medicamento,medicamento,reporte,1
+buenas tardes docctor cancelen mi cita por fvr,pending,pending,pending,0.023,cita_cancelar,cita_cancelar,cita_cancelar,1
+creo que a mi vecino le da un infarto desde ayer tiene 54 anos llamenme por favor,urgent,urgent,urgent,0.557,reporte,reporte,reporte,1
+ya no quiero vivir desde ayer qué hago,urgent,urgent,normal,0.27,reporte,reporte,reporte,1
+tengo diarrea y vomito vengan a mi casa,pending,pending,urgent,0.66,reporte,reporte,reporte,0
+hola ya no quiero vivir me pueden llamar,urgent,urgent,normal,0.12,reporte,reporte,reporte,1
+buens dias mi hijo tiene diarrea y vomito hay forrma de llevarlo al hospital,pending,pending,urgent,0.452,reporte,reporte,reporte,1
+buenas me pueden dar cita con el doctor,pending,pending,pending,0.005,cita_pedir,cita_pedir,reporte,1
+hola quiero vacunar a mi mama,normal,normal,pending,0.065,reporte,reporte,reporte,0
+SIN FIEBRE NI VOMITO PIDO RECETA DE MI INSULINA,normal,normal,normal,0.025,medicamento,reporte,medicamento,0
+quiero vacunar a mi papá llamen al doctor,normal,normal,urgent,0.536,reporte,reporte,reporte,1
+buenas quiero vacunar a mi espsa,normal,normal,normal,0.149,reporte,reporte,reporte,1
+tengo una herida q no cierra tengo 88 anos,pending,pending,urgent,0.554,reporte,info_horario,reporte,1
+creo que a un nino le da un infarto que hago,urgent,urgent,urgent,0.339,reporte,reporte,reporte,1
+quiero vacunar a mi vecino vengan a mi casa,normal,normal,urgent,0.396,reporte,reporte,reporte,1
+mi papá tomó veneno x error,urgent,urgent,pending,0.278,reporte,reporte,reporte,1
+doctor me cai de un techo y no me puedo mover,urgent,pending,urgent,0.45,reporte,reporte,reporte,1
+quiero vacunar a mi esposo desde hace 3 dias pueden venir a verlo,normal,normal,urgent,0.39,reporte,reporte,reporte,1
+me dule la cabeza,pending,pending,normal,0.059,reporte,desconocido,reporte,1
+A MI ESPOSO LE DELE MUHO EL ESTÓMAGO,pending,pending,urgent,0.464,reporte,desconocido,reporte,1
+me caí de un techo y no me puedo mover,urgent,pending,urgent,0.473,reporte,reporte,reporte,1
+a un nino le duee la cabeza deesde anoche q le puedo dar,pending,pending,urgent,0.368,reporte,desconocido,reporte,1
+por fvr ayuda quiero vacunar a mi vecina,normal,pending,normal,0.154,reporte,reporte,reporte,1
+buenos días mensaje de prueba,pending,pending,normal,0.072,desconocido,desconocido,saludo,0
+CITA doctor me pueden dar cita con el doctor,pending,pending,pending,0.002,cita_pedir,cita_pedir,cita_pedir,1
+mi hermano tiene una herida q no cierra hace rato,pending,pending,urgent,0.702,reporte,info_horario,reporte,0
+buuenos dias me pueden dar cita con el doctor,pending,pending,pending,0.014,cita_pedir,cita_pedir,reporte,1
+tengo una herida que no cierra tengo 85 anos que le puedo darrr,pending,pending,urgent,0.644,reporte,info_horario,reporte,0
+mi papá se cayó de un techo y no se puede mover tiene 26 años,urgent,pending,pending,0.257,reporte,reporte,reporte,0
+buenas tardes doctor tengo diarrea y vómito tengo 40 años q debo hacer,pending,pending,urgent,0.328,reporte,reporte,reporte,1
+buenas tengo diarrea y vomito desde hace una semana llamen al doctor,pending,pending,urgent,0.752,reporte,reporte,reporte,0
+por fvr ayuda quiero ponerme la vacuna de la gripa tego 83 anos,normal,pending,normal,0.017,reporte,reporte,reporte,0
+hola mi esposo se cayo de un techo y no se puede mover hace rato,urgent,pending,urgent,0.364,reporte,reporte,reporte,0
+tomé veneno por error hace rato tenngo 66 años,urgent,urgent,urgent,0.475,reporte,reporte,reporte,1
+creo q a mi hija le da un infarto,urgent,urgent,urgent,0.428,reporte,reporte,reporte,1
+quiero vacunar a mi vecina,normal,normal,normal,0.207,reporte,reporte,reporte,1
+buenos dias a un nino le duele mucho el estomago desde hace 3 dias,pending,pending,pending,0.237,reporte,reporte,reporte,1
+buenas tardes doctor me dueele la cabeza,pending,pending,normal,0.038,reporte,reporte,reporte,1
+x fvr ayuda mi hermano tiene una herida que no cierra manden a un doctor,pending,pending,urgent,0.579,reporte,info_horario,reporte,1
+doctor me caí de un techo y no me puedo mover,urgent,pending,urgent,0.45,reporte,reporte,reporte,1
+mi mama dice que ya no quiere vivir hace rato tienne 53 anos,urgent,pending,urgent,0.487,reporte,desconocido,reporte,1
+mi hermano tiene una herida que no cierra tiene 13 anos q debo hacer,pending,pending,urgent,0.513,reporte,info_horario,reporte,1
+buenas creo que me da un infarto dede hace 3 días tengo 84 años,urgent,urgent,normal,0.276,reporte,reporte,reporte,1
+buennos dias quiero vaucnar a mi papa desde hace una semana,normal,normal,pending,0.265,reporte,reporte,reporte,1
+por fvr ayuad a mi vecnia le duele mucho el estomago,pending,pending,pending,0.216,reporte,reporte,reporte,1
+buenas tardes doctor me duele la cabeza,pending,pending,pending,0.008,reporte,reporte,reporte,1
+buenas tarrdes doctor quiero vacunar a mi vecina tiene 64 años,normal,normal,normal,0.113,reporte,reporte,reporte,1
+quiero vacunar a mi vcino,normal,normal,normal,0.215,reporte,reporte,reporte,1
+buenas trdes doctor creo que me da un infarto tengo 69 años,urgent,urgent,normal,0.136,reporte,reporte,reporte,0
+mi mamá tiee una herida que no cierra desde hace una semana,pending,pending,urgent,0.623,reporte,info_horario,reporte,0
+ya no quiero vivir desde ayer hay foma de llevarlo al hospital,urgent,urgent,normal,0.229,reporte,reporte,reporte,1
+hola tomé veneno por error tengo 58 años,urgent,urgent,pending,0.219,reporte,reporte,reporte,1
+buenas a mi hija le deule la cabeza,pending,pending,normal,0.168,reporte,desconocido,reporte,1
+hola mi abuela tiene una herida que no cierra hace rato tiene 69 anos,pending,pending,urgent,0.492,reporte,info_horario,reporte,1
+por favor ayuda me pueden pasar la cita a otra hora,pending,pending,pending,0.051,cita_cambiar,cita_cambiar,cita_cambiar,1
+por favor ayuda mensaje de prueba,pending,pending,normal,0.099,desconocido,reporte,desconocido,1
+hola hola,normal,normal,pending,0.033,saludo,saludo,desconocido,0
+me pueden dar cita con el docor,pending,pending,pending,0.008,cita_pedir,cita_pedir,reporte,1
+un senor tomo venno x erorr tiene 60 anos,urgent,urgent,pending,0.27,reporte,reporte,reporte,1
+buenas tardes doctor mi papá dice que ya no quiere vivir vengan a mi casa,urgent,pending,urgent,0.411,reporte,desconocido,reporte,1
+buenas tardes doctor creo q me da un infarto tengo 31 años pueden venir a verlo,urgent,urgent,normal,0.192,reporte,reporte,reporte,0
+hola me pueden paasr la cita a otra hora,pending,pending,pending,0.026,cita_cambiar,cita_cambiar,cita_cambiar,1
+UN SENOR TIENE DIARREA Y VOMITO TIEEN 25 ANOS Q LE PUEDO DAR,pending,pending,urgent,0.593,reporte,reporte,reporte,1
+atienden nios,normal,normal,normal,0.071,info,info,info_horario,1
+mi hermana dice q ya no quire vivir,urgent,pending,urgent,0.327,reporte,desconocido,reporte,1
+mi abuela tiene una herida que no cierra me pueden llamar,pending,pending,urgent,0.538,reporte,info_horario,reporte,1
+creo q a mi papá le da un infarto,urgent,urgent,urgent,0.327,reporte,reporte,reporte,1
+atienden ninso,normal,normal,normal,0.077,info,info,info_horario,1
+un nino se cayo de un techo y no se puede mover,urgent,pending,pending,0.277,reporte,reporte,reporte,0
+ayuda por favr,pending,pending,normal,0.121,desconocido,reporte,desconocido,1
+mi vecino tiene una heerida que no cierra tiene 67 años llamen al doctor,pending,pending,urgent,0.579,reporte,info_horario,reporte,1
+BUENAS MI HIJO TIENE DIARREA Y VOMITTO TIENE 53 ANOS,pending,pending,urgent,0.414,reporte,reporte,reporte,1
+mi abuela tiene una herida que no cierra manden a un doctor,pending,pending,urgent,0.559,reporte,info_horario,reporte,1
+tomé veneno por error desde hace una semaa tengo 19 años,urgent,urgent,urgent,0.399,reporte,reporte,reporte,1
+mi esposa tiene una herda que no cierra,pending,pending,pending,0.149,reporte,info_horario,reporte,0
+me caí de un techo y no me puedo mover tengo 69 años vengan a mi casa,urgent,pending,urgent,0.602,reporte,reporte,reporte,0
+ya no quiero vivir necesito una ambulancia,urgent,urgent,normal,0.084,reporte,reporte,reporte,1
+MI ESPOSO TIENE UNA HERIDA QUE NO CIERRA VENAN A MI CASA,pending,pending,urgent,0.555,reporte,info_horario,reporte,1
+a mi esposo le deule muho el estomago que le puedo darrr,pending,pending,urgent,0.59,reporte,desconocido,reporte,1
+mi bebé de 5 meses tiene fiebre dede anohe,urgent,urgent,urgent,0.532,reporte,reporte,reporte,1
+bueans tadres dotcor tengo diarrea y vomito,pending,pending,normal,0.25,reporte,reporte,reporte,1
+BUENAS MENSAJE DE PRUBA,pending,pending,normal,0.06,desconocido,desconocido,desconocido,0
+mi vecina se cayó de un techo y no se puede mover desde hace 3 días,urgent,pending,urgent,0.425,reporte,reporte,reporte,1
+un nino tiene diarrea y vomito tiene 33 anos pueden venir a verlo,pending,pending,urgent,0.486,reporte,reporte,reporte,1
+un seonr dice que ya no quiere vivir desde hace 3 dias tinee 65 anos,urgent,pending,urgent,0.469,reporte,desconocido,reporte,1
+TOME VENENO X ERROR Q HAGO,urgent,urgent,pending,0.258,reporte,reporte,reporte,1
+quiro vacunar a mi vecio desde hace 3 dias,normal,normal,urgent,0.509,reporte,reporte,reporte,1
+buenas tengo una herida que no cierar desde en la manana,pending,pending,urgent,0.683,reporte,reporte,reporte,0
+mi abuela se cayo de un techo y no se puede mover tiene 31 anos q hago,urgent,pending,pending,0.284,reporte,reporte,reporte,0
+muchas grcias doctor,normal,pending,normal,0.047,agradecimiento,desconocido,agradecimiento,0
+me pueden dar cita con el docttor,pending,pending,pending,0.014,cita_pedir,cita_pedir,reporte,1
+URG buenos dias ya no quiero vvir desde ayerrr,urgent,urgent,urgent,0.445,reporte,reporte,reporte,1
+mi hijo tiene una herida que no cirera tiene 14 anos,pending,pending,urgent,0.619,reporte,reporte,reporte,0
+tenggo diarrea y vómito tengo 31 años qué debo hacer,pending,pending,urgent,0.465,reporte,reporte,reporte,1
+creo que me da un ifarto desde anoche,urgent,urgent,urgent,0.569,reporte,reporte,reporte,1
+un sennor tienne una herida q no cierra desde en la manana vengan a mi casa,pending,pending,urgent,0.722,reporte,info_horario,reporte,0
+un senor tiene diarrea y vomito hace rato que hago,pending,pending,urgent,0.654,reporte,reporte,reporte,0
+BUENAS TARDES DOCTOR TOMÉ VENENO POR ERROR DESDE ANOCHE TENGO 72 AÑOS ME PUEDEN LLAMARRR,urgent,urgent,urgent,0.356,reporte,reporte,reporte,1
+mi hermano tiene diarrea y vómito hace rato tiene 70 años llámenme x favor,pending,pending,urgent,0.646,reporte,reporte,reporte,0
