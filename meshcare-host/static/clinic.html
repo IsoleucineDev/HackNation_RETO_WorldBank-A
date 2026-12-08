@@ -1,110 +1,166 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MeshCare Clinic</title>
+<script>try{var t=localStorage.getItem("mc_theme")}catch(e){}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")</script>
 <style>
-:root{--b:#1d4ed8;--r:#dc2626;--y:#d97706;--g:#16a34a;--m:#64748b;--l:#e2e8f0}
-*{box-sizing:border-box}body{margin:0;font:15px system-ui,sans-serif;background:#f5f7fb;color:#0f172a}
-header{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:#fff;border-bottom:1px solid var(--l)}
-header b{color:var(--b);font-size:18px}main{max-width:1100px;margin:0 auto;padding:16px}
-button,select{font:inherit;padding:6px 10px;border:1px solid var(--l);border-radius:8px;background:#fff;cursor:pointer}
-button.ok{background:var(--g);color:#fff;border-color:var(--g)}.bar button.on{background:var(--b);color:#fff;border-color:var(--b)}
-.alert{background:var(--r);color:#fff;border-radius:12px;padding:12px 16px;margin-bottom:10px}.alert select,.alert button{color:#0f172a}
-.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0}
-.metrics div{background:#fff;border-radius:12px;padding:12px}.metrics b{font-size:26px;display:block}.metrics span{color:var(--m);font-size:13px}
-.bar{display:flex;gap:8px;margin:12px 0}
-.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;min-width:760px}
-th,td{text-align:left;padding:10px;border-bottom:1px solid var(--l);vertical-align:middle}th{color:var(--m);font-size:13px}
-.tag{padding:3px 8px;border-radius:99px;color:#fff;font-size:12px}.tag.r{background:var(--r)}.tag.y{background:var(--y)}.tag.g{background:var(--g)}
-.docs{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}.docs div{background:#fff;border-radius:12px;padding:12px}
-.docs small,.small{color:var(--m)}.rule{background:#fee2e2;color:#991b1b;padding:10px 14px;border-radius:10px;margin-top:20px}
-#live.on{color:var(--g)}#live{color:var(--m);font-size:13px}
-dialog{border:none;border-radius:14px;padding:18px;width:min(520px,92vw)}dialog::backdrop{background:#0008}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}dialog label{display:block;font-size:12px;color:#475569}
-dialog input,dialog select{width:100%;box-sizing:border-box;font:inherit;padding:7px;margin-top:3px}
-.nu{background:#fff;border-radius:12px;padding:12px;margin-top:10px}.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-top:8px}.nu input{padding:6px 10px;border:1px solid var(--l);border-radius:8px;font:inherit}
-.hist{max-height:180px;overflow:auto;font-size:13px;border-top:1px solid var(--l);margin-top:12px;padding-top:8px}.hist div{padding:3px 0;border-bottom:1px dashed var(--l)}
+:root{--bg:#f3f6fb;--card:#fff;--ink:#0f172a;--mut:#56627a;--line:#e1e7f0;--brand:#1d4ed8;--on:#fff;--soft:#e8efff;--r:#b91c1c;--rb:#fde8e8;--y:#92580a;--yb:#fdf0d5;--g:#17703a;--gb:#dff5e6;--rs:#dc2626;--ys:#d97706;--gs:#15803d}
+[data-theme=dark]{--bg:#0a1120;--card:#111a2e;--ink:#e7edf9;--mut:#9aa8c2;--line:#22304d;--brand:#7aa7ff;--on:#08101f;--soft:#16264a;--r:#ff9a9a;--rb:#3a1519;--y:#f4b860;--yb:#33260c;--g:#6fdc96;--gb:#0f2c1c}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+button,select,input,textarea{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.btn,select,input,textarea{padding:7px 11px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.btn{cursor:pointer;text-decoration:none;display:inline-block;color:inherit}.btn:hover{border-color:var(--brand)}
+.btn.p{background:var(--brand);color:var(--on);border-color:var(--brand)}.btn.ok{background:var(--gs);color:#fff;border-color:var(--gs)}
+textarea,input,select{width:100%}
+.app{display:grid;grid-template-columns:216px 1fr;min-height:100vh}
+aside{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:4px;padding:16px 12px;background:var(--card);border-right:1px solid var(--line)}
+aside h1{margin:0 6px 14px;font-size:19px;color:var(--brand)}
+#nav button{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;padding:9px 10px;border:0;border-radius:8px;background:none;cursor:pointer}
+#nav button:hover{background:var(--soft)}#nav button.on{background:var(--soft);color:var(--brand);font-weight:600}
+.bd{font-style:normal;background:var(--rs);color:#fff;border-radius:99px;padding:0 7px;font-size:12px}
+.side-foot{margin-top:auto;display:grid;gap:6px;font-size:13px;color:var(--mut)}.side-foot .btn{width:100%}
+#live.on{color:var(--gs)}
+main{padding:18px 22px;min-width:0}h2{margin:0 0 12px;font-size:20px}h3{margin:20px 0 8px;font-size:16px}h4{margin:0 0 8px;font-size:14px;color:var(--mut)}
+.mut,small,.small{color:var(--mut)}.empty{color:var(--mut);padding:24px;text-align:center}
+.alert{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--rs);color:#fff;border-radius:12px;padding:12px 16px;margin-bottom:10px}
+.alert .grow{flex:1;min-width:220px}.alert .btn{color:var(--ink)}.alert.warn{background:var(--ys)}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:6px}
+.metrics div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}.metrics b{font-size:26px;display:block}.metrics .r b{color:var(--r)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}
+.tag{padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600;white-space:nowrap}.tag.r{background:var(--rb);color:var(--r)}.tag.y{background:var(--yb);color:var(--y)}.tag.g{background:var(--gb);color:var(--g)}
+.split{display:grid;grid-template-columns:minmax(300px,390px) 1fr;gap:16px;align-items:start}
+.list{display:grid;gap:6px}.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.chip{padding:5px 11px;border:1px solid var(--line);border-radius:99px;background:var(--card);cursor:pointer}.chip.on{background:var(--brand);color:var(--on);border-color:var(--brand)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;width:100%;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--gs);border-radius:10px;cursor:pointer}
+.row.urgent{border-left-color:var(--rs)}.row.pending{border-left-color:var(--ys)}.row.sel{outline:2px solid var(--brand)}
+.row small{display:block}.rv{font-style:normal;font-size:12px;color:var(--y)}
+.dh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}.back{display:none}
+.steps{display:flex;gap:0;list-style:none;padding:0;margin:0 0 12px;font-size:13px;flex-wrap:wrap}
+.steps li{padding:4px 12px;background:var(--line);color:var(--mut);margin-right:2px}.steps li.done{background:var(--brand);color:var(--on)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}label{display:block;font-size:12px;color:var(--mut)}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:4px 10px;font-size:14px}.kv dt{color:var(--mut)}.kv dd{margin:0}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}.acts select{width:auto;flex:1;min-width:160px}
+.thread{display:grid;gap:6px;max-height:300px;overflow:auto;margin-bottom:8px}
+.msg{max-width:80%;padding:7px 11px;border-radius:12px;background:var(--soft)}.msg.out{margin-left:auto;background:var(--brand);color:var(--on)}.msg.dup{opacity:.55}.msg small{display:block;color:inherit;opacity:.75;font-size:11px}
+.log div{padding:4px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.note{background:var(--yb);color:var(--y);padding:8px 12px;border-radius:8px;font-size:13px;margin:8px 0}
+.tbl{overflow-x:auto}table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;min-width:640px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-size:13px;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}.cards>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--gs);margin-right:5px}.dot.off{background:var(--rs)}
+.rule{background:var(--rb);color:var(--r);padding:10px 14px;border-radius:10px}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:99px;display:none}
+@media(max-width:1000px){.split{grid-template-columns:1fr}.split.has .list{display:none}.split:not(.has) .detail{display:none}.back{display:inline-block}}
+@media(max-width:760px){.app{grid-template-columns:1fr}aside{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center}aside h1{margin:0 8px 0 0}#nav{display:flex;overflow-x:auto;gap:2px}#nav button{width:auto;white-space:nowrap}.side-foot{margin:0;grid-auto-flow:column}main{padding:14px}.kv{grid-template-columns:1fr}.g2{grid-template-columns:1fr}}
 </style></head><body>
-<header><b>MeshCare Clinic</b><span><span id="who" class="small"></span> <span id="live">● conectando</span> <button onclick="changePin()">Mi PIN</button> <button onclick="logout()">Salir</button></span></header>
-<main>
-<div id="nodealert"></div>
-<div id="alerts"></div>
-<section class="metrics" id="metrics"></section>
-<div class="bar"><button data-f="open" class="on">Abiertos</button><button data-f="urgent">Urgentes</button><button data-f="all">Todos</button></div>
-<div class="scroll"><table><thead><tr><th>Nivel<th>Paciente / síntomas<th>Teléfono<th>Hace<th>Médico<th>Acciones</thead><tbody id="rows"></tbody></table></div>
-<h3>Médicos</h3><section class="docs" id="docs"></section>
-<h3>Nodos</h3><section class="docs" id="nodes"></section>
-<h3>Usuarios</h3><section class="docs" id="users"></section>
-<div class="nu"><b>Nuevo usuario</b><div class="g3"><input id="nu_name" placeholder="Nombre"><select id="nu_role"><option value="staff">Personal de salud</option><option value="admin">Administración</option></select><input id="nu_pin" placeholder="PIN (4 a 6 dígitos)" inputmode="numeric" maxlength="6"><select id="nu_doc"></select><input id="nu_spec" placeholder="Especialidad (personal de salud)"><button class="ok" onclick="createUser()">Crear</button></div></div>
-<h3>Cola de SMS salientes</h3><div id="out" class="small"></div>
-<p class="rule">Las emergencias SIEMPRE requieren a una persona: la IA nunca confirma, asigna ni cierra una emergencia.</p>
-</main>
-<dialog id="rv"><div id="rvbody"></div></dialog>
+<div class="app">
+<aside><h1>MeshCare</h1><nav id="nav"></nav>
+<div class="side-foot"><span id="who"></span><span id="live">● conectando</span><button class="btn" onclick="theme()">Claro / oscuro</button><button class="btn" onclick="logout()">Salir</button></div></aside>
+<main><div id="alerts"></div><div id="nodealert"></div><div id="main"></div></main>
+</div><div id="toast"></div>
 <script>
+const FEATURES={sms:true,track:true};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const api=(u,m,b)=>fetch(u,{method:m||"GET",headers:{"Content-Type":"application/json"},body:b?JSON.stringify(b):undefined}).then(r=>{if(r.status===401){location="/login";throw new Error("sin sesión")}return r.json()});
+const get=u=>fetch(u).then(r=>{if(r.status===401){location="/login";throw new Error("sin sesión")}return r.json()});
 async function call(m,u,b){const r=await fetch(u,{method:m,headers:{"Content-Type":"application/json"},body:b?JSON.stringify(b):undefined});if(r.status===401){location="/login";return null}const d=await r.json().catch(()=>({}));if(!r.ok){alert(d.detail||"No se pudo completar la acción");return null}return d}
+function theme(){const t=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=t;try{localStorage.setItem("mc_theme",t)}catch(e){}}
 async function logout(){await fetch("/api/logout",{method:"POST"});location="/login"}
-async function changePin(){const o=prompt("PIN actual");if(!o)return;const n=prompt("PIN nuevo (4 a 6 dígitos)");if(!n)return;if(await call("POST","/api/me/pin",{old:o,new:n}))alert("PIN actualizado")}
-const ago=t=>{const m=Math.floor((Date.now()/1000-t)/60);return m<1?"ahora":m<60?m+" min":Math.floor(m/60)+" h"};
+async function changePin(){const o=prompt("PIN actual");if(!o)return;const n=prompt("PIN nuevo (4 a 6 dígitos)");if(!n)return;if(await call("POST","/api/me/pin",{old:o,new:n}))toast("PIN actualizado")}
+function toast(t){const e=$("#toast");e.textContent=t;e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",2200)}
+function copy(t){const fb=()=>{const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove()};try{navigator.clipboard.writeText(t).catch(fb)}catch(e){fb()}toast("Número copiado")}
+const ago=t=>{if(!t)return"—";const m=Math.floor((Date.now()/1000-t)/60);return m<1?"ahora":m<60?m+" min":m<1440?Math.floor(m/60)+" h":Math.floor(m/1440)+" d"};
+const fmt=t=>t?new Date(t*1000).toLocaleString("es-MX",{dateStyle:"short",timeStyle:"short"}):"—";
 const LV={urgent:["Urgente","r"],pending:["Pendiente","y"],normal:["Normal","g"]};
-let cases=[],docs=[],out=[],nodes=[],users=[],f="open";
+const ST={new:"Nuevo",assigned:"Asignado",enroute:"En camino",attending:"Atendiendo",resolved:"Resuelto"};
+const tag=l=>`<span class="tag ${(LV[l]||LV.normal)[1]}">${(LV[l]||[l])[0]}</span>`;
+const txt=c=>(c.age?c.age+" años · ":"")+esc(c.symptoms||c.body||"Sin descripción");
+const NAV=[["panel","Panel"],["cases","Casos"],["persons","Personas"],["docs","Médicos"],["nodes","Nodos"],["sms","SMS"],["audit","Bitácora"],["system","Sistema"]];
+const EXTRA={persons:"/api/persons",sms:"/api/outbox",audit:"/api/audit",system:"/api/users"};
+const TPL=["Vamos en camino a tu ubicación.","Acude a la clínica lo antes posible.","Por favor llámanos a este número.","Tu cita fue registrada."];
+let view="panel",flt="open",sel=null,cur=null,D={cases:[],docs:[],nodes:[]},X={};
 const busy=()=>["SELECT","TEXTAREA","INPUT"].includes(document.activeElement?.tagName);
+const openC=()=>D.cases.filter(c=>c.status!=="resolved");
 
-async function load(){[cases,docs,out,nodes,users]=await Promise.all([api("/api/cases"),api("/api/doctors"),api("/api/outbox"),api("/api/nodes"),api("/api/users")]);render();}
-function actions(c){
-  if(c.status==="resolved")return"—";
-  const o=docs.filter(d=>d.active).map(d=>`<option value="${d.id}" ${d.id===c.doctor_id?"selected":""}>${esc(d.name)}</option>`).join("");
-  return `<button onclick="review(${c.id})">${c.confirmed_at?"Ver o editar sugerencia":"Revisar sugerencia"}</button> <select id="s${c.id}">${o}</select> <button onclick="assign(${c.id})">Asignar</button> <button class="ok" onclick="resolve(${c.id})">Resuelto</button>`;
+async function load(){
+  const jobs=[get("/api/cases"),get("/api/doctors"),get("/api/nodes")],ex=EXTRA[view],det=view==="cases"&&sel;
+  if(ex)jobs.push(get(ex));if(det)jobs.push(get("/api/cases/"+sel));
+  const r=await Promise.all(jobs);[D.cases,D.docs,D.nodes]=r;
+  if(ex)X[view]=r[3];if(det){cur=r[jobs.length-1];if(cur.detail)cur=null}
+  render();
 }
-const txt=c=>(c.age?c.age+" años · ":"")+esc(c.symptoms||c.body);
+function go(k){view=k;if(k!=="cases"){sel=null;cur=null}load()}
+function openCase(id){view="cases";sel=id;cur=null;render();load()}
 function render(){
-  const open=cases.filter(c=>c.status!=="resolved"),urg=open.filter(c=>c.level==="urgent");
-  $("#alerts").innerHTML=urg.slice(0,3).map(c=>`<div class="alert"><b>Emergencia detectada</b> · ${esc(c.phone)} · hace ${ago(c.created_at)}<br>${txt(c)} ${c.doctor?`<br>Asignado: ${esc(c.doctor)}`:""}<br><br>${actions(c)}</div>`).join("");
-  const today=cases.filter(c=>Date.now()/1000-c.created_at<86400).length,act=docs.filter(d=>d.active).length;
-  $("#metrics").innerHTML=[[urg.length,"Urgentes"],[open.filter(c=>c.level==="pending").length,"Pendientes"],[open.length,"Casos abiertos"],[today,"Últimas 24 h"],[act+" de "+docs.length,"Médicos activos"]].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join("");
-  const L=cases.filter(c=>f==="all"||(f==="open"&&c.status!=="resolved")||(f==="urgent"&&c.level==="urgent"&&c.status!=="resolved"));
-  $("#rows").innerHTML=L.map(c=>`<tr><td><span class="tag ${LV[c.level][1]}">${LV[c.level][0]}</span><td>${txt(c)}<td>${esc(c.phone)}<td>${ago(c.created_at)}<td>${esc(c.doctor||"Sin asignar")}<td>${actions(c)}`).join("")||`<tr><td colspan="6" class="small">Sin casos</td></tr>`;
-  $("#docs").innerHTML=docs.map(d=>`<div><b>${esc(d.name)}</b><br><small>${esc(d.specialty)}</small><br>${d.active?"Activo":"Inactivo"} · ${open.filter(c=>c.doctor_id===d.id).length} casos<br><button onclick="toggle(${d.id})">${d.active?"Desactivar":"Activar"}</button></div>`).join("");
-  $("#out").innerHTML=out.map(m=>`${m.status==="sent"?"✔ enviado":"⏳ en cola"} → ${esc(m.phone)}: ${esc(m.body)}`).join("<br>")||"Vacía";
-  $("#nodealert").innerHTML=nodes.filter(n=>n.stuck).map(n=>`<div class="alert"><b>${esc(n.name)} sin señal</b> · ${n.queued} SMS en espera. Busca una alternativa (otro nodo o una llamada).</div>`).join("");
-  $("#nodes").innerHTML=nodes.map(n=>`<div><b>${esc(n.name)}</b><br><small>${n.kind==="esp32"?"ESP32":"Android"} · ${n.online?"En línea":"Sin señal"}${n.last_seen?" · última señal: "+ago(n.last_seen):""}</small><br>${n.msgs_today} mensajes hoy · ${n.queued} en cola${n.battery!=null?" · batería "+n.battery+"%":""}</div>`).join("")||"<small>Sin nodos</small>";
-  renderUsers();
+  const urg=openC().filter(c=>c.level==="urgent");
+  $("#nav").innerHTML=NAV.map(([k,l])=>`<button class="${k===view?"on":""}" onclick="go('${k}')">${l}${k==="cases"&&urg.length?`<i class="bd">${urg.length}</i>`:""}</button>`).join("");
+  $("#alerts").innerHTML=urg.slice(0,2).map(c=>`<div class="alert"><div class="grow"><b>Emergencia detectada en ${esc((c.node_name||c.zone||"").toUpperCase())}</b> · hace ${ago(c.created_at)}<br>${txt(c)} · ${c.doctor?"Asignado: "+esc(c.doctor):"Sin asignar"}</div><button class="btn" onclick="openCase(${c.id})">Ver caso</button><button class="btn" onclick="resolve(${c.id})">Resuelto</button></div>`).join("");
+  $("#nodealert").innerHTML=D.nodes.filter(n=>n.stuck).map(n=>`<div class="alert warn"><div class="grow"><b>${esc(n.name)} sin señal</b> · ${n.queued} SMS en espera. Busca otro nodo o llama.</div></div>`).join("");
+  $("#main").innerHTML=V[view]();
 }
-const assign=id=>api(`/api/cases/${id}/assign`,"POST",{doctor_id:+$("#s"+id).value}).then(load);
-const resolve=id=>confirm("¿Marcar como resuelto?")&&api(`/api/cases/${id}/resolve`,"POST").then(load);
-const toggle=id=>api(`/api/doctors/${id}/toggle`,"POST").then(load);
-document.querySelectorAll(".bar button").forEach(b=>b.onclick=()=>{f=b.dataset.f;document.querySelectorAll(".bar button").forEach(x=>x.classList.toggle("on",x===b));render();});
-async function review(id){
-  const c=await api(`/api/cases/${id}`);if(!c||c.error)return;
-  const opt=(arr,cur,lab)=>arr.map(k=>`<option value="${k}" ${k===cur?"selected":""}>${lab(k)}</option>`).join("");
-  const hist=(c.audit||[]).map(a=>`<div>${new Date(a.ts*1000).toLocaleString("es-MX")} · <b>${esc(a.actor)}</b> · ${esc(a.action)}${a.field?` (${esc(a.field)}: ${esc(a.old||"—")} → ${esc(a.new||"—")})`:""}</div>`).join("")||"<div>Sin cambios registrados</div>";
-  $("#rvbody").innerHTML=`<h3 style="margin:0 0 4px">Sugerencia del sistema · caso #${c.id}</h3>
-  <div class="small">${esc(c.reason||"")} · confianza ${Math.round((c.confidence||0)*100)}%${c.needs_review?" · <b>Revisar con una persona</b>":""}</div>
-  <div class="small">${c.confirmed_by?`Última confirmación: <b>${esc(c.confirmed_by)}</b> · ${new Date(c.confirmed_at*1000).toLocaleString("es-MX")}`:"Aún sin confirmar por una persona"}</div>
-  <div class="g2">
-  <div><label>Gravedad</label><select id="r_level">${opt(["urgent","pending","normal"],c.level,k=>LV[k][0])}</select></div>
-  <div><label>Edad</label><input id="r_age" value="${esc(c.age??"")}"></div>
-  <div><label>Qué pasa</label><input id="r_sym" value="${esc(c.symptoms)}"></div>
-  <div><label>Qué solicita</label><input id="r_req" value="${esc(c.request)}"></div>
-  <div><label>Sobre quién</label><select id="r_about">${opt(["","yo","otra persona"],c.about||"",k=>k||"no claro")}</select></div>
-  <div><label>Categoría</label><input id="r_cat" value="${esc(c.category)}"></div></div>
-  <button class="ok" onclick="confirmRv(${c.id})">Confirmar</button> <button onclick="$('#rv').close()">Cerrar</button>
-  <div class="hist"><b>Historial de cambios</b>${hist}</div>`;
-  $("#rv").showModal();
+const row=c=>`<button class="row ${c.level} ${c.id===sel?"sel":""}" onclick="openCase(${c.id})"><span><b>${txt(c)}</b><small>${esc(c.node_name||c.zone||"")} · hace ${ago(c.created_at)} · ${esc(c.doctor||"Sin asignar")}</small>${c.needs_review?'<i class="rv">Revisar con una persona</i>':""}</span>${tag(c.level)}</button>`;
+const V={
+panel(){
+  const o=openC(),urg=o.filter(c=>c.level==="urgent"),pen=o.filter(c=>c.level==="pending"),act=D.docs.filter(d=>d.active).length;
+  const m=[[urg.length,"Urgentes",urg.length?"r":""],[pen.length,"Pendientes"],[o.filter(c=>!c.doctor_id).length,"Sin asignar"],[D.cases.filter(c=>Date.now()/1000-c.created_at<86400).length,"Últimas 24 h"],[act+" de "+D.docs.length,"Médicos activos"]];
+  const need=o.filter(c=>!c.doctor_id||!c.confirmed_at).slice(0,8);
+  return `<h2>Panel de la clínica</h2><section class="metrics">${m.map(([n,l,k])=>`<div class="${k||""}"><b>${n}</b><span class="mut">${l}</span></div>`).join("")}</section>
+  <h3>Requieren atención</h3><div class="list">${need.map(row).join("")||'<p class="empty">Todo al día</p>'}</div>
+  <p class="rule" style="margin-top:20px">Las emergencias siempre requieren a una persona: el sistema nunca confirma, asigna ni cierra una emergencia.</p>`;
+},
+cases(){
+  const F={open:c=>c.status!=="resolved",urgent:c=>c.status!=="resolved"&&c.level==="urgent",free:c=>c.status!=="resolved"&&!c.doctor_id,all:()=>true};
+  const chips=[["open","Abiertos"],["urgent","Urgentes"],["free","Sin asignar"],["all","Todos"]].map(([k,l])=>`<button class="chip ${k===flt?"on":""}" onclick="flt='${k}';render()">${l} ${D.cases.filter(F[k]).length}</button>`).join("");
+  return `<h2>Casos</h2><div class="split ${sel?"has":""}"><div class="list"><div class="chips">${chips}</div>${D.cases.filter(F[flt]).map(row).join("")||'<p class="empty">Sin casos</p>'}</div><div class="detail">${sel?detail():'<p class="empty">Elige un caso para ver el detalle.</p>'}</div></div>`;
+},
+persons(){const p=X.persons||[];return `<h2>Personas</h2><div class="tbl"><table><thead><tr><th>Nombre<th>Teléfono<th>Edad<th>Comunidad registrada<th>Consentimiento<th>Registro</thead><tbody>${p.map(x=>`<tr><td>${esc(x.name||"Sin nombre")}<td>${esc(x.phone)}<td>${esc(x.age??"—")}<td>${esc(x.zone_registered||"—")}<td>${x.consent_at?"Aceptado "+fmt(x.consent_at):"Pendiente"}<td>${fmt(x.created_at)}`).join("")||'<tr><td colspan="6" class="empty">Sin personas registradas</td></tr>'}</tbody></table></div>`},
+docs(){const o=openC();return `<h2>Médicos</h2><div class="cards">${D.docs.map(d=>`<div><b>${esc(d.name)}</b><br><small>${esc(d.specialty)}</small><p><span class="dot ${d.active?"":"off"}"></span>${d.active?"Activo":"Inactivo"} · ${o.filter(c=>c.doctor_id===d.id).length} casos abiertos</p><button class="btn" onclick="toggleDoc(${d.id})">${d.active?"Desactivar":"Activar"}</button></div>`).join("")}</div>`},
+nodes(){return `<h2>Nodos</h2><div class="cards">${D.nodes.map(n=>`<div><b>${esc(n.name)}</b><br><small>${n.kind==="esp32"?"ESP32":"Android"}</small><p><span class="dot ${n.online?"":"off"}"></span>${n.online?"En línea":"Sin señal"}${n.last_seen?" · última señal hace "+ago(n.last_seen):""}</p>${n.msgs_today} mensajes hoy · ${n.queued} en cola${n.battery!=null?" · batería "+n.battery+"%":""}</div>`).join("")||'<p class="empty">Sin nodos</p>'}</div>`},
+sms(){const S={sent:"Enviado",pending:"En cola",sending:"Enviando",expired:"Expirado"};return `<h2>SMS salientes</h2><div class="tbl"><table><thead><tr><th>Estado<th>Para<th>Nodo<th>Mensaje<th>Intentos</thead><tbody>${(X.sms||[]).map(m=>`<tr><td>${S[m.status]||esc(m.status)}<td>${esc(m.phone)}<td>${esc(m.node_code)}${m.orig_node?" (desde "+esc(m.orig_node)+")":""}<td>${esc(m.body)}<td>${m.tries}`).join("")||'<tr><td colspan="5" class="empty">Cola vacía</td></tr>'}</tbody></table></div>`},
+audit(){return `<h2>Bitácora</h2><div class="tbl"><table><thead><tr><th>Cuándo<th>Quién<th>Qué<th>Caso<th>Cambio</thead><tbody>${(X.audit||[]).map(a=>`<tr><td>${fmt(a.ts)}<td>${esc(a.actor)}<td>${esc(a.action)}<td>${a.case_id?`<a href="#" onclick="openCase(${a.case_id});return false">#${a.case_id}</a>`:"—"}<td>${a.field?esc(a.field)+": "+esc(a.old||"—")+" → "+esc(a.new||"—"):esc(a.detail||"")}`).join("")}</tbody></table></div>`},
+system(){
+  const U=X.system||[],free=D.docs.filter(d=>!U.some(u=>u.doctor_id===d.id));
+  return `<h2>Sistema</h2><div class="card"><h4>Ayuda de la IA</h4><b>Sugerir</b> <span class="mut">· propone, una persona confirma. Este ajuste es fijo.</span><p class="rule">Las emergencias siempre requieren a una persona.</p></div>
+  <h3>Usuarios</h3><div class="cards">${U.map(u=>`<div><b>${esc(u.name)}</b><br><small>${u.role==="admin"?"Administración":"Personal de salud"}${u.specialty?" · "+esc(u.specialty):""}${u.locked?" · bloqueado":""}</small><p>${u.active?"Activo":"Inactivo"}</p><button class="btn" onclick="resetPin(${u.id})">Nuevo PIN</button> <button class="btn" onclick="toggleUser(${u.id},${u.active?0:1})">${u.active?"Desactivar":"Activar"}</button></div>`).join("")}</div>
+  <div class="card" style="margin-top:12px"><h4>Nuevo usuario</h4><div class="g3"><input id="nu_name" placeholder="Nombre"><select id="nu_role"><option value="staff">Personal de salud</option><option value="admin">Administración</option></select><input id="nu_pin" placeholder="PIN (4 a 6 dígitos)" inputmode="numeric" maxlength="6"><select id="nu_doc"><option value="">Nuevo médico</option>${free.map(d=>`<option value="${d.id}">Vincular con ${esc(d.name)}</option>`).join("")}</select><input id="nu_spec" placeholder="Especialidad"><button class="btn p" onclick="createUser()">Crear usuario</button></div></div>
+  <p><button class="btn" onclick="changePin()">Cambiar mi PIN</button></p>`;
+}};
+
+function detail(){
+  const c=cur;if(!c||c.id!==sel)return '<p class="empty">Cargando…</p>';
+  const ms=c.messages||[],inm=ms.find(m=>m.direction==="in"&&!m.dup)||{};
+  const steps=FEATURES.track?["new","assigned","enroute","attending","resolved"]:["new","assigned","resolved"],si=steps.indexOf(c.status);
+  const opt=(arr,v,lab)=>arr.map(k=>`<option value="${k}" ${k===v?"selected":""}>${lab(k)}</option>`).join("");
+  const dO=D.docs.filter(d=>d.active).map(d=>`<option value="${d.id}" ${d.id===c.doctor_id?"selected":""}>${esc(d.name)} · ${esc(d.specialty)}</option>`).join("");
+  const diff=c.ai_level&&c.ai_level!==c.level?`<p class="note">El sistema sugirió <b>${LV[c.ai_level][0]}</b>; la gravedad actual es <b>${LV[c.level][0]}</b>.</p>`:"";
+  const hist=(c.audit||[]).map(a=>`<div>${fmt(a.ts)} · <b>${esc(a.actor)}</b> · ${esc(a.action)}${a.field?` (${esc(a.field)}: ${esc(a.old||"—")} → ${esc(a.new||"—")})`:""}</div>`).join("")||"<div>Sin cambios</div>";
+  const thread=ms.map(m=>`<div class="msg ${m.direction==="out"?"out":""} ${m.dup?"dup":""}">${esc(m.body)}<small>${fmt(m.received_at)}${m.dup?" · repetido":""}</small></div>`).join("")||'<p class="empty">Sin mensajes</p>';
+  const comp=FEATURES.sms?`<select onchange="$('#sm').value=this.value"><option value="">Plantilla…</option>${TPL.map(t=>`<option>${esc(t)}</option>`).join("")}</select><textarea id="sm" rows="2" maxlength="140" placeholder="Mensaje (máx. 140 caracteres)"></textarea><div class="acts"><button class="btn p" onclick="sendSms(${c.id})">Enviar SMS</button></div>`:"";
+  return `<div class="card"><div class="dh"><button class="btn back" onclick="sel=null;cur=null;render()">← Casos</button>${tag(c.level)}<b>Caso #${c.id}</b><span class="mut">${esc(c.category||"")}</span></div>
+  <ol class="steps">${steps.map((s,i)=>`<li class="${i<=si?"done":""}">${ST[s]}</li>`).join("")}</ol>
+  ${c.level==="urgent"?'<p class="note">Emergencia: una persona debe confirmarla y asignarla.</p>':""}
+  <div class="acts" style="margin:0"><select id="as">${dO}</select><button class="btn p" onclick="assign(${c.id})">${c.doctor_id?"Reasignar":"Asignar médico"}</button>${c.status!=="resolved"?`<button class="btn ok" onclick="resolve(${c.id})">Resuelto</button>`:""}</div>
+  <p class="small">Responsable: <b>${esc(c.doctor||"sin asignar")}</b></p></div>
+  <div class="card"><h4>Sugerencia del sistema</h4><div class="small">${esc(c.reason||"")} · confianza ${Math.round((c.confidence||0)*100)}%${c.needs_review?" · <b>Revisar con una persona</b>":""}</div>
+  <div class="small">${c.confirmed_by?`Confirmado por <b>${esc(c.confirmed_by)}</b> · ${fmt(c.confirmed_at)}`:"Aún sin confirmar por una persona"}</div>${diff}
+  <div class="g2" style="margin-top:10px"><div><label>Gravedad</label><select id="r_level">${opt(["urgent","pending","normal"],c.level,k=>LV[k][0])}</select></div><div><label>Edad</label><input id="r_age" value="${esc(c.age??"")}"></div>
+  <div><label>Qué pasa</label><input id="r_sym" value="${esc(c.symptoms)}"></div><div><label>Qué solicita</label><input id="r_req" value="${esc(c.request)}"></div>
+  <div><label>Sobre quién</label><select id="r_about">${opt(["","yo","otra persona"],c.about||"",k=>k||"no claro")}</select></div><div><label>Categoría</label><input id="r_cat" value="${esc(c.category)}"></div></div>
+  <div class="acts"><button class="btn p" onclick="confirmRv(${c.id})">Confirmar sugerencia</button></div></div>
+  <div class="card"><h4>Persona y lugar</h4><dl class="kv"><dt>Nombre<dd>${esc(c.person_name||"Sin registro")}<dt>Teléfono<dd>${esc(c.phone)} <a class="btn" href="tel:${esc(c.phone)}">Llamar</a> <button class="btn" onclick="copy('${esc(c.phone)}')">Copiar</button><dt>Zona del caso<dd>${esc(c.node_name||c.zone||"—")} <small>(nodo por el que entró)</small><dt>Comunidad registrada<dd>${esc(c.registered_zone||"—")}</dl></div>
+  <div class="card"><h4>Tiempos</h4><dl class="kv"><dt>Esperando<dd><b>${ago(c.created_at)}</b><dt>Caso creado<dd>${fmt(c.created_at)}<dt>Enviado por la persona<dd>${fmt(inm.sent_at)}<dt>Recibido por el nodo<dd>${fmt(inm.node_at)}<dt>Llegó al servidor<dd>${fmt(inm.received_at)}</dl></div>
+  <div class="card"><h4>Mensajes SMS</h4><div class="thread">${thread}</div>${comp}</div>
+  <div class="card"><h4>Notas</h4><textarea id="nt" rows="3">${esc(c.notes)}</textarea><div class="acts"><button class="btn" onclick="saveNotes(${c.id})">Guardar notas</button></div></div>
+  <div class="card log"><h4>Registro de cambios</h4>${hist}</div>`;
 }
-async function confirmRv(id){
-  if(await call("POST",`/api/cases/${id}/confirm`,{level:$("#r_level").value,age:$("#r_age").value,symptoms:$("#r_sym").value,request:$("#r_req").value,about:$("#r_about").value,category:$("#r_cat").value})){$("#rv").close();load()}
-}
-function renderUsers(){
-  $("#users").innerHTML=users.map(u=>`<div><b>${esc(u.name)}</b><br><small>${u.role==="admin"?"Administración":"Personal de salud"}${u.specialty?" · "+esc(u.specialty):""}${u.locked?" · bloqueado":""}</small><br>${u.active?"Activo":"Inactivo"}<br><button onclick="resetPin(${u.id})">Nuevo PIN</button> <button onclick="toggleUser(${u.id},${u.active?0:1})">${u.active?"Desactivar":"Activar"}</button></div>`).join("");
-  $("#nu_doc").innerHTML='<option value="">Nuevo médico</option>'+docs.filter(d=>!users.some(u=>u.doctor_id===d.id)).map(d=>`<option value="${d.id}">Vincular con ${esc(d.name)}</option>`).join("");
-}
-async function createUser(){
-  const b={name:$("#nu_name").value,role:$("#nu_role").value,pin:$("#nu_pin").value,specialty:$("#nu_spec").value,doctor_id:$("#nu_doc").value||null};
-  if(await call("POST","/api/users",b)){["nu_name","nu_pin","nu_spec"].forEach(i=>$("#"+i).value="");load()}
-}
-async function resetPin(id){const p=prompt("PIN nuevo (4 a 6 dígitos)");if(p&&await call("PATCH",`/api/users/${id}`,{pin:p})){alert("PIN restablecido");load()}}
-async function toggleUser(id,a){if(await call("PATCH",`/api/users/${id}`,{active:a}))load()}
-api("/api/me").then(u=>$("#who").textContent=u.name+" · Administración");
+const done=r=>r&&load();
+function assign(id){const v=$("#as").value;if(!v)return alert("No hay médicos activos");call("POST",`/api/cases/${id}/assign`,{doctor_id:+v}).then(done)}
+function resolve(id){if(confirm("¿Marcar como resuelto?"))call("POST",`/api/cases/${id}/resolve`).then(done)}
+function confirmRv(id){call("POST",`/api/cases/${id}/confirm`,{level:$("#r_level").value,age:$("#r_age").value,symptoms:$("#r_sym").value,request:$("#r_req").value,about:$("#r_about").value,category:$("#r_cat").value}).then(r=>{if(r){toast("Sugerencia confirmada");load()}})}
+function saveNotes(id){call("PATCH",`/api/cases/${id}`,{notes:$("#nt").value}).then(r=>{if(r){toast("Notas guardadas");load()}})}
+function sendSms(id){const b=$("#sm").value.trim();if(b)call("POST",`/api/cases/${id}/sms`,{body:b}).then(done)}
+function toggleDoc(id){call("POST",`/api/doctors/${id}/toggle`).then(done)}
+function createUser(){call("POST","/api/users",{name:$("#nu_name").value,role:$("#nu_role").value,pin:$("#nu_pin").value,specialty:$("#nu_spec").value,doctor_id:$("#nu_doc").value||null}).then(done)}
+function resetPin(id){const p=prompt("PIN nuevo (4 a 6 dígitos)");if(p)call("PATCH",`/api/users/${id}`,{pin:p}).then(r=>{if(r){toast("PIN restablecido");load()}})}
+function toggleUser(id,a){call("PATCH",`/api/users/${id}`,{active:a}).then(done)}
+get("/api/me").then(u=>$("#who").textContent=u.name+" · Administración");
 function beep(){try{const a=new AudioContext(),o=a.createOscillator();o.connect(a.destination);o.frequency.value=880;o.start();setTimeout(()=>{o.stop();a.close()},400)}catch(e){}}
 const es=new EventSource("/api/stream");
 es.onopen=()=>{$("#live").textContent="● en vivo";$("#live").className="on";load()};

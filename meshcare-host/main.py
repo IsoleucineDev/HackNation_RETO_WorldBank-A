@@ -76,10 +76,11 @@ def one(sql, args=()):
 def init_db():
     with closing(db()) as c:
         c.executescript(SCHEMA)
+        c.executescript(APPT_SCHEMA)
         for tbl, col in (("outbox", "orig_node TEXT"), ("outbox", "lease_until INTEGER"), ("cases", "category TEXT"),
                          ("cases", "about TEXT"), ("cases", "about_detail TEXT"), ("cases", "confidence REAL"),
                          ("cases", "reason TEXT"), ("cases", "needs_review INTEGER DEFAULT 0"), ("cases", "intent TEXT"),
-                         ("cases", "ai_source TEXT"), ("audit", "actor_id INTEGER")):
+                         ("cases", "ai_source TEXT"), ("audit", "actor_id INTEGER"), ("doctors", "slot_min INTEGER DEFAULT 30")):
             try:                                                  # columnas nuevas de los pasos 2 y 3
                 c.execute(f"ALTER TABLE {tbl} ADD COLUMN {col}")
             except sqlite3.OperationalError:
@@ -270,7 +271,7 @@ async def node_monitor():
 @asynccontextmanager
 async def lifespan(app):
     init_db()
-    tasks = [asyncio.create_task(outbox_worker()), asyncio.create_task(node_monitor())]
+    tasks = [asyncio.create_task(outbox_worker()), asyncio.create_task(node_monitor()), asyncio.create_task(appt_worker())]
     yield
     for t in tasks:
         t.cancel()
@@ -319,6 +320,10 @@ async def sms_in(request: Request, node: str = "", x_token: str = Header(default
         reply(phone, REPLIES["REG"], code)
         publish(t="person")
         return {"ok": True, "registered": True}
+    if kind in ("SI", "NO") or a["intent"] == "opcion":      # respuestas de citas (paso 6)
+        ans = kind if kind in ("SI", "NO") else re.sub(r"\D", "", body)
+        if appt_reply(phone, ans):
+            return {"ok": True, "appointment": True}
     if kind in ("SI", "NO"):                  # SI acepta consentimiento; citas se maneja en el paso 6
         if kind == "SI" and person and not person["consent_at"]:
             q("UPDATE persons SET consent_at=? WHERE id=?", (now, person["id"]), True)
@@ -383,6 +388,8 @@ async def sms_in(request: Request, node: str = "", x_token: str = Header(default
         level, followup = a["level"], a["needs_review"] and a["level"] != "urgent"
     if followup and not one("SELECT 1 FROM messages WHERE direction='out' AND case_id=? AND body=?", (cid, asc(FOLLOWUP))):
         reply(phone, FOLLOWUP, code, cid)     # urgente se revisa; lo demás se pregunta (una sola vez)
+    if a["intent"] == "cita_pedir":           # propuesta de cita para que la clínica la apruebe (paso 6)
+        propose(cid, phone, code, a)
     publish(t="case", id=cid, level=level)
     return {"ok": True, "id": cid, "level": level}
 
@@ -616,6 +623,7 @@ async def assign(cid: int, request: Request, user=Depends(need("admin", "staff")
     log(user, "asignó médico" if user["role"] == "admin" else "tomó el caso", cid, "doctor_id", c["doctor_id"], doc["id"], doc["name"])
     if c["level"] == "urgent":
         reply(c["phone"], f"MeshCare: {doc['name']} atiende tu caso. Mantente en contacto.", c["node_code"], cid)
+        displace(doc["id"], cid)              # desplaza citas próximas del médico (paso 6)
     publish(t="case", id=cid, level="assigned")
     return {"ok": True}
 
@@ -625,6 +633,326 @@ async def resolve(cid: int, user=Depends(need("admin", "staff"))):
     q("UPDATE cases SET status='resolved', updated_at=? WHERE id=?", (int(time.time()), cid), True)
     log(user, "resolvió caso", cid)
     publish(t="case", id=cid, level="resolved")
+    return {"ok": True}
+
+# ---------- SMS manual y seguimiento (paso 5) ----------
+@app.post("/api/cases/{cid}/sms")
+async def case_sms(cid: int, request: Request, user=Depends(need("admin", "staff"))):
+    """Envía un SMS manual al paciente por el nodo del caso y lo anota en el hilo."""
+    c = own_case(user, cid)
+    body = " ".join(str((await request.json()).get("body", "")).split())
+    if not body or len(body) > 140:
+        raise HTTPException(400, "el mensaje debe tener de 1 a 140 caracteres")
+    reply(c["phone"], f"MeshCare: {body}", c["node_code"], cid)
+    log(user, "envió SMS", cid, detail=body[:80])
+    publish(t="case", id=cid, level="sms")
+    return {"ok": True}
+
+STATUS_FLOW = {"enroute": ("assigned",), "attending": ("assigned", "enroute")}
+
+@app.post("/api/cases/{cid}/status")
+async def case_status(cid: int, request: Request, user=Depends(need("admin", "staff"))):
+    """Seguimiento del caso: Asignado -> En camino -> Atendiendo (Resuelto usa /resolve)."""
+    c = own_case(user, cid)
+    new = (await request.json()).get("status")
+    if new not in STATUS_FLOW or c["status"] not in STATUS_FLOW[new]:
+        raise HTTPException(400, "ese cambio de estado no es posible")
+    q("UPDATE cases SET status=?, updated_at=? WHERE id=?", (new, int(time.time()), cid), True)
+    log(user, "cambió estado", cid, "status", c["status"], new)
+    publish(t="case", id=cid, level="status")
+    return {"ok": True}
+
+# ---------- citas, turnos y recordatorios (paso 6) ----------
+# Pegar en main.py justo antes de "# ---------- médicos, nodos, personas, bitácora ----------"
+APPT_SCHEMA = """
+CREATE TABLE IF NOT EXISTS shifts(id INTEGER PRIMARY KEY AUTOINCREMENT, doctor_id INTEGER, start_at INTEGER, end_at INTEGER,
+  kind TEXT DEFAULT 'shift', created_by TEXT);
+CREATE TABLE IF NOT EXISTS appointments(id INTEGER PRIMARY KEY AUTOINCREMENT, case_id INTEGER, phone TEXT, node_code TEXT,
+  doctor_id INTEGER, start_at INTEGER, end_at INTEGER, slots TEXT DEFAULT '[]', status TEXT, moved_from INTEGER,
+  offered_at INTEGER, booked_at INTEGER, remind24 INTEGER, remind2 INTEGER, asked_at INTEGER, answer TEXT, created_at INTEGER);
+CREATE INDEX IF NOT EXISTS ix_appt_doc ON appointments(doctor_id, start_at);
+CREATE INDEX IF NOT EXISTS ix_appt_phone ON appointments(phone, status);
+CREATE INDEX IF NOT EXISTS ix_shift_doc ON shifts(doctor_id, start_at);
+"""
+LEAD = 2 * 3600                     # no se ofrecen horarios con menos de 2 h de anticipación
+DAYS = ["lun", "mar", "mie", "jue", "vie", "sab", "dom"]
+MONTHS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+
+def fmt_slot(t):
+    d = datetime.fromtimestamp(t)
+    return f"{DAYS[d.weekday()]} {d.day} {MONTHS[d.month - 1]} {d.hour}:{d.minute:02d}"
+
+def free_slots(did, n=2, after=0, days=14):
+    """Próximos horarios libres de un médico: dentro de sus turnos, sin citas confirmadas ni bloqueos."""
+    d = one("SELECT slot_min FROM doctors WHERE id=?", (did,))
+    step = ((d or {}).get("slot_min") or 30) * 60
+    t0 = max(int(time.time()) + LEAD, after)
+    shifts = q("SELECT start_at,end_at FROM shifts WHERE doctor_id=? AND kind='shift' AND end_at>? AND start_at<? ORDER BY start_at",
+               (did, t0, t0 + days * 86400))
+    busy = q("""SELECT start_at,end_at FROM shifts WHERE doctor_id=? AND kind='block' AND end_at>?
+                UNION ALL SELECT start_at,end_at FROM appointments WHERE doctor_id=? AND status='confirmed' AND end_at>?""",
+             (did, t0, did, t0))
+    out = []
+    for s in shifts:
+        t = s["start_at"]
+        if t < t0:
+            t += -(-(t0 - t) // step) * step
+        while t + step <= s["end_at"] and len(out) < n:
+            if not any(t < b["end_at"] and t + step > b["start_at"] for b in busy):
+                out.append(t)
+            t += step
+        if len(out) >= n:
+            break
+    return out
+
+def rank_doctors(phone, age, category, n=2):
+    """Top 3 médicos con puntaje y motivo: disponibilidad, especialidad, continuidad y carga. La clínica decide."""
+    now = int(time.time())
+    load = {r["doctor_id"]: r["n"] for r in q(
+        "SELECT doctor_id, COUNT(*) n FROM cases WHERE status!='resolved' AND doctor_id IS NOT NULL GROUP BY doctor_id")}
+    prev = {r["doctor_id"] for r in q(
+        "SELECT doctor_id FROM appointments WHERE phone=? AND doctor_id IS NOT NULL AND status='confirmed'", (phone,))}
+    want = "pediatr" if (age is not None and age < 15) or category == "pediatrico" else ""
+    out = []
+    for d in q("SELECT * FROM doctors WHERE active=1"):
+        sl = free_slots(d["id"], n)
+        if not sl:
+            continue
+        wait = (sl[0] - now) / 3600
+        sc, why = 50 - min(50, wait), [f"primer horario en {wait:.0f} h"]
+        if want and want in norm(d["specialty"] or ""):
+            sc += 30; why.append("especialidad adecuada")
+        if d["id"] in prev:
+            sc += 20; why.append("ya atendió a la persona")
+        if load.get(d["id"]):
+            sc -= 3 * load[d["id"]]; why.append(f"{load[d['id']]} casos abiertos")
+        out.append({"doctor_id": d["id"], "name": d["name"], "specialty": d["specialty"], "score": round(sc),
+                    "reasons": why, "slots": sl})
+    return sorted(out, key=lambda x: -x["score"])[:3]
+
+def propose(cid, phone, node, a):
+    """Solicitud de cita por SMS: el sistema propone médico y 2 horarios; la clínica aprueba (no se avisa al paciente aún)."""
+    if one("SELECT 1 FROM appointments WHERE phone=? AND status IN ('proposed','offered','needs_clinic')", (phone,)):
+        return
+    top = (rank_doctors(phone, a["age"], a["category"]) or [None])[0]
+    q("INSERT INTO appointments(case_id,phone,node_code,doctor_id,slots,status,created_at) VALUES(?,?,?,?,?,'proposed',?)",
+      (cid, phone, node, top and top["doctor_id"], json.dumps(top["slots"] if top else []), int(time.time())), True)
+    log("sistema", "propuesta de cita", cid, detail=(f"{top['name']} · " + ", ".join(fmt_slot(t) for t in top["slots"])) if top else "sin horarios libres")
+    publish(t="appt", level="alert")
+
+def book(aid, doc, t0, actor):
+    step = (doc["slot_min"] or 30) * 60
+    q("""UPDATE appointments SET doctor_id=?, start_at=?, end_at=?, status='confirmed', slots='[]', booked_at=?,
+         remind24=NULL, remind2=NULL, asked_at=NULL, answer=NULL, moved_from=NULL WHERE id=?""",
+      (doc["id"], t0, t0 + step, int(time.time()), aid), True)
+    a = one("SELECT * FROM appointments WHERE id=?", (aid,))
+    reply(a["phone"], f"MeshCare: cita confirmada con {doc['name']}, {fmt_slot(t0)}. Te enviaremos recordatorios.", a["node_code"], a["case_id"])
+    log(actor, "cita confirmada", a["case_id"], detail=f"{doc['name']} · {fmt_slot(t0)}")
+    publish(t="appt")
+
+def cancel_appt(a, actor, why, by_patient=False):
+    q("UPDATE appointments SET status='cancelled', answer=COALESCE(answer,'no') WHERE id=?", (a["id"],), True)
+    log(actor, "cita cancelada", a["case_id"], detail=why)
+    reply(a["phone"], "MeshCare: tu cita fue cancelada. Escribenos CITA si quieres agendar otra.", a["node_code"], a["case_id"])
+    publish(t="appt", level="alert" if by_patient else "cancel")
+
+def appt_reply(phone, ans):
+    """Respuestas del paciente: 1/2/3 a opciones de cita y SI/NO a recordatorios. False si nada espera respuesta."""
+    now = int(time.time())
+    if ans in ("1", "2", "3"):
+        a = one("SELECT * FROM appointments WHERE phone=? AND status='offered' ORDER BY id DESC LIMIT 1", (phone,))
+        if not a:
+            return False
+        slots, doc = json.loads(a["slots"] or "[]"), one("SELECT * FROM doctors WHERE id=?", (a["doctor_id"],))
+        if ans != "3" and int(ans) > len(slots):
+            reply(phone, "MeshCare: responde con una de las opciones del mensaje anterior.", a["node_code"], a["case_id"])
+            return True
+        if ans != "3" and doc and slots[int(ans) - 1] in free_slots(doc["id"], 500, days=30):
+            book(a["id"], doc, slots[int(ans) - 1], phone)
+            return True
+        q("UPDATE appointments SET status='needs_clinic' WHERE id=?", (a["id"],), True)    # 3 = otra opción, o ya no hay horario
+        log(phone, "pidió otra opción de cita" if ans == "3" else "horario elegido ya no disponible", a["case_id"])
+        reply(phone, "MeshCare: avisamos a la clinica, te contactaran con otras opciones.", a["node_code"], a["case_id"])
+        publish(t="appt", level="alert")
+        return True
+    a = one("""SELECT * FROM appointments WHERE phone=? AND status='confirmed' AND asked_at IS NOT NULL AND answer IS NULL
+               AND start_at>? ORDER BY start_at LIMIT 1""", (phone, now))
+    if not a:
+        return False
+    if ans == "SI":
+        q("UPDATE appointments SET answer='si' WHERE id=?", (a["id"],), True)
+        log(phone, "paciente confirmó asistencia", a["case_id"])
+        reply(phone, "MeshCare: gracias, te esperamos.", a["node_code"], a["case_id"])
+        publish(t="appt")
+    else:
+        cancel_appt(a, phone, "el paciente canceló por SMS", True)
+    return True
+
+def displace(did, cid):
+    """Una urgencia asignada a un médico desplaza sus citas de la próxima hora y media: se sugiere reprogramar (una persona confirma)."""
+    now = int(time.time())
+    for a in q("SELECT * FROM appointments WHERE doctor_id=? AND status='confirmed' AND start_at<? AND end_at>?", (did, now + 5400, now)):
+        sl = free_slots(did, 2, after=a["end_at"])
+        q("UPDATE appointments SET status='proposed', slots=?, moved_from=start_at, start_at=NULL, end_at=NULL, asked_at=NULL, answer=NULL WHERE id=?",
+          (json.dumps(sl), a["id"]), True)
+        log("sistema", "cita desplazada por urgencia: sugerir reprogramar", a["case_id"], detail=f"era {fmt_slot(a['start_at'])}")
+        publish(t="appt", level="alert")
+
+def appt_tick():
+    now = int(time.time())
+    for a in q("SELECT a.*, d.name AS doctor FROM appointments a LEFT JOIN doctors d ON d.id=a.doctor_id WHERE a.status='confirmed' AND a.start_at>?", (now,)):
+        left, key = a["start_at"] - now, None
+        if left <= 2 * 3600 and not a["remind2"]:
+            key = "remind2"
+        elif 3 * 3600 < left <= 24 * 3600 and not a["remind24"] and (a["booked_at"] or 0) <= a["start_at"] - 24 * 3600:
+            key = "remind24"
+        if key:
+            q(f"UPDATE appointments SET {key}=?, asked_at=?, answer=NULL WHERE id=?", (now, now, a["id"]), True)
+            reply(a["phone"], f"MeshCare: recordatorio de tu cita {fmt_slot(a['start_at'])} con {a['doctor']}. Responde SI para confirmar o NO para cancelar.",
+                  a["node_code"], a["case_id"])
+            log("sistema", "recordatorio enviado", a["case_id"], detail=key)
+    for a in q("SELECT * FROM appointments WHERE status='offered' AND offered_at<?", (now - 86400,)):
+        q("UPDATE appointments SET status='needs_clinic' WHERE id=?", (a["id"],), True)
+        log("sistema", "el paciente no respondió a las opciones de cita", a["case_id"])
+        publish(t="appt", level="alert")
+
+async def appt_worker():
+    while True:
+        await asyncio.sleep(60)
+        try:
+            appt_tick()
+        except Exception as e:
+            print("appt_tick:", e)
+
+def node_for(phone):
+    r = one("SELECT node_code FROM messages WHERE phone=? AND direction='in' ORDER BY id DESC LIMIT 1", (phone,))
+    return r["node_code"] if r else DEFAULT_NODE
+
+def appt_get(aid):
+    a = one("SELECT * FROM appointments WHERE id=?", (aid,))
+    if not a:
+        raise HTTPException(404, "no encontrada")
+    return a
+
+@app.get("/api/shifts")
+async def shifts_list(frm: int = 0, to: int = 0, doctor_id: int | None = None, user=Depends(current_user)):
+    now = int(time.time())
+    did = user["doctor_id"] if user["role"] == "staff" else doctor_id
+    sql = ("SELECT s.*, d.name AS doctor FROM shifts s LEFT JOIN doctors d ON d.id=s.doctor_id WHERE s.end_at>? AND s.start_at<?"
+           + (" AND s.doctor_id=?" if did else "") + " ORDER BY s.start_at")
+    return q(sql, (frm or now - 86400, to or now + 30 * 86400) + ((did,) if did else ()))
+
+@app.post("/api/shifts")
+async def shift_create(request: Request, user=Depends(need("admin", "staff"))):
+    d = await request.json()
+    kind = d.get("kind", "shift")
+    did = user["doctor_id"] if user["role"] == "staff" else d.get("doctor_id")
+    try:
+        s, e = int(d["start_at"]), int(d["end_at"])
+    except (KeyError, ValueError, TypeError):
+        raise HTTPException(400, "faltan las horas de inicio y fin")
+    if kind not in ("shift", "block") or (user["role"] == "staff" and kind != "block"):
+        raise HTTPException(403 if user["role"] == "staff" else 400, "tipo no permitido")
+    if not did or not one("SELECT 1 FROM doctors WHERE id=?", (did,)):
+        raise HTTPException(404, "médico no encontrado")
+    if e <= s or e - s > 24 * 3600:
+        raise HTTPException(400, "el fin debe ser posterior al inicio (máximo 24 h)")
+    if one("SELECT 1 FROM shifts WHERE doctor_id=? AND kind=? AND start_at<? AND end_at>?", (did, kind, e, s)):
+        raise HTTPException(409, "se empalma con otro turno o bloqueo")
+    sid = q("INSERT INTO shifts(doctor_id,start_at,end_at,kind,created_by) VALUES(?,?,?,?,?)", (did, s, e, kind, user["name"]), True)
+    log(user, "creó turno" if kind == "shift" else "creó bloqueo", detail=f"doctor {did} · {fmt_slot(s)} a {fmt_slot(e)}")
+    publish(t="appt")
+    return {"ok": True, "id": sid}
+
+@app.delete("/api/shifts/{sid}")
+async def shift_delete(sid: int, user=Depends(need("admin", "staff"))):
+    s = one("SELECT * FROM shifts WHERE id=?", (sid,))
+    if not s:
+        raise HTTPException(404, "no encontrado")
+    if user["role"] == "staff" and (s["doctor_id"] != user["doctor_id"] or s["kind"] != "block"):
+        raise HTTPException(403, "solo puedes quitar tus propios bloqueos")
+    if s["kind"] == "shift" and one("SELECT 1 FROM appointments WHERE doctor_id=? AND status='confirmed' AND start_at<? AND end_at>?",
+                                    (s["doctor_id"], s["end_at"], s["start_at"])):
+        raise HTTPException(409, "hay citas confirmadas en este turno: cancélalas o reprográmalas primero")
+    q("DELETE FROM shifts WHERE id=?", (sid,), True)
+    log(user, "quitó turno" if s["kind"] == "shift" else "quitó bloqueo", detail=f"doctor {s['doctor_id']} · {fmt_slot(s['start_at'])}")
+    publish(t="appt")
+    return {"ok": True}
+
+@app.post("/api/doctors/{did}/slot")
+async def doctor_slot(did: int, request: Request, user=Depends(need("admin"))):
+    m = (await request.json()).get("minutes")
+    if not isinstance(m, int) or not 10 <= m <= 120 or not one("SELECT 1 FROM doctors WHERE id=?", (did,)):
+        raise HTTPException(400, "minutos entre 10 y 120")
+    q("UPDATE doctors SET slot_min=? WHERE id=?", (m, did), True)
+    log(user, "cambió duración de cita", detail=f"doctor {did}: {m} min")
+    return {"ok": True}
+
+@app.get("/api/appointments")
+async def appts(frm: int = 0, to: int = 0, user=Depends(current_user)):
+    now = int(time.time())
+    rows = q("""SELECT a.*, d.name AS doctor, p.name AS person_name FROM appointments a
+                LEFT JOIN doctors d ON d.id=a.doctor_id LEFT JOIN persons p ON p.phone=a.phone
+                WHERE a.status!='cancelled' AND (a.start_at IS NULL OR (a.start_at<? AND a.end_at>?)) ORDER BY a.start_at""",
+             (to or now + 14 * 86400, frm or now - 86400))
+    if user["role"] == "staff":
+        rows = [a for a in rows if a["doctor_id"] == user["doctor_id"] and a["start_at"]]
+    for a in rows:
+        a["slots"] = json.loads(a["slots"] or "[]")
+        a["unconfirmed"] = bool(a["status"] == "confirmed" and a["asked_at"] and not a["answer"] and a["start_at"] > now)
+    return rows
+
+@app.get("/api/appointments/{aid}/options")
+async def appt_options(aid: int, user=Depends(need("admin"))):
+    a = appt_get(aid)
+    c = one("SELECT age, category FROM cases WHERE id=?", (a["case_id"],)) if a["case_id"] else None
+    return rank_doctors(a["phone"], c and c["age"], c and c["category"], 6)
+
+@app.post("/api/appointments/{aid}/offer")
+async def appt_offer(aid: int, request: Request, user=Depends(need("admin"))):
+    """La clínica aprueba: se manda al paciente el médico y hasta 2 horarios (3 = otra opción)."""
+    d, a = await request.json(), appt_get(aid)
+    doc = one("SELECT * FROM doctors WHERE id=?", (d.get("doctor_id"),))
+    slots = sorted({int(t) for t in d.get("slots", [])})[:2]
+    if a["status"] not in ("proposed", "needs_clinic") or not doc or not slots:
+        raise HTTPException(400, "elige médico y al menos un horario")
+    if any(t not in free_slots(doc["id"], 500, days=30) for t in slots):
+        raise HTTPException(409, "alguno de esos horarios ya no está libre")
+    q("UPDATE appointments SET doctor_id=?, slots=?, status='offered', offered_at=?, start_at=NULL, end_at=NULL WHERE id=?",
+      (doc["id"], json.dumps(slots), int(time.time()), aid), True)
+    opts = " ".join(f"{i + 1}) {fmt_slot(t)}" for i, t in enumerate(slots))
+    reply(a["phone"], f"MeshCare: cita con {doc['name']}. Responde {opts} 3) otra opcion", a["node_code"], a["case_id"])
+    log(user, "ofreció horarios de cita", a["case_id"], detail=f"{doc['name']} · {opts}")
+    publish(t="appt")
+    return {"ok": True}
+
+@app.post("/api/appointments/{aid}/confirm")
+async def appt_confirm(aid: int, request: Request, user=Depends(need("admin"))):
+    """La clínica agenda directo (p. ej. el paciente llamó): confirma un horario libre."""
+    d, a = await request.json(), appt_get(aid)
+    doc = one("SELECT * FROM doctors WHERE id=?", (d.get("doctor_id"),))
+    if a["status"] == "cancelled" or not doc or int(d.get("start_at", 0)) not in free_slots(doc["id"], 500, days=30):
+        raise HTTPException(409, "ese horario no está libre")
+    book(aid, doc, int(d["start_at"]), user)
+    return {"ok": True}
+
+@app.post("/api/appointments")
+async def appt_create(request: Request, user=Depends(need("admin"))):
+    d = await request.json()
+    phone, doc = str(d.get("phone", "")).strip(), one("SELECT * FROM doctors WHERE id=?", (d.get("doctor_id"),))
+    if not phone or not doc or int(d.get("start_at", 0)) not in free_slots(doc["id"], 500, days=30):
+        raise HTTPException(409, "faltan datos o el horario no está libre")
+    aid = q("INSERT INTO appointments(case_id,phone,node_code,status,created_at) VALUES(?,?,?,'proposed',?)",
+            (d.get("case_id"), phone, node_for(phone), int(time.time())), True)
+    book(aid, doc, int(d["start_at"]), user)
+    return {"ok": True, "id": aid}
+
+@app.post("/api/appointments/{aid}/cancel")
+async def appt_cancel(aid: int, user=Depends(need("admin", "staff"))):
+    a = appt_get(aid)
+    if user["role"] == "staff" and a["doctor_id"] != user["doctor_id"]:
+        raise HTTPException(403, "esta cita no es tuya")
+    cancel_appt(a, user, "cancelada por " + user["name"])
     return {"ok": True}
 
 # ---------- médicos, nodos, personas, bitácora ----------

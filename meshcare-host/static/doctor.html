@@ -1,52 +1,104 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MeshCare Doctor</title>
+<script>try{var t=localStorage.getItem("mc_theme")}catch(e){}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")</script>
 <style>
-:root{--b:#1d4ed8;--r:#dc2626;--y:#d97706;--g:#16a34a;--m:#64748b;--l:#e2e8f0}
-*{box-sizing:border-box}body{margin:0 auto;max-width:520px;font:16px system-ui,sans-serif;background:#f5f7fb;color:#0f172a;padding-bottom:60px}
-header{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 14px;background:#fff;border-bottom:1px solid var(--l)}
-header b{color:var(--b)}select,textarea,button{font:inherit;padding:8px;border:1px solid var(--l);border-radius:8px;background:#fff;width:100%}header select{width:auto}
-nav{display:flex;gap:8px;padding:10px 14px}nav .on{background:var(--b);color:#fff;border-color:var(--b)}
-details{margin:8px 14px;background:#fff;border-radius:12px;border-left:6px solid var(--g);padding:10px 12px}
-details.urgent{border-color:var(--r)}details.pending{border-color:var(--y)}
-summary{cursor:pointer;list-style:none}summary small{display:block;color:var(--m)}
-.f{display:grid;gap:8px;margin-top:10px}.row{display:flex;gap:8px}
-.pri{background:var(--b);color:#fff;border-color:var(--b)}.ok{background:var(--g);color:#fff;border-color:var(--g)}
-.empty{text-align:center;color:var(--m);padding:30px}
-footer{position:fixed;bottom:0;left:0;right:0;text-align:center;background:#fff;border-top:1px solid var(--l);padding:10px;color:var(--m);font-size:13px}
+:root{--bg:#f3f6fb;--card:#fff;--ink:#0f172a;--mut:#56627a;--line:#e1e7f0;--brand:#1d4ed8;--on:#fff;--soft:#e8efff;--r:#b91c1c;--rb:#fde8e8;--y:#92580a;--yb:#fdf0d5;--g:#17703a;--gb:#dff5e6;--rs:#dc2626;--ys:#d97706;--gs:#15803d}
+[data-theme=dark]{--bg:#0a1120;--card:#111a2e;--ink:#e7edf9;--mut:#9aa8c2;--line:#22304d;--brand:#7aa7ff;--on:#08101f;--soft:#16264a;--r:#ff9a9a;--rb:#3a1519;--y:#f4b860;--yb:#33260c;--g:#6fdc96;--gb:#0f2c1c}
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);padding-bottom:56px}
+button,select,input,textarea{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.btn,select,input,textarea{padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);width:100%}
+.btn{cursor:pointer;text-align:center;text-decoration:none;display:block;color:inherit}.btn.p,.btn.ok{color:#fff}.btn.p{color:var(--on)}.btn.p{background:var(--brand);color:var(--on);border-color:var(--brand)}.btn.ok{background:var(--gs);color:#fff;border-color:var(--gs)}
+header{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 16px;background:var(--card);border-bottom:1px solid var(--line)}
+header b{color:var(--brand);font-size:18px;white-space:nowrap}header span{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--mut)}header .btn{width:auto;padding:6px 10px}
+.wrap{max-width:1100px;margin:0 auto;padding:12px 14px}
+nav{display:flex;gap:8px;margin-bottom:10px}nav .btn{flex:1}nav .on{background:var(--brand);color:var(--on);border-color:var(--brand)}
+.split{display:grid;grid-template-columns:minmax(300px,380px) 1fr;gap:16px;align-items:start}
+.list{display:grid;gap:8px}
+.row{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--gs);border-radius:12px;padding:11px 13px;cursor:pointer}
+.row.urgent{border-left-color:var(--rs)}.row.pending{border-left-color:var(--ys)}.row.sel{outline:2px solid var(--brand)}
+.row small{display:block;color:var(--mut)}.row .btn{margin-top:8px}
+.tag{padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600;white-space:nowrap;margin-right:6px}.tag.r{background:var(--rb);color:var(--r)}.tag.y{background:var(--yb);color:var(--y)}.tag.g{background:var(--gb);color:var(--g)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+h4{margin:0 0 8px;font-size:14px;color:var(--mut)}label{display:block;font-size:12px;color:var(--mut);margin-top:8px}
+.steps{display:flex;list-style:none;padding:0;margin:10px 0;font-size:13px;flex-wrap:wrap}.steps li{padding:4px 12px;background:var(--line);color:var(--mut);margin-right:2px}.steps li.done{background:var(--brand);color:var(--on)}
+.row2{display:flex;gap:8px;margin-top:10px}.row2>*{flex:1}
+.thread{display:grid;gap:6px;max-height:260px;overflow:auto}.msg{max-width:85%;padding:7px 11px;border-radius:12px;background:var(--soft)}.msg.out{margin-left:auto;background:var(--brand);color:var(--on)}.msg small{display:block;opacity:.75;font-size:11px}
+.empty{text-align:center;color:var(--mut);padding:28px}.back{display:none;margin-bottom:10px}.note{background:var(--yb);color:var(--y);padding:8px 12px;border-radius:8px;font-size:14px}
+footer{position:fixed;bottom:0;left:0;right:0;text-align:center;background:var(--card);border-top:1px solid var(--line);padding:9px;color:var(--mut);font-size:13px}
+#toast{position:fixed;bottom:56px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:99px;display:none}
+@media(max-width:520px){#who{display:none}}
+@media(max-width:900px){.split{grid-template-columns:1fr}.split.has .list{display:none}.split:not(.has) .detail{display:none}.back{display:block}}
 </style></head><body>
-<header><b>MeshCare Doctor</b><span><span id="who" style="color:#475569;font-size:13px"></span> <button onclick="logout()" style="width:auto;padding:6px 10px">Salir</button></span></header>
-<nav><button data-t="mine" class="on">Mis casos</button><button data-t="free">Sin asignar</button></nav>
-<main id="list"></main>
-<footer>La decisión del médico es final.</footer>
+<header><b>MeshCare Doctor</b><span id="who"></span><span><button class="btn" onclick="theme()">Tema</button><button class="btn" onclick="logout()">Salir</button></span></header>
+<div class="wrap"><nav><button class="btn on" data-t="mine"></button><button class="btn" data-t="free"></button></nav><main id="main"></main></div>
+<footer>La decisión del médico es final.</footer><div id="toast"></div>
 <script>
+const FEATURES={sms:true,track:true};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const api=(u,m,b)=>fetch(u,{method:m||"GET",headers:{"Content-Type":"application/json"},body:b?JSON.stringify(b):undefined}).then(r=>{if(r.status===401){location="/login";throw new Error("sin sesión")}return r.json()});
+const get=u=>fetch(u).then(r=>{if(r.status===401){location="/login";throw new Error("sin sesión")}return r.json()});
 async function call(m,u,b){const r=await fetch(u,{method:m,headers:{"Content-Type":"application/json"},body:b?JSON.stringify(b):undefined});if(r.status===401){location="/login";return null}const d=await r.json().catch(()=>({}));if(!r.ok){alert(d.detail||"No se pudo completar la acción");return null}return d}
+function theme(){const t=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=t;try{localStorage.setItem("mc_theme",t)}catch(e){}}
 async function logout(){await fetch("/api/logout",{method:"POST"});location="/login"}
-async function changePin(){const o=prompt("PIN actual");if(!o)return;const n=prompt("PIN nuevo (4 a 6 dígitos)");if(!n)return;if(await call("POST","/api/me/pin",{old:o,new:n}))alert("PIN actualizado")}
-const ago=t=>{const m=Math.floor((Date.now()/1000-t)/60);return m<1?"un momento":m<60?m+" min":Math.floor(m/60)+" h"};
-const T={urgent:"Urgente",pending:"Pendiente",normal:"Normal"};
-let cases=[],tab="mine",me=0;
-const busy=()=>["SELECT","TEXTAREA"].includes(document.activeElement?.tagName);
+function toast(t){const e=$("#toast");e.textContent=t;e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",2200)}
+const ago=t=>{const m=Math.floor((Date.now()/1000-t)/60);return m<1?"un momento":m<60?m+" min":m<1440?Math.floor(m/60)+" h":Math.floor(m/1440)+" d"};
+const fmt=t=>t?new Date(t*1000).toLocaleString("es-MX",{dateStyle:"short",timeStyle:"short"}):"—";
+const T={urgent:["Urgente","r"],pending:["Pendiente","y"],normal:["Normal","g"]};
+const ST={new:"Nuevo",assigned:"Asignado",enroute:"En camino",attending:"Atendiendo",resolved:"Resuelto"};
+const tag=l=>`<span class="tag ${(T[l]||T.normal)[1]}">${(T[l]||[l])[0]}</span>`;
+let cases=[],tab="mine",me=0,sel=null,cur=null;
+const busy=()=>["SELECT","TEXTAREA","INPUT"].includes(document.activeElement?.tagName);
+const mine=()=>cases.filter(c=>c.doctor_id===me&&c.status!=="resolved"),free=()=>cases.filter(c=>!c.doctor_id&&c.status!=="resolved");
 
 async function load(){
-  const u=await api("/api/me");me=u.doctor_id;$("#who").textContent=u.name;
-  cases=await api("/api/cases");render();
+  const u=await get("/api/me");me=u.doctor_id;$("#who").textContent=u.name;
+  const jobs=[get("/api/cases")];if(sel)jobs.push(get("/api/cases/"+sel));
+  const r=await Promise.all(jobs);cases=r[0];
+  if(sel){cur=r[1];if(cur.detail||cur.restricted){cur=null;sel=null}}
+  render();
+}
+function render(){
+  const m=document.querySelectorAll("nav .btn");
+  m[0].textContent=`Mis casos (${mine().length})`;m[1].textContent=`Sin asignar (${free().length})`;
+  m.forEach(b=>b.classList.toggle("on",b.dataset.t===tab));
+  const L=tab==="mine"?mine():free();
+  $("#main").innerHTML=`<div class="split ${sel&&tab==="mine"?"has":""}"><div class="list">${L.map(card).join("")||`<p class="empty">${tab==="mine"?"No tienes casos abiertos":"No hay casos sin asignar"}</p>`}</div>
+  <div class="detail">${tab==="mine"&&sel?detail():'<p class="empty">Elige un caso para ver el detalle.</p>'}</div></div>`;
 }
 function card(c){
-  if(c.restricted)return `<details class="${c.level}" open><summary><b>${T[c.level]}</b> · ${c.age?c.age+" años · ":""}${esc(c.symptoms)}<small>${esc(c.zone)} · hace ${ago(c.created_at)} · solo resumen</small></summary><div class="f"><button class="pri" onclick="take(${c.id})">Tomar caso</button></div></details>`;
-  return `<details class="${c.level}"><summary><b>${T[c.level]}</b> · ${c.age?c.age+" años · ":""}${esc(c.symptoms||c.body)}<small>${esc(c.phone)} · hace ${ago(c.created_at)}</small></summary><div class="f">
-<textarea id="n${c.id}" rows="3" placeholder="Notas">${esc(c.notes)}</textarea>
-<select id="l${c.id}">${Object.keys(T).map(k=>`<option value="${k}" ${k===c.level?"selected":""}>${T[k]}</option>`).join("")}</select>
-<div class="row">${c.doctor_id?`<button onclick="save(${c.id})">Guardar</button><button class="ok" onclick="done(${c.id})">Resolver</button>`:`<button class="pri" onclick="take(${c.id})">Tomar caso</button>`}</div></div></details>`}
-function render(){
-  const L=cases.filter(c=>tab==="mine"?c.doctor_id===me&&c.status!=="resolved":!c.doctor_id&&c.status==="new");
-  $("#list").innerHTML=L.length?L.map(card).join(""):`<p class="empty">${tab==="mine"?"No tienes casos abiertos":"No hay casos sin asignar"}</p>`;
+  const head=`${tag(c.level)}<b>${c.age?c.age+" años · ":""}${esc(c.symptoms||c.body||"Sin descripción")}</b>`;
+  if(c.restricted)return `<div class="row ${c.level}">${head}<small>${esc(c.zone||"")} · hace ${ago(c.created_at)} · solo resumen</small><button class="btn p" onclick="take(${c.id})">Tomar caso</button></div>`;
+  return `<button class="row ${c.level} ${c.id===sel?"sel":""}" onclick="openCase(${c.id})">${head}<small>${esc(c.person_name||c.phone)} · ${esc(c.zone||"")} · hace ${ago(c.created_at)}</small></button>`;
 }
-const take=id=>api(`/api/cases/${id}/assign`,"POST",{doctor_id:me}).then(load);
-const save=id=>api(`/api/cases/${id}`,"PATCH",{notes:$("#n"+id).value,level:$("#l"+id).value}).then(load);
-const done=id=>confirm("¿Marcar como resuelto?")&&api(`/api/cases/${id}/resolve`,"POST").then(load);
-document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{tab=b.dataset.t;document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("on",x===b));render()});
+function openCase(id){sel=id;cur=null;render();load()}
+function detail(){
+  const c=cur;if(!c||c.id!==sel)return '<p class="empty">Cargando…</p>';
+  const steps=FEATURES.track?["new","assigned","enroute","attending","resolved"]:["new","assigned","resolved"],si=steps.indexOf(c.status);
+  const ms=c.messages||[];
+  const thread=ms.map(m=>`<div class="msg ${m.direction==="out"?"out":""}">${esc(m.body)}<small>${fmt(m.received_at)}</small></div>`).join("")||'<p class="empty">Sin mensajes</p>';
+  const next={assigned:["enroute","En camino"],enroute:["attending","Atendiendo"]}[c.status];
+  const track=FEATURES.track&&next?`<button class="btn p" onclick="setStatus(${c.id},'${next[0]}')">${next[1]}</button>`:"";
+  const comp=FEATURES.sms?`<textarea id="sm" rows="2" maxlength="140" placeholder="Mensaje SMS (máx. 140 caracteres)"></textarea><button class="btn" onclick="sendSms(${c.id})">Enviar SMS</button>`:"";
+  return `<button class="btn back" onclick="sel=null;cur=null;render()">← Mis casos</button>
+  <div class="card">${tag(c.level)}<b>${c.age?c.age+" años · ":""}${esc(c.symptoms||c.body||"")}</b>
+  <p style="margin:6px 0;color:var(--mut)">${esc(c.person_name||"Sin registro")} · ${esc(c.phone)}<br>${esc(c.node_name||c.zone||"")} · hace ${ago(c.created_at)}${c.request?" · pide: "+esc(c.request):""}</p>
+  <ol class="steps">${steps.map((s,i)=>`<li class="${i<=si?"done":""}">${ST[s]}</li>`).join("")}</ol>
+  ${c.confirmed_by?`<small style="color:var(--mut)">Confirmado por ${esc(c.confirmed_by)} · ${fmt(c.confirmed_at)}</small>`:'<div class="note">Sugerencia del sistema sin confirmar. Revísala y confírmala.</div>'}
+  <div class="row2"><a class="btn p" href="tel:${esc(c.phone)}">Llamar</a>${track}</div></div>
+  <div class="card"><h4>Revisar sugerencia</h4><label>Gravedad</label><select id="l">${Object.keys(T).map(k=>`<option value="${k}" ${k===c.level?"selected":""}>${T[k][0]}</option>`).join("")}</select>
+  <label>Qué pasa</label><input id="sy" value="${esc(c.symptoms)}"><label>Notas</label><textarea id="nt" rows="3">${esc(c.notes)}</textarea>
+  <div class="row2"><button class="btn" onclick="save(${c.id})">Guardar</button><button class="btn p" onclick="conf(${c.id})">Confirmar</button></div>
+  <div class="row2"><button class="btn ok" onclick="done(${c.id})">Resolver caso</button></div></div>
+  <div class="card"><h4>Mensajes SMS</h4><div class="thread">${thread}</div>${comp}</div>`;
+}
+const body=()=>({level:$("#l").value,symptoms:$("#sy").value,notes:$("#nt").value});
+const after=msg=>r=>{if(r){if(msg)toast(msg);load()}};
+function take(id){call("POST",`/api/cases/${id}/assign`,{doctor_id:me}).then(r=>{if(r){tab="mine";sel=id;toast("Caso tomado");load()}})}
+function save(id){call("PATCH",`/api/cases/${id}`,body()).then(after("Guardado"))}
+function conf(id){call("POST",`/api/cases/${id}/confirm`,body()).then(after("Sugerencia confirmada"))}
+function done(id){if(confirm("¿Marcar como resuelto?"))call("POST",`/api/cases/${id}/resolve`).then(r=>{if(r){sel=null;cur=null;toast("Caso resuelto");load()}})}
+function setStatus(id,s){call("POST",`/api/cases/${id}/status`,{status:s}).then(after())}
+function sendSms(id){const b=$("#sm").value.trim();if(b)call("POST",`/api/cases/${id}/sms`,{body:b}).then(after("SMS en cola"))}
+document.querySelectorAll("nav .btn").forEach(b=>b.onclick=()=>{tab=b.dataset.t;render()});
 const es=new EventSource("/api/stream");es.onmessage=()=>{if(!busy())load()};
 setInterval(()=>{if(!busy())load()},30000);load();
 </script></body></html>
