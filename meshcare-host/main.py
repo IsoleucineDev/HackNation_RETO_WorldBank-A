@@ -80,7 +80,7 @@ def init_db():
         for tbl, col in (("outbox", "orig_node TEXT"), ("outbox", "lease_until INTEGER"), ("cases", "category TEXT"),
                          ("cases", "about TEXT"), ("cases", "about_detail TEXT"), ("cases", "confidence REAL"),
                          ("cases", "reason TEXT"), ("cases", "needs_review INTEGER DEFAULT 0"), ("cases", "intent TEXT"),
-                         ("cases", "ai_source TEXT"), ("audit", "actor_id INTEGER"), ("doctors", "slot_min INTEGER DEFAULT 30")):
+                         ("cases", "ai_source TEXT"), ("audit", "actor_id INTEGER"), ("doctors", "slot_min INTEGER DEFAULT 30"), ("nodes", "travel_min INTEGER")):
             try:                                                  # columnas nuevas de los pasos 2 y 3
                 c.execute(f"ALTER TABLE {tbl} ADD COLUMN {col}")
             except sqlite3.OperationalError:
@@ -1016,11 +1016,35 @@ async def outbox_ack(oid: int, request: Request):
 @app.patch("/api/nodes/{code}")
 async def patch_node(code: str, request: Request, user=Depends(need("admin"))):
     d = await request.json()
-    for f in ("name", "kind", "gateway_url", "gateway_user", "gateway_pass"):
+    if "travel_min" in d and not (isinstance(d["travel_min"], int) and 1 <= d["travel_min"] <= 240):
+        raise HTTPException(400, "minutos de traslado entre 1 y 240")
+    for f in ("name", "kind", "gateway_url", "gateway_user", "gateway_pass", "travel_min"):
         if f in d:
             q(f"UPDATE nodes SET {f}=? WHERE code=?", (str(d[f]), code), True)
     log(user, "editó nodo", detail=code)
     return {"ok": True}
+
+# ---------- radio de atención (mapa de la clínica) ----------
+@app.get("/api/radius")
+async def radius(user=Depends(need("admin"))):
+    """Por lugar (nodo): minutos de traslado a la clínica y casos abiertos. El tiempo se aprende de los casos reales
+    (En camino -> Atendiendo, solo de personas con consentimiento) con mínimo 3; si no, se usa el estimado del nodo."""
+    now, meas = int(time.time()), {}
+    for r in q("""SELECT c.node_code, a2.ts - a1.ts AS secs FROM audit a1
+                  JOIN audit a2 ON a2.case_id=a1.case_id AND a2.action='cambió estado' AND a2.new='attending' AND a2.id>a1.id
+                  JOIN cases c ON c.id=a1.case_id JOIN persons p ON p.phone=c.phone
+                  WHERE a1.action='cambió estado' AND a1.new='enroute' AND p.consent_at IS NOT NULL"""):
+        if 60 <= r["secs"] <= 6 * 3600:
+            meas.setdefault(r["node_code"], []).append(r["secs"])
+    out = []
+    for n in q("SELECT code,name,travel_min,last_seen FROM nodes ORDER BY name"):
+        xs = sorted(meas.get(n["code"], []))
+        measured = len(xs) >= 3
+        out.append({"code": n["code"], "name": n["name"], "n": len(xs), "source": "measured" if measured else "estimated",
+                    "minutes": round(xs[len(xs) // 2] / 60) if measured else (n["travel_min"] or 10),
+                    "online": bool(n["last_seen"]) and now - n["last_seen"] < OFFLINE_AFTER,
+                    "cases": q("SELECT id, level, age, symptoms FROM cases WHERE node_code=? AND status!='resolved' ORDER BY id", (n["code"],))})
+    return out
 
 @app.get("/api/persons")
 async def persons(user=Depends(need("admin"))):
@@ -1078,6 +1102,21 @@ async def clinic(request: Request):
 @app.get("/doctor")
 async def doctor(request: Request):
     return page(request, "doctor.html", "staff")
+
+# ---------- PWA: archivos para instalar y abrir la app del doctor sin conexión ----------
+PWA = {"manifest.webmanifest": "application/manifest+json", "icon.svg": "image/svg+xml",
+       "icon-192.png": "image/png", "icon-512.png": "image/png"}
+
+@app.get("/sw.js")
+async def service_worker():
+    return FileResponse(BASE / "static" / "sw.js", media_type="application/javascript",
+                        headers={"Service-Worker-Allowed": "/", "Cache-Control": "no-cache"})
+
+@app.get("/pwa/{name}")
+async def pwa_file(name: str):
+    if name not in PWA:
+        raise HTTPException(404, "no encontrado")
+    return FileResponse(BASE / "static" / name, media_type=PWA[name])
 
 @app.get("/favicon.ico")
 async def favicon():

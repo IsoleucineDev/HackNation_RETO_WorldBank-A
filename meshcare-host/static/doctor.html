@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MeshCare Doctor</title>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MeshCare Doctor</title><link rel="manifest" href="/pwa/manifest.webmanifest"><meta name="theme-color" content="#1d4ed8"><link rel="icon" href="/pwa/icon.svg"><link rel="apple-touch-icon" href="/pwa/icon-192.png">
 <script>try{var t=localStorage.getItem("mc_theme")}catch(e){}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")</script>
 <style>
 :root{--bg:#f3f6fb;--card:#fff;--ink:#0f172a;--mut:#56627a;--line:#e1e7f0;--brand:#1d4ed8;--on:#fff;--soft:#e8efff;--r:#b91c1c;--rb:#fde8e8;--y:#92580a;--yb:#fdf0d5;--g:#17703a;--gb:#dff5e6;--rs:#dc2626;--ys:#d97706;--gs:#15803d}
@@ -22,6 +22,7 @@ h4{margin:0 0 8px;font-size:14px;color:var(--mut)}label{display:block;font-size:
 .steps{display:flex;list-style:none;padding:0;margin:10px 0;font-size:13px;flex-wrap:wrap}.steps li{padding:4px 12px;background:var(--line);color:var(--mut);margin-right:2px}.steps li.done{background:var(--brand);color:var(--on)}
 .row2{display:flex;gap:8px;margin-top:10px}.row2>*{flex:1}
 .thread{display:grid;gap:6px;max-height:260px;overflow:auto}.msg{max-width:85%;padding:7px 11px;border-radius:12px;background:var(--soft)}.msg.out{margin-left:auto;background:var(--brand);color:var(--on)}.msg small{display:block;opacity:.75;font-size:11px}
+#net.note{margin-bottom:10px}#fails .note{margin-bottom:8px}
 .empty{text-align:center;color:var(--mut);padding:28px}.back{display:none;margin-bottom:10px}.note{background:var(--yb);color:var(--y);padding:8px 12px;border-radius:8px;font-size:14px}
 footer{position:fixed;bottom:0;left:0;right:0;text-align:center;background:var(--card);border-top:1px solid var(--line);padding:9px;color:var(--mut);font-size:13px}
 #toast{position:fixed;bottom:56px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:99px;display:none}
@@ -34,16 +35,57 @@ footer{position:fixed;bottom:0;left:0;right:0;text-align:center;background:var(-
 @media(max-width:900px){.split{grid-template-columns:1fr}.split.has .list{display:none}.split:not(.has) .detail{display:none}.back{display:block}}
 </style></head><body>
 <header><b>MeshCare Doctor</b><span id="who"></span><span><button class="btn" onclick="theme()">Tema</button><button class="btn" onclick="logout()">Salir</button></span></header>
-<div class="wrap"><nav><button class="btn on" data-t="mine"></button><button class="btn" data-t="free"></button><button class="btn" data-t="agenda">Agenda</button></nav><main id="main"></main></div>
+<div class="wrap"><div id="net"></div><div id="fails"></div><nav><button class="btn on" data-t="mine"></button><button class="btn" data-t="free"></button><button class="btn" data-t="agenda">Agenda</button></nav><main id="main"></main></div>
 <footer>La decisión del médico es final.</footer><div id="toast"></div>
 <script>
 const FEATURES={sms:true,track:true};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const get=u=>fetch(u).then(r=>{if(r.status===401){location="/login";throw new Error("sin sesión")}return r.json()});
-async function call(m,u,b){const r=await fetch(u,{method:m,headers:{"Content-Type":"application/json"},body:b?JSON.stringify(b):undefined});if(r.status===401){location="/login";return null}const d=await r.json().catch(()=>({}));if(!r.ok){alert(d.detail||"No se pudo completar la acción");return null}return d}
+const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+const wipe=all=>{try{Object.keys(localStorage).filter(k=>k.startsWith("mc_c:")||k==="mc_f"||(all&&k==="mc_q")).forEach(k=>localStorage.removeItem(k))}catch(e){}};
+const F=(u,o={})=>fetch(u,{...o,signal:AbortSignal.timeout?AbortSignal.timeout(6000):undefined});
+const JH={"Content-Type":"application/json"};
+let Q=LS("mc_q")||[],FAILS=LS("mc_f")||[],offline=false,stale=0,flushing=false;
+const expired=()=>{wipe(false);location="/login"};
+async function get(u){
+  try{const r=await F(u);if(r.status===401){expired();throw new Error("sin sesión")}const d=await r.json();if(r.ok)LS("mc_c:"+u,{t:Date.now(),d});setOnline(true);return d}
+  catch(e){if(e.message==="sin sesión")throw e;const c=LS("mc_c:"+u);setOnline(false);if(c){if(u==="/api/cases")stale=c.t;return c.d}throw e}
+}
+async function call(m,u,b,label){
+  let r;try{r=await F(u,{method:m,headers:JH,body:b?JSON.stringify(b):undefined})}
+  catch(e){if(label){enqueue(m,u,b,label);return{queued:true}}alert("Sin conexión con la clínica: esta acción necesita conexión.");return null}
+  if(r.status===401){expired();return null}
+  setOnline(true);const d=await r.json().catch(()=>({}));if(!r.ok){alert(d.detail||"No se pudo completar la acción");return null}return d}
+function setOnline(on){const ch=offline===on;offline=!on;if(on&&Q.length&&me&&!flushing)flush();if(ch)netBar()}
+function enqueue(m,u,b,label){const x={m,u,b,label,uid:me,ts:Date.now()};Q.push(x);LS("mc_q",Q);applyLocal(x);offline=true;netBar()}
+function applyLocal(x){
+  const mt=x.u.match(/^\/api\/cases\/(\d+)(?:\/(confirm|status|resolve))?$/);if(!mt)return;
+  const id=+mt[1],act=mt[2];
+  [cases.find(c=>c.id===id),cur&&cur.id===id?cur:null].filter(Boolean).forEach(c=>{
+    if(!act||act==="confirm")Object.assign(c,x.b||{});
+    if(act==="confirm"){c.confirmed_by="tú (pendiente de enviar)";c.confirmed_at=Math.floor(x.ts/1000)}
+    if(act==="status")c.status=x.b.status;if(act==="resolve")c.status="resolved"})
+}
+async function flush(){
+  if(flushing||!me)return;flushing=true;
+  while(Q.length){const x=Q[0];
+    if(x.uid!==me){Q.shift();FAILS.push({label:x.label,why:"era de otra sesión"});continue}
+    let r;try{r=await F(x.u,{method:x.m,headers:JH,body:x.b?JSON.stringify(x.b):undefined})}catch(e){offline=true;break}
+    if(r.status===401){flushing=false;expired();return}
+    Q.shift();if(!r.ok){const d=await r.json().catch(()=>({}));FAILS.push({label:x.label,why:d.detail||"error "+r.status})}
+  }
+  LS("mc_q",Q);LS("mc_f",FAILS);flushing=false;netBar();if(!offline)load();
+}
+function netBar(){
+  const b=$("#net"),n=Q.length;let h="";
+  if(offline)h+=`Sin conexión con la clínica${stale?` · datos de hace ${ago(stale/1000)}`:""}. `;
+  if(n)h+=`${n} cambio${n>1?"s":""} por enviar${offline?" al reconectar":""}.`;
+  b.className=h?"note":"";b.innerHTML=h;
+  $("#fails").innerHTML=FAILS.map((f,i)=>`<div class="note" style="background:var(--rb);color:var(--r)">No se pudo enviar: ${esc(f.label)} — ${esc(f.why)} <button class="btn" style="width:auto;display:inline-block;padding:3px 8px" onclick="FAILS.splice(${i},1);LS('mc_f',FAILS);netBar()">Entendido</button></div>`).join("");
+}
+let pf=0;function prefetch(){if(offline||Date.now()-pf<60000)return;pf=Date.now();mine().slice(0,15).forEach(c=>get("/api/cases/"+c.id).catch(()=>{}));const w=mon(today0());get(`/api/appointments?frm=${w}&to=${dayAt(w,7)}`).catch(()=>{});get(`/api/shifts?frm=${w}&to=${dayAt(w,7)}`).catch(()=>{})}
+async function logout(){if(Q.length&&!confirm(`Hay ${Q.length} cambio(s) sin enviar. Si sales ahora se perderán. ¿Salir?`))return;try{await F("/api/logout",{method:"POST"})}catch(e){}wipe(true);location="/login"}
 function theme(){const t=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=t;try{localStorage.setItem("mc_theme",t)}catch(e){}}
-async function logout(){await fetch("/api/logout",{method:"POST"});location="/login"}
 function toast(t){const e=$("#toast");e.textContent=t;e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",2200)}
 const ago=t=>{const m=Math.floor((Date.now()/1000-t)/60);return m<1?"un momento":m<60?m+" min":m<1440?Math.floor(m/60)+" h":Math.floor(m/1440)+" d"};
 const fmt=t=>t?new Date(t*1000).toLocaleString("es-MX",{dateStyle:"short",timeStyle:"short"}):"—";
@@ -60,12 +102,14 @@ const busy=()=>["SELECT","TEXTAREA","INPUT"].includes(document.activeElement?.ta
 const mine=()=>cases.filter(c=>c.doctor_id===me&&c.status!=="resolved"),free=()=>cases.filter(c=>!c.doctor_id&&c.status!=="resolved");
 
 async function load(){
-  const u=await get("/api/me");me=u.doctor_id;$("#who").textContent=u.name;
-  const w=mon(ad),ag=tab==="agenda",N=Promise.resolve(null);
-  const r=await Promise.all([get("/api/cases"),sel?get("/api/cases/"+sel):N,ag?get(`/api/appointments?frm=${w}&to=${dayAt(w,7)}`):N,ag?get(`/api/shifts?frm=${w}&to=${dayAt(w,7)}`):N]);
-  cases=r[0];if(ag)AG=[r[2],r[3]];
-  if(sel){cur=r[1];if(cur.detail||cur.restricted){cur=null;sel=null}}
-  render();
+  try{
+    const u=await get("/api/me");me=u.doctor_id;$("#who").textContent=u.name;
+    const w=mon(ad),ag=tab==="agenda",N=Promise.resolve(null),soft=p=>p.catch(()=>null);
+    const r=await Promise.all([get("/api/cases"),sel?soft(get("/api/cases/"+sel)):N,ag?soft(get(`/api/appointments?frm=${w}&to=${dayAt(w,7)}`)):N,ag?soft(get(`/api/shifts?frm=${w}&to=${dayAt(w,7)}`)):N]);
+    cases=r[0];if(ag)AG=[r[2]||[],r[3]||[]];
+    if(sel){cur=r[1]||cases.find(c=>c.id===sel)||null;if(cur&&(cur.detail||cur.restricted)){cur=null;sel=null}}
+    Q.forEach(applyLocal);render();netBar();if(Q.length&&!offline&&!flushing)flush();prefetch();
+  }catch(e){if(e.message!=="sin sesión")$("#main").innerHTML='<p class="empty">Sin conexión y todavía no hay datos guardados en este equipo.</p>'}
 }
 function render(){
   const m=document.querySelectorAll("nav .btn");
@@ -103,7 +147,7 @@ function detail(){
   <div class="card"><h4>Mensajes SMS</h4><div class="thread">${thread}</div>${comp}</div>`;
 }
 const body=()=>({level:$("#l").value,symptoms:$("#sy").value,notes:$("#nt").value});
-const after=msg=>r=>{if(r){if(msg)toast(msg);load()}};
+const after=msg=>r=>{if(r){if(msg)toast(r.queued?"Sin conexión: se enviará al reconectar":msg);load()}};
 function agendaV(){
   const w=mon(ad),now=Date.now()/1000,[ap,sh]=AG,urg=mine().filter(c=>c.level==="urgent");
   const cols=[0,1,2,3,4,5,6].map(i=>{const d0=dayAt(w,i),d1=dayAt(w,i+1);
@@ -121,12 +165,13 @@ function addBlock(){const d=$("#bl_d").value,s=$("#bl_s").value,e=$("#bl_e").val
 function delBlock(id){if(confirm("¿Quitar este bloqueo?"))call("DELETE",`/api/shifts/${id}`).then(after())}
 function cancelAppt(id){if(confirm("¿Cancelar esta cita? Se avisará a la persona por SMS."))call("POST",`/api/appointments/${id}/cancel`).then(after("Cita cancelada"))}
 function take(id){call("POST",`/api/cases/${id}/assign`,{doctor_id:me}).then(r=>{if(r){tab="mine";sel=id;toast("Caso tomado");load()}})}
-function save(id){call("PATCH",`/api/cases/${id}`,body()).then(after("Guardado"))}
-function conf(id){call("POST",`/api/cases/${id}/confirm`,body()).then(after("Sugerencia confirmada"))}
-function done(id){if(confirm("¿Marcar como resuelto?"))call("POST",`/api/cases/${id}/resolve`).then(r=>{if(r){sel=null;cur=null;toast("Caso resuelto");load()}})}
-function setStatus(id,s){call("POST",`/api/cases/${id}/status`,{status:s}).then(after())}
+function save(id){call("PATCH",`/api/cases/${id}`,body(),"Guardar caso #"+id).then(after("Guardado"))}
+function conf(id){call("POST",`/api/cases/${id}/confirm`,body(),"Confirmar caso #"+id).then(after("Sugerencia confirmada"))}
+function done(id){if(confirm("¿Marcar como resuelto?"))call("POST",`/api/cases/${id}/resolve`,undefined,"Resolver caso #"+id).then(r=>{if(r){sel=null;cur=null;toast(r.queued?"Resuelto aquí: se enviará al reconectar":"Caso resuelto");load()}})}
+function setStatus(id,s){call("POST",`/api/cases/${id}/status`,{status:s},"Estado del caso #"+id).then(after())}
 function sendSms(id){const b=$("#sm").value.trim();if(b)call("POST",`/api/cases/${id}/sms`,{body:b}).then(after("SMS en cola"))}
 document.querySelectorAll("nav .btn").forEach(b=>b.onclick=()=>{tab=b.dataset.t;tab==="agenda"?load():render()});
-const es=new EventSource("/api/stream");es.onmessage=()=>{if(!busy())load()};
+const es=new EventSource("/api/stream");es.onmessage=()=>{if(!busy())load()};es.onopen=()=>load();addEventListener("online",()=>load());
+if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))navigator.serviceWorker.register("/sw.js").then(()=>navigator.serviceWorker.ready).then(()=>fetch("/doctor",{cache:"reload"})).then(r=>{if(r.ok&&!r.redirected)return caches.open("mc-shell-1").then(c=>c.put("/doctor",r))}).catch(()=>{});
 setInterval(()=>{if(!busy())load()},30000);load();
 </script></body></html>

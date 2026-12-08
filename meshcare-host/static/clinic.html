@@ -47,6 +47,7 @@ main{padding:18px 22px;min-width:0}h2{margin:0 0 12px;font-size:20px}h3{margin:2
 .rule{background:var(--rb);color:var(--r);padding:10px 14px;border-radius:10px}
 .g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
 #toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:99px;display:none}
+.radar{display:block;margin:0 auto;width:100%;max-width:480px}.rleg{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;font-size:12px;color:var(--mut)}.rleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}
 .week{display:grid;grid-template-columns:repeat(7,minmax(135px,1fr));gap:8px;overflow-x:auto}
 .day{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px;min-height:130px}.day.today{outline:2px solid var(--brand)}.day h5{margin:0 0 6px;font-size:13px}
 .it{font-size:12.5px;padding:4px 6px;border-radius:6px;margin-bottom:4px;background:var(--soft)}.it small{display:block}.it.sh{background:var(--gb);color:var(--g)}.it.bl{background:var(--line);color:var(--mut)}.it.un{background:var(--yb);color:var(--y)}
@@ -78,7 +79,7 @@ const ST={new:"Nuevo",assigned:"Asignado",enroute:"En camino",attending:"Atendie
 const tag=l=>`<span class="tag ${(LV[l]||LV.normal)[1]}">${(LV[l]||[l])[0]}</span>`;
 const txt=c=>(c.age?c.age+" años · ":"")+esc(c.symptoms||c.body||"Sin descripción");
 const NAV=[["panel","Panel"],["cases","Casos"],["agenda","Agenda"],["persons","Personas"],["docs","Médicos"],["nodes","Nodos"],["sms","SMS"],["audit","Bitácora"],["system","Sistema"]];
-const EXTRA={persons:"/api/persons",sms:"/api/outbox",audit:"/api/audit",system:"/api/users"};
+const EXTRA={panel:"/api/radius",nodes:"/api/radius",persons:"/api/persons",sms:"/api/outbox",audit:"/api/audit",system:"/api/users"};
 const TPL=["Vamos en camino a tu ubicación.","Acude a la clínica lo antes posible.","Por favor llámanos a este número.","Tu cita fue registrada."];
 const monday=ms=>{const d=new Date(ms);d.setHours(0,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7));return d.getTime()/1000};
 let view="panel",flt="open",sel=null,cur=null,D={cases:[],docs:[],nodes:[],appts:[]},X={},wk=monday(Date.now()),adoc=0,ofr=null;
@@ -114,7 +115,7 @@ panel(){
   const m=[[urg.length,"Urgentes",urg.length?"r":""],[pen.length,"Pendientes"],[o.filter(c=>!c.doctor_id).length,"Sin asignar"],[D.cases.filter(c=>Date.now()/1000-c.created_at<86400).length,"Últimas 24 h"],[act+" de "+D.docs.length,"Médicos activos"],[needAppt().length,"Citas por atender"]];
   const need=o.filter(c=>!c.doctor_id||!c.confirmed_at).slice(0,8);
   return `<h2>Panel de la clínica</h2><section class="metrics">${m.map(([n,l,k])=>`<div class="${k||""}"><b>${n}</b><span class="mut">${l}</span></div>`).join("")}</section>
-  <h3>Requieren atención</h3><div class="list">${need.map(row).join("")||'<p class="empty">Todo al día</p>'}</div>
+  ${radar()}<h3>Requieren atención</h3><div class="list">${need.map(row).join("")||'<p class="empty">Todo al día</p>'}</div>
   <p class="rule" style="margin-top:20px">Las emergencias siempre requieren a una persona: el sistema nunca confirma, asigna ni cierra una emergencia.</p>`;
 },
 cases(){
@@ -141,7 +142,7 @@ agenda(){
 },
 persons(){const p=X.persons||[];return `<h2>Personas</h2><div class="tbl"><table><thead><tr><th>Nombre<th>Teléfono<th>Edad<th>Comunidad registrada<th>Consentimiento<th>Registro</thead><tbody>${p.map(x=>`<tr><td>${esc(x.name||"Sin nombre")}<td>${esc(x.phone)}<td>${esc(x.age??"—")}<td>${esc(x.zone_registered||"—")}<td>${x.consent_at?"Aceptado "+fmt(x.consent_at):"Pendiente"}<td>${fmt(x.created_at)}`).join("")||'<tr><td colspan="6" class="empty">Sin personas registradas</td></tr>'}</tbody></table></div>`},
 docs(){const o=openC();return `<h2>Médicos</h2><div class="cards">${D.docs.map(d=>`<div><b>${esc(d.name)}</b><br><small>${esc(d.specialty)}</small><p><span class="dot ${d.active?"":"off"}"></span>${d.active?"Activo":"Inactivo"} · ${o.filter(c=>c.doctor_id===d.id).length} casos abiertos<br><small>Cita: ${d.slot_min||30} min</small> <button class="btn" onclick="setSlot(${d.id},${d.slot_min||30})">Cambiar</button></p><button class="btn" onclick="toggleDoc(${d.id})">${d.active?"Desactivar":"Activar"}</button></div>`).join("")}</div>`},
-nodes(){return `<h2>Nodos</h2><div class="cards">${D.nodes.map(n=>`<div><b>${esc(n.name)}</b><br><small>${n.kind==="esp32"?"ESP32":"Android"}</small><p><span class="dot ${n.online?"":"off"}"></span>${n.online?"En línea":"Sin señal"}${n.last_seen?" · última señal hace "+ago(n.last_seen):""}</p>${n.msgs_today} mensajes hoy · ${n.queued} en cola${n.battery!=null?" · batería "+n.battery+"%":""}</div>`).join("")||'<p class="empty">Sin nodos</p>'}</div>`},
+nodes(){return `<h2>Nodos</h2><div class="cards">${D.nodes.map(n=>`<div><b>${esc(n.name)}</b><br><small>${n.kind==="esp32"?"ESP32":"Android"}</small><p><span class="dot ${n.online?"":"off"}"></span>${n.online?"En línea":"Sin señal"}${n.last_seen?" · última señal hace "+ago(n.last_seen):""}</p>${n.msgs_today} mensajes hoy · ${n.queued} en cola${n.battery!=null?" · batería "+n.battery+"%":""}${(r=>r?`<p class="small">Al centro: <b>${r.minutes} min</b> (${r.source==="measured"?"medido en "+r.n+" casos":"estimado"}) <button class="btn" onclick="setTravel('${esc(n.code)}',${r.minutes})">Cambiar estimado</button></p>`:"")((X.nodes||[]).find(x=>x.code===n.code))}</div>`).join("")||'<p class="empty">Sin nodos</p>'}</div>`},
 sms(){const S={sent:"Enviado",pending:"En cola",sending:"Enviando",expired:"Expirado"};return `<h2>SMS salientes</h2><div class="tbl"><table><thead><tr><th>Estado<th>Para<th>Nodo<th>Mensaje<th>Intentos</thead><tbody>${(X.sms||[]).map(m=>`<tr><td>${S[m.status]||esc(m.status)}<td>${esc(m.phone)}<td>${esc(m.node_code)}${m.orig_node?" (desde "+esc(m.orig_node)+")":""}<td>${esc(m.body)}<td>${m.tries}`).join("")||'<tr><td colspan="5" class="empty">Cola vacía</td></tr>'}</tbody></table></div>`},
 audit(){return `<h2>Bitácora</h2><div class="tbl"><table><thead><tr><th>Cuándo<th>Quién<th>Qué<th>Caso<th>Cambio</thead><tbody>${(X.audit||[]).map(a=>`<tr><td>${fmt(a.ts)}<td>${esc(a.actor)}<td>${esc(a.action)}<td>${a.case_id?`<a href="#" onclick="openCase(${a.case_id});return false">#${a.case_id}</a>`:"—"}<td>${a.field?esc(a.field)+": "+esc(a.old||"—")+" → "+esc(a.new||"—"):esc(a.detail||"")}`).join("")}</tbody></table></div>`},
 system(){
@@ -197,6 +198,21 @@ function cancelAppt(id){if(confirm("¿Cancelar esta cita? Se avisará a la perso
 function bookNow(){const v=$("#bk_t").value,p=$("#bk_p").value.trim();if(!v||!p)return alert("Completa teléfono y fecha");
   call("POST","/api/appointments",{phone:p,doctor_id:+$("#bk_doc").value,start_at:new Date(v).getTime()/1000}).then(r=>{if(r){toast("Cita agendada");load()}})}
 function weekMove(n){wk=n===0?monday(Date.now()):dayStart(n*7);load()}
+function radar(){
+  const R=X.panel||[];if(!R.length)return"";
+  const mx=Math.max(15,Math.ceil(Math.max(...R.map(n=>n.minutes))/5)*5),S=165,cx=200,cy=200,rad=m=>m/mx*S;
+  const col={urgent:"var(--rs)",pending:"var(--ys)",normal:"var(--gs)"};let g="";
+  for(let m=5;m<=mx;m+=5)g+=`<circle cx="${cx}" cy="${cy}" r="${rad(m)}" fill="none" stroke="var(--line)" ${m===15?"":'stroke-dasharray="3 4"'}/><text x="${cx+rad(m)*0.707+3}" y="${cy+rad(m)*0.707+11}" font-size="10" fill="var(--mut)">${m} min</text>`;
+  R.forEach((n,i)=>{const a=(-90+i*360/R.length)*Math.PI/180,x=cx+rad(n.minutes)*Math.cos(a),y=cy+rad(n.minutes)*Math.sin(a);
+    g+=`<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="var(--line)"/>`;
+    n.cases.forEach((c,k)=>{const r2=14+8*Math.floor(k/6),b=k*Math.PI/3+a;g+=`<circle cx="${x+r2*Math.cos(b)}" cy="${y+r2*Math.sin(b)}" r="6" fill="${col[c.level]||col.normal}" style="cursor:pointer" onclick="openCase(${c.id})"><title>Caso #${c.id}: ${esc(c.symptoms||"")}</title></circle>`});
+    g+=`<rect x="${x-5}" y="${y-5}" width="10" height="10" fill="${n.online?"var(--brand)":"var(--mut)"}" transform="rotate(45 ${x} ${y})"/>`;
+    g+=`<text x="${x}" y="${y+(y<cy?-24:34)}" font-size="11" font-weight="600" text-anchor="middle" fill="var(--ink)">${esc(n.name)} · ${n.minutes} min${n.source==="measured"?"":"*"}</text>`});
+  g+=`<circle cx="${cx}" cy="${cy}" r="11" fill="var(--brand)"/><path d="M200 194v12M194 200h12" stroke="var(--on)" stroke-width="3"/><text x="${cx}" y="${cy+26}" font-size="11" font-weight="600" text-anchor="middle" fill="var(--ink)">Clínica</text>`;
+  return `<div class="card"><h4>Radio de atención · hasta ${mx} min</h4><svg class="radar" viewBox="0 0 400 400" role="img" aria-label="Casos abiertos por lugar y minutos de traslado a la clínica">${g}</svg>
+  <div class="rleg"><span><i style="background:var(--rs)"></i>Urgente</span><span><i style="background:var(--ys)"></i>Pendiente</span><span><i style="background:var(--gs)"></i>Normal</span><span>◆ lugar (gris: sin señal)</span><span>* tiempo estimado</span></div></div>`;
+}
+function setTravel(code,cur){const m=prompt("Minutos de traslado estimados de este lugar a la clínica (1 a 240)",cur);if(m)call("PATCH",`/api/nodes/${code}`,{travel_min:+m}).then(done)}
 function setSlot(id,cur){const m=prompt("Duración de la cita en minutos (10 a 120)",cur);if(m)call("POST",`/api/doctors/${id}/slot`,{minutes:+m}).then(done)}
 function assign(id){const v=$("#as").value;if(!v)return alert("No hay médicos activos");call("POST",`/api/cases/${id}/assign`,{doctor_id:+v}).then(done)}
 function resolve(id){if(confirm("¿Marcar como resuelto?"))call("POST",`/api/cases/${id}/resolve`).then(done)}
