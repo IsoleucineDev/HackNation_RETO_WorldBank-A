@@ -8,6 +8,7 @@ from fastapi import Depends, FastAPI, Header, HTTPException, Request, Response
 from fastapi.responses import FileResponse, RedirectResponse, StreamingResponse
 
 from triage import VERSION, analyze
+from sombra import confirmar, crear_tabla, fusionar, predecir, registrar
 
 BASE = Path(__file__).parent
 DB = os.getenv("MESHCARE_DB", str(BASE / "meshcare_v2.db"))      # archivo nuevo: no choca con la BD vieja
@@ -271,6 +272,7 @@ async def node_monitor():
 @asynccontextmanager
 async def lifespan(app):
     init_db()
+    crear_tabla(q)
     tasks = [asyncio.create_task(outbox_worker()), asyncio.create_task(node_monitor()), asyncio.create_task(appt_worker())]
     yield
     for t in tasks:
@@ -305,7 +307,9 @@ async def sms_in(request: Request, node: str = "", x_token: str = Header(default
     if dup:                                   # texto idéntico en menos de 1 min: se guarda, no crea efectos
         return {"ok": True, "duplicate": True, "stored": True}
 
-    a = analyze(body)
+    a0 = analyze(body)                    # reglas
+    sh = predecir(body)                   # IA (None si no hay modelo o falla)
+    a = fusionar(a0, sh)                  # IA decide; si falla o duda, quedan las reglas
     kind = a["kind"]
     person = one("SELECT * FROM persons WHERE phone=?", (phone,))
 
@@ -388,6 +392,7 @@ async def sms_in(request: Request, node: str = "", x_token: str = Header(default
         level, followup = a["level"], a["needs_review"] and a["level"] != "urgent"
     if followup and not one("SELECT 1 FROM messages WHERE direction='out' AND case_id=? AND body=?", (cid, asc(FOLLOWUP))):
         reply(phone, FOLLOWUP, code, cid)     # urgente se revisa; lo demás se pregunta (una sola vez)
+    registrar(q, log, cid, msg_row, a0, sh)   # compara IA vs reglas (usa a0, no a)
     if a["intent"] == "cita_pedir":           # propuesta de cita para que la clínica la apruebe (paso 6)
         propose(cid, phone, code, a)
     publish(t="case", id=cid, level=level)
@@ -602,6 +607,7 @@ async def confirm(cid: int, request: Request, user=Depends(need("admin", "staff"
     now = int(time.time())
     q("UPDATE cases SET confirmed_by=?, confirmed_at=?, updated_at=? WHERE id=?", (user["name"], now, now, cid), True)
     log(user, "confirmó sugerencia", cid)
+    confirmar(q, cid, now)
     publish(t="case", id=cid, level="confirmed")
     return {"ok": True}
 
