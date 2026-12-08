@@ -47,6 +47,11 @@ main{padding:18px 22px;min-width:0}h2{margin:0 0 12px;font-size:20px}h3{margin:2
 .rule{background:var(--rb);color:var(--r);padding:10px 14px;border-radius:10px}
 .g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
 #toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:99px;display:none}
+.week{display:grid;grid-template-columns:repeat(7,minmax(135px,1fr));gap:8px;overflow-x:auto}
+.day{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px;min-height:130px}.day.today{outline:2px solid var(--brand)}.day h5{margin:0 0 6px;font-size:13px}
+.it{font-size:12.5px;padding:4px 6px;border-radius:6px;margin-bottom:4px;background:var(--soft)}.it small{display:block}.it.sh{background:var(--gb);color:var(--g)}.it.bl{background:var(--line);color:var(--mut)}.it.un{background:var(--yb);color:var(--y)}
+.it .x{float:right;border:0;background:none;color:inherit;cursor:pointer;font-size:15px;line-height:1}
+label.chip{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--ink)}
 @media(max-width:1000px){.split{grid-template-columns:1fr}.split.has .list{display:none}.split:not(.has) .detail{display:none}.back{display:inline-block}}
 @media(max-width:760px){.app{grid-template-columns:1fr}aside{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center}aside h1{margin:0 8px 0 0}#nav{display:flex;overflow-x:auto;gap:2px}#nav button{width:auto;white-space:nowrap}.side-foot{margin:0;grid-auto-flow:column}main{padding:14px}.kv{grid-template-columns:1fr}.g2{grid-template-columns:1fr}}
 </style></head><body>
@@ -72,25 +77,32 @@ const LV={urgent:["Urgente","r"],pending:["Pendiente","y"],normal:["Normal","g"]
 const ST={new:"Nuevo",assigned:"Asignado",enroute:"En camino",attending:"Atendiendo",resolved:"Resuelto"};
 const tag=l=>`<span class="tag ${(LV[l]||LV.normal)[1]}">${(LV[l]||[l])[0]}</span>`;
 const txt=c=>(c.age?c.age+" años · ":"")+esc(c.symptoms||c.body||"Sin descripción");
-const NAV=[["panel","Panel"],["cases","Casos"],["persons","Personas"],["docs","Médicos"],["nodes","Nodos"],["sms","SMS"],["audit","Bitácora"],["system","Sistema"]];
+const NAV=[["panel","Panel"],["cases","Casos"],["agenda","Agenda"],["persons","Personas"],["docs","Médicos"],["nodes","Nodos"],["sms","SMS"],["audit","Bitácora"],["system","Sistema"]];
 const EXTRA={persons:"/api/persons",sms:"/api/outbox",audit:"/api/audit",system:"/api/users"};
 const TPL=["Vamos en camino a tu ubicación.","Acude a la clínica lo antes posible.","Por favor llámanos a este número.","Tu cita fue registrada."];
-let view="panel",flt="open",sel=null,cur=null,D={cases:[],docs:[],nodes:[]},X={};
+const monday=ms=>{const d=new Date(ms);d.setHours(0,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7));return d.getTime()/1000};
+let view="panel",flt="open",sel=null,cur=null,D={cases:[],docs:[],nodes:[],appts:[]},X={},wk=monday(Date.now()),adoc=0,ofr=null;
+const dayStart=i=>{const d=new Date(wk*1000);d.setDate(d.getDate()+i);return d.getTime()/1000};
+const tm=t=>new Date(t*1000).toLocaleTimeString("es-MX",{hour:"2-digit",minute:"2-digit"});
+const slotTxt=t=>new Date(t*1000).toLocaleString("es-MX",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+const needAppt=()=>D.appts.filter(a=>["proposed","needs_clinic"].includes(a.status));
 const busy=()=>["SELECT","TEXTAREA","INPUT"].includes(document.activeElement?.tagName);
 const openC=()=>D.cases.filter(c=>c.status!=="resolved");
 
 async function load(){
-  const jobs=[get("/api/cases"),get("/api/doctors"),get("/api/nodes")],ex=EXTRA[view],det=view==="cases"&&sel;
-  if(ex)jobs.push(get(ex));if(det)jobs.push(get("/api/cases/"+sel));
-  const r=await Promise.all(jobs);[D.cases,D.docs,D.nodes]=r;
-  if(ex)X[view]=r[3];if(det){cur=r[jobs.length-1];if(cur.detail)cur=null}
+  const ex=EXTRA[view]?[EXTRA[view]]:view==="agenda"?[`/api/appointments?frm=${wk}&to=${dayStart(7)}`,`/api/shifts?frm=${wk}&to=${dayStart(7)}`]:[],det=view==="cases"&&sel;
+  const jobs=[get("/api/cases"),get("/api/doctors"),get("/api/nodes"),get("/api/appointments"),...ex.map(get)];
+  if(det)jobs.push(get("/api/cases/"+sel));
+  const r=await Promise.all(jobs);[D.cases,D.docs,D.nodes,D.appts]=r;
+  if(ex.length)X[view]=ex.length>1?r.slice(4,4+ex.length):r[4];
+  if(det){cur=r[jobs.length-1];if(cur.detail)cur=null}
   render();
 }
 function go(k){view=k;if(k!=="cases"){sel=null;cur=null}load()}
 function openCase(id){view="cases";sel=id;cur=null;render();load()}
 function render(){
   const urg=openC().filter(c=>c.level==="urgent");
-  $("#nav").innerHTML=NAV.map(([k,l])=>`<button class="${k===view?"on":""}" onclick="go('${k}')">${l}${k==="cases"&&urg.length?`<i class="bd">${urg.length}</i>`:""}</button>`).join("");
+  $("#nav").innerHTML=NAV.map(([k,l])=>`<button class="${k===view?"on":""}" onclick="go('${k}')">${l}${k==="cases"&&urg.length?`<i class="bd">${urg.length}</i>`:""}${k==="agenda"&&needAppt().length?`<i class="bd">${needAppt().length}</i>`:""}</button>`).join("");
   $("#alerts").innerHTML=urg.slice(0,2).map(c=>`<div class="alert"><div class="grow"><b>Emergencia detectada en ${esc((c.node_name||c.zone||"").toUpperCase())}</b> · hace ${ago(c.created_at)}<br>${txt(c)} · ${c.doctor?"Asignado: "+esc(c.doctor):"Sin asignar"}</div><button class="btn" onclick="openCase(${c.id})">Ver caso</button><button class="btn" onclick="resolve(${c.id})">Resuelto</button></div>`).join("");
   $("#nodealert").innerHTML=D.nodes.filter(n=>n.stuck).map(n=>`<div class="alert warn"><div class="grow"><b>${esc(n.name)} sin señal</b> · ${n.queued} SMS en espera. Busca otro nodo o llama.</div></div>`).join("");
   $("#main").innerHTML=V[view]();
@@ -99,7 +111,7 @@ const row=c=>`<button class="row ${c.level} ${c.id===sel?"sel":""}" onclick="ope
 const V={
 panel(){
   const o=openC(),urg=o.filter(c=>c.level==="urgent"),pen=o.filter(c=>c.level==="pending"),act=D.docs.filter(d=>d.active).length;
-  const m=[[urg.length,"Urgentes",urg.length?"r":""],[pen.length,"Pendientes"],[o.filter(c=>!c.doctor_id).length,"Sin asignar"],[D.cases.filter(c=>Date.now()/1000-c.created_at<86400).length,"Últimas 24 h"],[act+" de "+D.docs.length,"Médicos activos"]];
+  const m=[[urg.length,"Urgentes",urg.length?"r":""],[pen.length,"Pendientes"],[o.filter(c=>!c.doctor_id).length,"Sin asignar"],[D.cases.filter(c=>Date.now()/1000-c.created_at<86400).length,"Últimas 24 h"],[act+" de "+D.docs.length,"Médicos activos"],[needAppt().length,"Citas por atender"]];
   const need=o.filter(c=>!c.doctor_id||!c.confirmed_at).slice(0,8);
   return `<h2>Panel de la clínica</h2><section class="metrics">${m.map(([n,l,k])=>`<div class="${k||""}"><b>${n}</b><span class="mut">${l}</span></div>`).join("")}</section>
   <h3>Requieren atención</h3><div class="list">${need.map(row).join("")||'<p class="empty">Todo al día</p>'}</div>
@@ -110,8 +122,25 @@ cases(){
   const chips=[["open","Abiertos"],["urgent","Urgentes"],["free","Sin asignar"],["all","Todos"]].map(([k,l])=>`<button class="chip ${k===flt?"on":""}" onclick="flt='${k}';render()">${l} ${D.cases.filter(F[k]).length}</button>`).join("");
   return `<h2>Casos</h2><div class="split ${sel?"has":""}"><div class="list"><div class="chips">${chips}</div>${D.cases.filter(F[flt]).map(row).join("")||'<p class="empty">Sin casos</p>'}</div><div class="detail">${sel?detail():'<p class="empty">Elige un caso para ver el detalle.</p>'}</div></div>`;
 },
+agenda(){
+  const [ap,sh]=X.agenda||[[],[]],wt=D.appts.filter(a=>a.status==="offered"),own=x=>!adoc||x.doctor_id===adoc,now=Date.now()/1000;
+  const docO=all=>(all?'<option value="0">Todos los médicos</option>':"")+D.docs.map(d=>`<option value="${d.id}" ${d.id===adoc?"selected":""}>${esc(d.name)}</option>`).join("");
+  const col=i=>{const d0=dayStart(i),d1=dayStart(i+1);
+    const it=[...sh.filter(x=>own(x)&&x.start_at<d1&&x.end_at>d0).map(x=>({t:x.start_at,h:`<div class="it ${x.kind==="block"?"bl":"sh"}">${tm(x.start_at)}–${tm(x.end_at)} ${x.kind==="block"?"Bloqueo":"Turno"}${adoc?"":" · "+esc(x.doctor)}<button class="x" title="Quitar" onclick="delShift(${x.id})">×</button></div>`})),
+      ...ap.filter(x=>x.start_at&&own(x)&&x.start_at>=d0&&x.start_at<d1).map(x=>({t:x.start_at,h:`<div class="it ${x.unconfirmed?"un":""}">${tm(x.start_at)} ${esc(x.person_name||x.phone)}${adoc?"":" · "+esc(x.doctor)}<small>${x.unconfirmed?"Sin confirmar":"Confirmada"}</small><button class="x" title="Cancelar cita" onclick="cancelAppt(${x.id})">×</button></div>`}))].sort((a,b)=>a.t-b.t);
+    return `<div class="day ${now>=d0&&now<d1?"today":""}"><h5>${new Date(d0*1000).toLocaleDateString("es-MX",{weekday:"short",day:"numeric",month:"short"})}</h5>${it.map(x=>x.h).join("")||"<small>—</small>"}</div>`};
+  const card=a=>`<div class="card"><b>${esc(a.person_name||a.phone)}</b> <span class="tag y">${a.status==="needs_clinic"?"Necesita a la clínica":"Por aprobar"}</span>${a.moved_from?`<p class="note">Desplazada por una urgencia. Estaba para ${slotTxt(a.moved_from)}.</p>`:""}
+    <p class="small">${a.doctor?"Propuesta: "+esc(a.doctor)+" · "+a.slots.map(slotTxt).join(" · "):"Sin horarios libres propuestos"}${a.case_id?` · <a href="#" onclick="openCase(${a.case_id});return false">Ver caso #${a.case_id}</a>`:""}</p>
+    ${ofr&&ofr.id===a.id?offerPanel():`<div class="acts"><button class="btn p" onclick="openOffer(${a.id})">Revisar y ofrecer</button><button class="btn" onclick="cancelAppt(${a.id})">Descartar</button></div>`}</div>`;
+  return `<h2>Agenda</h2><h3 style="margin-top:0">Citas por atender</h3>${needAppt().map(card).join("")||'<p class="empty">No hay solicitudes de cita pendientes.</p>'}
+  ${wt.length?`<h4>Esperando respuesta de la persona</h4><div class="list">${wt.map(a=>`<div class="row"><span><b>${esc(a.person_name||a.phone)}</b><small>${esc(a.doctor||"")} · ${a.slots.map(slotTxt).join(" · ")}</small></span><button class="btn" onclick="cancelAppt(${a.id})">Cancelar</button></div>`).join("")}</div>`:""}
+  <h3>Semana</h3><div class="acts" style="margin:0 0 8px"><button class="btn" onclick="weekMove(-1)">← Anterior</button><button class="btn" onclick="weekMove(0)">Hoy</button><button class="btn" onclick="weekMove(1)">Siguiente →</button><select onchange="adoc=+this.value;load()" style="flex:0 0 230px">${docO(true)}</select></div>
+  <div class="week">${[0,1,2,3,4,5,6].map(col).join("")}</div>
+  <div class="g2" style="margin-top:12px"><div class="card"><h4>Agregar turno o bloqueo</h4><div class="g3"><select id="sh_doc">${docO()}</select><select id="sh_k"><option value="shift">Turno</option><option value="block">Bloqueo</option></select><input id="sh_d" type="date"><input id="sh_s" type="time" value="09:00"><input id="sh_e" type="time" value="13:00"></div><div class="acts"><button class="btn p" onclick="addShift()">Guardar</button></div></div>
+  <div class="card"><h4>Agendar cita directo</h4><div class="g3"><input id="bk_p" placeholder="Teléfono (+52…)"><select id="bk_doc">${docO()}</select><input id="bk_t" type="datetime-local"></div><div class="acts"><button class="btn p" onclick="bookNow()">Agendar y avisar por SMS</button></div></div></div>`;
+},
 persons(){const p=X.persons||[];return `<h2>Personas</h2><div class="tbl"><table><thead><tr><th>Nombre<th>Teléfono<th>Edad<th>Comunidad registrada<th>Consentimiento<th>Registro</thead><tbody>${p.map(x=>`<tr><td>${esc(x.name||"Sin nombre")}<td>${esc(x.phone)}<td>${esc(x.age??"—")}<td>${esc(x.zone_registered||"—")}<td>${x.consent_at?"Aceptado "+fmt(x.consent_at):"Pendiente"}<td>${fmt(x.created_at)}`).join("")||'<tr><td colspan="6" class="empty">Sin personas registradas</td></tr>'}</tbody></table></div>`},
-docs(){const o=openC();return `<h2>Médicos</h2><div class="cards">${D.docs.map(d=>`<div><b>${esc(d.name)}</b><br><small>${esc(d.specialty)}</small><p><span class="dot ${d.active?"":"off"}"></span>${d.active?"Activo":"Inactivo"} · ${o.filter(c=>c.doctor_id===d.id).length} casos abiertos</p><button class="btn" onclick="toggleDoc(${d.id})">${d.active?"Desactivar":"Activar"}</button></div>`).join("")}</div>`},
+docs(){const o=openC();return `<h2>Médicos</h2><div class="cards">${D.docs.map(d=>`<div><b>${esc(d.name)}</b><br><small>${esc(d.specialty)}</small><p><span class="dot ${d.active?"":"off"}"></span>${d.active?"Activo":"Inactivo"} · ${o.filter(c=>c.doctor_id===d.id).length} casos abiertos<br><small>Cita: ${d.slot_min||30} min</small> <button class="btn" onclick="setSlot(${d.id},${d.slot_min||30})">Cambiar</button></p><button class="btn" onclick="toggleDoc(${d.id})">${d.active?"Desactivar":"Activar"}</button></div>`).join("")}</div>`},
 nodes(){return `<h2>Nodos</h2><div class="cards">${D.nodes.map(n=>`<div><b>${esc(n.name)}</b><br><small>${n.kind==="esp32"?"ESP32":"Android"}</small><p><span class="dot ${n.online?"":"off"}"></span>${n.online?"En línea":"Sin señal"}${n.last_seen?" · última señal hace "+ago(n.last_seen):""}</p>${n.msgs_today} mensajes hoy · ${n.queued} en cola${n.battery!=null?" · batería "+n.battery+"%":""}</div>`).join("")||'<p class="empty">Sin nodos</p>'}</div>`},
 sms(){const S={sent:"Enviado",pending:"En cola",sending:"Enviando",expired:"Expirado"};return `<h2>SMS salientes</h2><div class="tbl"><table><thead><tr><th>Estado<th>Para<th>Nodo<th>Mensaje<th>Intentos</thead><tbody>${(X.sms||[]).map(m=>`<tr><td>${S[m.status]||esc(m.status)}<td>${esc(m.phone)}<td>${esc(m.node_code)}${m.orig_node?" (desde "+esc(m.orig_node)+")":""}<td>${esc(m.body)}<td>${m.tries}`).join("")||'<tr><td colspan="5" class="empty">Cola vacía</td></tr>'}</tbody></table></div>`},
 audit(){return `<h2>Bitácora</h2><div class="tbl"><table><thead><tr><th>Cuándo<th>Quién<th>Qué<th>Caso<th>Cambio</thead><tbody>${(X.audit||[]).map(a=>`<tr><td>${fmt(a.ts)}<td>${esc(a.actor)}<td>${esc(a.action)}<td>${a.case_id?`<a href="#" onclick="openCase(${a.case_id});return false">#${a.case_id}</a>`:"—"}<td>${a.field?esc(a.field)+": "+esc(a.old||"—")+" → "+esc(a.new||"—"):esc(a.detail||"")}`).join("")}</tbody></table></div>`},
@@ -151,6 +180,24 @@ function detail(){
   <div class="card log"><h4>Registro de cambios</h4>${hist}</div>`;
 }
 const done=r=>r&&load();
+function offerPanel(){
+  if(!ofr.opts)return "<p class='small'>Buscando horarios…</p>";
+  if(!ofr.opts.length)return "<p class='note'>Ningún médico activo tiene horarios libres. Carga turnos abajo.</p><button class='btn' onclick='ofr=null;render()'>Cerrar</button>";
+  return ofr.opts.map(o=>`<div class="card"><b>${esc(o.name)}</b> <small>${esc(o.specialty||"")} · ${esc(o.reasons.join(" · "))}</small><div class="chips" style="margin-top:6px">${o.slots.map(t=>{const k=o.doctor_id+"|"+t;return `<label class="chip"><input type="checkbox" style="width:auto" ${ofr.sel.has(k)?"checked":""} onchange="pickSlot('${k}',this.checked)"> ${slotTxt(t)}</label>`}).join("")}</div></div>`).join("")
+   +`<div class="acts"><button class="btn p" onclick="sendOffer()">Enviar opciones a la persona</button><button class="btn" onclick="ofr=null;render()">Cerrar</button></div><small class="mut">Elige hasta 2 horarios del mismo médico. La persona responde 1, 2 o 3 (otra opción).</small>`;
+}
+async function openOffer(id){ofr={id,sel:new Set()};render();const o=await get(`/api/appointments/${id}/options`);if(ofr&&ofr.id===id){ofr.opts=o;render()}}
+function pickSlot(k,on){on?ofr.sel.add(k):ofr.sel.delete(k)}
+function sendOffer(){const ks=[...ofr.sel].map(k=>k.split("|").map(Number));if(!ks.length||ks.length>2||new Set(ks.map(x=>x[0])).size>1)return alert("Elige 1 o 2 horarios del mismo médico");
+  call("POST",`/api/appointments/${ofr.id}/offer`,{doctor_id:ks[0][0],slots:ks.map(x=>x[1])}).then(r=>{if(r){ofr=null;toast("Opciones enviadas");load()}})}
+function addShift(){const d=$("#sh_d").value,s=$("#sh_s").value,e=$("#sh_e").value;if(!d||!s||!e)return alert("Completa fecha y horas");const T=x=>new Date(d+"T"+x).getTime()/1000;
+  call("POST","/api/shifts",{doctor_id:+$("#sh_doc").value,start_at:T(s),end_at:T(e),kind:$("#sh_k").value}).then(r=>{if(r){toast("Guardado");load()}})}
+function delShift(id){if(confirm("¿Quitar este turno o bloqueo?"))call("DELETE",`/api/shifts/${id}`).then(done)}
+function cancelAppt(id){if(confirm("¿Cancelar esta cita? Se avisará a la persona por SMS."))call("POST",`/api/appointments/${id}/cancel`).then(done)}
+function bookNow(){const v=$("#bk_t").value,p=$("#bk_p").value.trim();if(!v||!p)return alert("Completa teléfono y fecha");
+  call("POST","/api/appointments",{phone:p,doctor_id:+$("#bk_doc").value,start_at:new Date(v).getTime()/1000}).then(r=>{if(r){toast("Cita agendada");load()}})}
+function weekMove(n){wk=n===0?monday(Date.now()):dayStart(n*7);load()}
+function setSlot(id,cur){const m=prompt("Duración de la cita en minutos (10 a 120)",cur);if(m)call("POST",`/api/doctors/${id}/slot`,{minutes:+m}).then(done)}
 function assign(id){const v=$("#as").value;if(!v)return alert("No hay médicos activos");call("POST",`/api/cases/${id}/assign`,{doctor_id:+v}).then(done)}
 function resolve(id){if(confirm("¿Marcar como resuelto?"))call("POST",`/api/cases/${id}/resolve`).then(done)}
 function confirmRv(id){call("POST",`/api/cases/${id}/confirm`,{level:$("#r_level").value,age:$("#r_age").value,symptoms:$("#r_sym").value,request:$("#r_req").value,about:$("#r_about").value,category:$("#r_cat").value}).then(r=>{if(r){toast("Sugerencia confirmada");load()}})}

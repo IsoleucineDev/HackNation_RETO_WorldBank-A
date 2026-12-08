@@ -25,11 +25,16 @@ h4{margin:0 0 8px;font-size:14px;color:var(--mut)}label{display:block;font-size:
 .empty{text-align:center;color:var(--mut);padding:28px}.back{display:none;margin-bottom:10px}.note{background:var(--yb);color:var(--y);padding:8px 12px;border-radius:8px;font-size:14px}
 footer{position:fixed;bottom:0;left:0;right:0;text-align:center;background:var(--card);border-top:1px solid var(--line);padding:9px;color:var(--mut);font-size:13px}
 #toast{position:fixed;bottom:56px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:99px;display:none}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}.col{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px}.col.today{outline:2px solid var(--brand)}.col h5{margin:0 0 6px;font-size:14px}.col h5::first-letter{text-transform:uppercase}
+.it{font-size:14px;padding:6px 8px;border-radius:8px;margin-bottom:6px;background:var(--soft)}.it small{display:block}.it.sh{background:var(--gb);color:var(--g)}.it.bl{background:var(--line);color:var(--mut)}.it.un{background:var(--yb);color:var(--y)}
+.it .x{float:right;border:0;background:none;color:inherit;font-size:18px;cursor:pointer;line-height:1}.it .row2{margin-top:6px;flex-wrap:wrap}.it .row2>*{min-width:70px}.it .btn{padding:6px}
+.g3{display:grid;grid-template-columns:1fr 1fr;gap:8px}.g3 input{min-width:0}.g3 input[type=date]{grid-column:1/-1}
+@media(max-width:899px){.week{display:block}.col{display:none}.col.sel{display:block}}
 @media(max-width:520px){#who{display:none}}
 @media(max-width:900px){.split{grid-template-columns:1fr}.split.has .list{display:none}.split:not(.has) .detail{display:none}.back{display:block}}
 </style></head><body>
 <header><b>MeshCare Doctor</b><span id="who"></span><span><button class="btn" onclick="theme()">Tema</button><button class="btn" onclick="logout()">Salir</button></span></header>
-<div class="wrap"><nav><button class="btn on" data-t="mine"></button><button class="btn" data-t="free"></button></nav><main id="main"></main></div>
+<div class="wrap"><nav><button class="btn on" data-t="mine"></button><button class="btn" data-t="free"></button><button class="btn" data-t="agenda">Agenda</button></nav><main id="main"></main></div>
 <footer>La decisión del médico es final.</footer><div id="toast"></div>
 <script>
 const FEATURES={sms:true,track:true};
@@ -45,14 +50,20 @@ const fmt=t=>t?new Date(t*1000).toLocaleString("es-MX",{dateStyle:"short",timeSt
 const T={urgent:["Urgente","r"],pending:["Pendiente","y"],normal:["Normal","g"]};
 const ST={new:"Nuevo",assigned:"Asignado",enroute:"En camino",attending:"Atendiendo",resolved:"Resuelto"};
 const tag=l=>`<span class="tag ${(T[l]||T.normal)[1]}">${(T[l]||[l])[0]}</span>`;
-let cases=[],tab="mine",me=0,sel=null,cur=null;
+const mon=t=>{const d=new Date(t*1000);d.setHours(0,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7));return d.getTime()/1000};
+const dayAt=(w,i)=>{const d=new Date(w*1000);d.setDate(d.getDate()+i);return d.getTime()/1000};
+const tm=t=>new Date(t*1000).toLocaleTimeString("es-MX",{hour:"2-digit",minute:"2-digit"});
+const wide=()=>matchMedia("(min-width:900px)").matches;
+const today0=()=>new Date().setHours(0,0,0,0)/1000;
+let cases=[],tab="mine",me=0,sel=null,cur=null,AG=[[],[]],ad=today0();
 const busy=()=>["SELECT","TEXTAREA","INPUT"].includes(document.activeElement?.tagName);
 const mine=()=>cases.filter(c=>c.doctor_id===me&&c.status!=="resolved"),free=()=>cases.filter(c=>!c.doctor_id&&c.status!=="resolved");
 
 async function load(){
   const u=await get("/api/me");me=u.doctor_id;$("#who").textContent=u.name;
-  const jobs=[get("/api/cases")];if(sel)jobs.push(get("/api/cases/"+sel));
-  const r=await Promise.all(jobs);cases=r[0];
+  const w=mon(ad),ag=tab==="agenda",N=Promise.resolve(null);
+  const r=await Promise.all([get("/api/cases"),sel?get("/api/cases/"+sel):N,ag?get(`/api/appointments?frm=${w}&to=${dayAt(w,7)}`):N,ag?get(`/api/shifts?frm=${w}&to=${dayAt(w,7)}`):N]);
+  cases=r[0];if(ag)AG=[r[2],r[3]];
   if(sel){cur=r[1];if(cur.detail||cur.restricted){cur=null;sel=null}}
   render();
 }
@@ -60,6 +71,7 @@ function render(){
   const m=document.querySelectorAll("nav .btn");
   m[0].textContent=`Mis casos (${mine().length})`;m[1].textContent=`Sin asignar (${free().length})`;
   m.forEach(b=>b.classList.toggle("on",b.dataset.t===tab));
+  if(tab==="agenda"){$("#main").innerHTML=agendaV();return}
   const L=tab==="mine"?mine():free();
   $("#main").innerHTML=`<div class="split ${sel&&tab==="mine"?"has":""}"><div class="list">${L.map(card).join("")||`<p class="empty">${tab==="mine"?"No tienes casos abiertos":"No hay casos sin asignar"}</p>`}</div>
   <div class="detail">${tab==="mine"&&sel?detail():'<p class="empty">Elige un caso para ver el detalle.</p>'}</div></div>`;
@@ -92,13 +104,29 @@ function detail(){
 }
 const body=()=>({level:$("#l").value,symptoms:$("#sy").value,notes:$("#nt").value});
 const after=msg=>r=>{if(r){if(msg)toast(msg);load()}};
+function agendaV(){
+  const w=mon(ad),now=Date.now()/1000,[ap,sh]=AG,urg=mine().filter(c=>c.level==="urgent");
+  const cols=[0,1,2,3,4,5,6].map(i=>{const d0=dayAt(w,i),d1=dayAt(w,i+1);
+    const it=[...sh.filter(x=>x.start_at<d1&&x.end_at>d0).map(x=>({t:x.start_at,h:`<div class="it ${x.kind==="block"?"bl":"sh"}">${tm(x.start_at)}–${tm(x.end_at)} ${x.kind==="block"?"Bloqueo":"Turno"}${x.kind==="block"?`<button class="x" title="Quitar" onclick="delBlock(${x.id})">×</button>`:""}</div>`})),
+      ...ap.filter(x=>x.start_at>=d0&&x.start_at<d1).map(x=>({t:x.start_at,h:`<div class="it ${x.unconfirmed?"un":""}"><b>${tm(x.start_at)}</b> ${esc(x.person_name||x.phone)}<small>${x.unconfirmed?"Sin confirmar":"Confirmada"}</small><div class="row2"><a class="btn" href="tel:${esc(x.phone)}">Llamar</a><button class="btn" onclick="cancelAppt(${x.id})">Cancelar</button></div></div>`}))].sort((a,b)=>a.t-b.t);
+    return `<div class="col ${ad>=d0&&ad<d1?"sel":""} ${now>=d0&&now<d1?"today":""}"><h5>${new Date(d0*1000).toLocaleDateString("es-MX",{weekday:"long",day:"numeric",month:"short"})}</h5>${it.map(x=>x.h).join("")||"<small>Sin turnos ni citas</small>"}</div>`}).join("");
+  return `${urg.length?`<div class="note" style="background:var(--rb);color:var(--r);margin-bottom:10px"><b>Urgencias abiertas:</b> ${urg.map(c=>`<a href="#" onclick="tab='mine';openCase(${c.id});return false" style="color:inherit">#${c.id} ${esc(c.symptoms||"")}</a>`).join(" · ")}</div>`:""}
+  <div class="row2" style="margin:0 0 10px"><button class="btn" onclick="moveDay(-1)">←</button><button class="btn" onclick="ad=today0();load()">Hoy</button><button class="btn" onclick="moveDay(1)">→</button></div>
+  <div class="week">${cols}</div>
+  <div class="card" style="margin-top:12px"><h4>Bloquear horario (comida, trámite, descanso)</h4><div class="g3"><input id="bl_d" type="date"><input id="bl_s" type="time" value="14:00"><input id="bl_e" type="time" value="15:00"></div><div class="row2"><button class="btn p" onclick="addBlock()">Guardar bloqueo</button></div></div>`;
+}
+function moveDay(n){const d=new Date(ad*1000);d.setDate(d.getDate()+n*(wide()?7:1));ad=d.getTime()/1000;load()}
+function addBlock(){const d=$("#bl_d").value,s=$("#bl_s").value,e=$("#bl_e").value;if(!d||!s||!e)return alert("Completa fecha y horas");const T=x=>new Date(d+"T"+x).getTime()/1000;
+  call("POST","/api/shifts",{kind:"block",start_at:T(s),end_at:T(e)}).then(after("Bloqueo guardado"))}
+function delBlock(id){if(confirm("¿Quitar este bloqueo?"))call("DELETE",`/api/shifts/${id}`).then(after())}
+function cancelAppt(id){if(confirm("¿Cancelar esta cita? Se avisará a la persona por SMS."))call("POST",`/api/appointments/${id}/cancel`).then(after("Cita cancelada"))}
 function take(id){call("POST",`/api/cases/${id}/assign`,{doctor_id:me}).then(r=>{if(r){tab="mine";sel=id;toast("Caso tomado");load()}})}
 function save(id){call("PATCH",`/api/cases/${id}`,body()).then(after("Guardado"))}
 function conf(id){call("POST",`/api/cases/${id}/confirm`,body()).then(after("Sugerencia confirmada"))}
 function done(id){if(confirm("¿Marcar como resuelto?"))call("POST",`/api/cases/${id}/resolve`).then(r=>{if(r){sel=null;cur=null;toast("Caso resuelto");load()}})}
 function setStatus(id,s){call("POST",`/api/cases/${id}/status`,{status:s}).then(after())}
 function sendSms(id){const b=$("#sm").value.trim();if(b)call("POST",`/api/cases/${id}/sms`,{body:b}).then(after("SMS en cola"))}
-document.querySelectorAll("nav .btn").forEach(b=>b.onclick=()=>{tab=b.dataset.t;render()});
+document.querySelectorAll("nav .btn").forEach(b=>b.onclick=()=>{tab=b.dataset.t;tab==="agenda"?load():render()});
 const es=new EventSource("/api/stream");es.onmessage=()=>{if(!busy())load()};
 setInterval(()=>{if(!busy())load()},30000);load();
 </script></body></html>
