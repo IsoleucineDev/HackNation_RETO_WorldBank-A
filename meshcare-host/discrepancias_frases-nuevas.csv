@@ -1,595 +1,588 @@
 ﻿texto,nivel_real,nivel_reglas,nivel_modelo,p_urgente,intencion_real,intencion_reglas,intencion_modelo,baja_confianza
-mi nieta dice q quiere morire hace rato (77 anos),urgent,pending,urgent,0.977,reporte,desconocido,reporte,0
-me queme la mano con aceite (59 anos),pending,pending,pending,0.001,reporte,desconocido,reporte,0
-dotcora me late el corazon muy rapido y me duele el pecho desde en la manana,urgent,urgent,pending,0.275,reporte,reporte,reporte,0
-quiero información de planifficaciónfamiliar tengo 50 años,normal,pending,normal,0.065,reporte,desconocido,reporte,0
-mi hermao se dio un golpe en la rodilla desde hace dos días me pueden marcarrr,pending,pending,urgent,0.402,reporte,reporte,reporte,1
-mi nuera se tragó cloro cómo lo atiendo,urgent,pending,urgent,0.992,reporte,desconocido,reporte,0
-mi recien nacido tene fiebre como lo llevamos al hospital,urgent,urgent,pending,0.253,reporte,reporte,reporte,0
-me surgio algo y no puedo ir a mi cita,pending,pending,pending,0.042,cita_cancelar,cita_pedir,cita_cancelar,0
-ayuda x favorrr,pending,pending,normal,0.104,desconocido,reporte,saludo,1
-quiero anular mi cita,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
-me sangra la nariz tengo 80 anos manen una ambulancia,pending,pending,normal,0.102,reporte,reporte,reporte,1
-necesito otra hora pa mi consulta,pending,pending,pending,0.001,cita_cambiar,cita_pedir,cita_pedir,1
-quiero morirme desde el domingo me pueden llamar,urgent,pending,urgent,0.702,reporte,desconocido,reporte,0
-buenas tardes quiero cita conel dr,pending,pending,pending,0.003,cita_pedir,cita_pedir,cita_pedir,1
-hola buenas entendido,normal,pending,pending,0.012,agradecimiento,desconocido,desconocido,0
-mi recien nacio tiene fiebre,urgent,pending,pending,0.205,reporte,reporte,reporte,0
-perdon la molestia gracias doctor,normal,pending,normal,0.001,agradecimiento,reporte,agradecimiento,0
-me caí de una escalera y no me puedo mover desde hace 3 días,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
-quiero morirme,urgent,pending,normal,0.188,reporte,desconocido,reporte,0
-hola un compañero dice que quiere morirse manden a un doctor,urgent,pending,urgent,0.9,reporte,desconocido,reporte,0
-A MI ESPPOSO LE SANGRA LA NARIZ DESDE HACE 3 DÍAS TIENE 35 AÑOS,pending,pending,normal,0.071,reporte,reporte,reporte,1
-mi hijo dice q quiere morirse,urgent,pending,urgent,0.961,reporte,desconocido,reporte,0
-grax doctor,normal,pending,normal,0.001,agradecimiento,desconocido,agradecimiento,0
-CITA quiero aular mi cita,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
-buenas tardes dr a mi hermano le late el corazon muy rapido y le duele el pecho desde ayer tiene 77 anos,urgent,urgent,pending,0.094,reporte,reporte,reporte,0
-hola dra,normal,pending,normal,0.014,saludo,desconocido,saludo,1
-un nino se trago gasolina puede venir algiuen a la casa,urgent,pending,urgent,0.952,reporte,desconocido,reporte,0
-a mi hija no le entra el aire desde en la mañana (37 años),urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
-CITA me surgio algo y no puedo ir a mi cita,pending,pending,pending,0.003,cita_cancelar,cita_pedir,cita_cancelar,0
-cuál es el costo de una vacuna,normal,normal,normal,0.0,info,reporte,info,0
-me queme la mano con la estufa desde anoche hay forma de llevarlo al hospital,pending,pending,pending,0.005,reporte,desconocido,reporte,0
-a mi nuera le dio un ataque y se cayo temblando como lo llevamos al hospitalll,urgent,pending,urgent,0.993,reporte,reporte,reporte,0
-el doolor de pecho ya se me quitó solo quiero una revisión,pending,pending,normal,0.011,reporte,reporte,reporte,0
-OLA DOCTORA,normal,pending,normal,0.019,saludo,desconocido,saludo,0
-"no sé qué hacer, mi papá se ve muy mal",pending,pending,urgent,0.597,reporte,desconocido,reporte,1
-MI SUEGRA TIENE ESCALOFRIOS Y SE SIENTE CALIENTE HACE RATO (89 ANO)S,pending,pending,urgent,0.484,reporte,desconocido,reporte,1
-ola cual es el costo de una vacuna,normal,normal,normal,0.0,info,reporte,info,0
-mi yerno se tragó cloro desde anoche de 52 años,urgent,pending,urgent,0.979,reporte,desconocido,reporte,0
-a mi vecino le sangra la nariz dedehace una semana vengan a mi casa,pending,pending,normal,0.19,reporte,reporte,reporte,1
-OK GRAX,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
-mi tio quiere informacion de planificacion familiar tiene 60 anos me pueden marcar,normal,normal,pending,0.276,reporte,reporte,reporte,1
-no me entra el aire tengo 84 años,urgent,pending,urgent,0.997,reporte,desconocido,reporte,0
-UNA SENORA TIENE ESCALOFRIOS Y SE SIENTTE CALIENTE DE 81 ANOS,pending,pending,urgent,0.372,reporte,desconocido,reporte,1
-MI BEBE TIENEFIEBREEE,urgent,pending,urgent,0.913,reporte,desconocido,reporte,0
-mi recién nacido tiene fiebre,urgent,urgent,pending,0.099,reporte,reporte,reporte,0
-atienden embarazaadas,normal,pending,normal,0.01,info,reporte,info_horario,0
-buenas noches me late el corazoon muy rapdo y me duele el pecho tego 54 anos pueden venir a vrlo,urgent,urgent,pending,0.253,reporte,reporte,reporte,0
-a mi mama le late el corazon muy rapido y le duele el pecho desde esta madrugada que me puedo tomar,urgent,urgent,urgent,0.439,reporte,reporte,reporte,1
-mi tía tieene elazúcar baja y le tiemblan las manos,pending,pending,pending,0.006,reporte,desconocido,reporte,0
-buenas tardes doctor hay consulta hoy,normal,pending,pending,0.001,info_horario,cita_pedir,cita_pedir,0
-mi abuelo quiere informacion de planifficacion familiar que me puedo tomar,normal,normal,urgent,0.499,reporte,reporte,reporte,1
-peron la molestia me mordio un perro desde en lamanana,pending,urgent,urgent,0.902,reporte,reporte,reporte,0
-no puedomovre el brazo ni la pierna de un lado,urgent,pending,pending,0.121,reporte,desconocido,reporte,0
-perdón la moestia me dieron un balazo hace rato tengo 31 años me puueden llaar,urgent,urgent,urgent,0.513,reporte,reporte,reporte,1
-a mi vecina le sangra la nariz visítenme por fvr,pending,pending,normal,0.084,reporte,reporte,reporte,0
-cuál es el costo de las medicinas,normal,normal,normal,0.0,info,medicamento,info,0
-MI ABUELA TIENE ESCALOFRIOS Y SE SINTE CALIENTE,pending,pending,urgent,0.394,reporte,desconocido,reporte,1
-ola ok gracias,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
-un companero quiere informacion de planificacion familiar dessde hace dos dias,normal,normal,urgent,0.37,reporte,reporte,reporte,1
-quiro morirme desde hace una semana,urgent,pending,urgent,0.714,reporte,desconocido,reporte,0
-por favoor ayuda quiero morirme,urgent,pending,urgent,0.32,reporte,reporte,reporte,1
+BUENAS TARDDES DR MI ESPOSA TIEEN ESCALOFRIOS Y SE SIENTE CALIENTE HACE RATO,pending,pending,urgent,0.563,reporte,desconocido,reporte,1
+mi nuera tiene un resfriado hace rato (73 años) necesiito una ambulancia,normal,normal,urgent,0.416,reporte,reporte,reporte,1
 gracias dr,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
-hola buenas me quemé la mano con la estufa dsede ayer (54 años) qué hago,pending,pending,pending,0.005,reporte,desconocido,reporte,0
-mi vecio dice que quierre morirse desde el domigo q debo hacer,urgent,pending,urgent,0.939,reporte,desconocido,reporte,0
-tengo escalofrios y me siento caliente desde hace 3 dias (39 anos) me pueden mrcar,pending,pending,urgent,0.421,reporte,desconocido,reporte,1
-perdón la molestia mi yerno se tragó cloro desde esta madrugada,urgent,pending,urgent,0.948,reporte,reporte,reporte,0
-buenas noches me mordio un perro que me puedo tomar,pending,urgent,urgent,0.965,reporte,reporte,reporte,0
-ola buenas a que hora abrne,normal,pending,normal,0.001,info_horario,desconocido,info_horario,0
-bunas cual es el costo de una vacuna,normal,normal,normal,0.0,info,reporte,info,0
-mi recien nacido tinee fiebre,urgent,urgent,pending,0.098,reporte,reporte,reporte,0
-me siento muy mal de ánimo y quiero hablar con alguien,pending,pending,urgent,0.633,reporte,desconocido,reporte,0
-DRA LE MORDDIÓ UN PERRO A MI SUEGGRA DSEDE HACE 3 DÍAS PUEDE VENIR ALGUIEN A LA CASA,pending,pending,urgent,0.813,reporte,desconocido,reporte,0
-me cai de una escalera y no me puedo mover que hago,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
-necesito otra horapara mi consuulta,pending,pending,pending,0.031,cita_cambiar,cita_pedir,cita_pedir,1
-perdnó la molestia una sñora quiere información de planificación fammiliar mandn una abulancia,normal,pending,normal,0.265,reporte,reporte,reporte,1
-tengo un resfriado desde hace una semana manden una ambulannciaaa,normal,normal,pending,0.278,reporte,reporte,reporte,0
-mi prima quiere información de planificación familiar dessde hace 3 días de 72 años pueden venir a veerlo,normal,normal,urgent,0.383,reporte,reporte,reporte,1
-a mi hermana le sangra la nariz desde hace una semana,pending,pending,normal,0.113,reporte,reporte,reporte,0
-DOCTOR QUIERO CANCELAR MI TURNO,pending,pending,pending,0.001,cita_cancelar,cita_pedir,cita_cancelar,0
-ganaste un premio,pending,normal,urgent,0.666,desconocido,info,reporte,0
-mi recién nacido tienne fiebre vengan a mi casa,urgent,urgent,pending,0.131,reporte,reporte,reporte,0
-mi hija estaembarazada y tiene nauseas,pending,pending,pending,0.025,reporte,desconocido,reporte,0
-tengo un resfriado desde hace una semana,normal,normal,urgent,0.307,reporte,reporte,reporte,0
-mi compadre no puede mover el brazo ni la pierna de un ladooo,urgent,pending,urgent,0.575,reporte,desconocido,reporte,1
-quieero cancelar mi turno,pending,pending,pending,0.001,cita_cancelar,cita_pedir,cita_cancelar,0
-buenas noches hay consulta hoy,normal,pending,pending,0.001,info_horario,cita_pedir,cita_pedir,0
-CITA disculpe no podre asistir a mi cita,pending,pending,pending,0.001,cita_cancelar,cita_pedir,cita_cancelar,0
-dr me sangra la nariz tengo 60 anos,pending,pending,normal,0.033,reporte,reporte,reporte,0
-buenos dias gracias dr,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
-ayuda por favor,pending,pending,normal,0.104,desconocido,reporte,saludo,1
-x favor ayuda quiero un control del azúcar de mi hijo,normal,pending,normal,0.004,reporte,reporte,reporte,0
-docctora a mi abuela le sangra la nariz tiene 74 años me pueden marcar,pending,pending,pending,0.117,reporte,reporte,reporte,1
-"el dolor de pecho ya se me quitó, solo quiero una revisión",pending,urgent,normal,0.011,reporte,reporte,reporte,0
-buenas tardes mi primo dice que quiere mrirse,urgent,pending,urgent,0.801,reporte,desconocido,reporte,0
-mi nuera se quemó la mano con la esufa q hagooo,pending,pending,pending,0.003,reporte,desconocido,reporte,0
-me dieron un baalazo manden una ambulacnia,urgent,urgent,urgent,0.572,reporte,reporte,reporte,1
-atienden embarazadas,normal,pending,normal,0.014,info,reporte,info_horario,0
-quiero información de planificación familiar tengo 43 años,normal,normal,normal,0.124,reporte,reporte,reporte,1
-me dueel mucho la panza qué me puedo tomarrr,pending,pending,pending,0.039,reporte,desconocido,reporte,0
-buenas noches me mordio un perro desde ayer,pending,urgent,urgent,0.967,reporte,reporte,reporte,0
-mi recien nacido tiene fiebre,urgent,urgent,pending,0.099,reporte,reporte,reporte,0
-disculpe quierro informacionde planificacion familiarrr,normal,normal,normal,0.089,reporte,reporte,reporte,1
-cual es el csoto de las medicinas,normal,normal,normal,0.0,info,medicamento,info,0
-buen día mi abuelo tieen un resfriado desde anoche de 28 años,normal,normal,urgent,0.312,reporte,reporte,reporte,1
-buen día me pueden pasar la cita a otra hora,pending,pending,pending,0.003,cita_cambiar,cita_cambiar,cita_cambiar,1
-LE MORDIO UN PERRO A MI YERNO DESDE EN LA MAANA,pending,pending,urgent,0.981,reporte,desconocido,reporte,0
-mi hijo quiere informacción de planificación familiar (68 años),normal,normal,urgent,0.456,reporte,reporte,reporte,1
-el bebé tiene tos y no tiene fiebre,pending,normal,urgent,0.776,reporte,reporte,reporte,0
-me sangra la nariz,pending,pending,normal,0.011,reporte,reporte,reporte,0
-me quemé la mano con la estufa desde esta madrugada,pending,pending,pending,0.001,reporte,desconocido,reporte,0
-me quemé la mano con aceite desde anoche manden a un dr,pending,pending,pending,0.005,reporte,desconocido,reporte,0
-doctora mi yenro tiene un rsefriado desde hace una semana,normal,normal,pending,0.23,reporte,reporte,reporte,0
-me siento muy mal de animo y quiero hablar con alguien,pending,pending,urgent,0.633,reporte,desconocido,reporte,0
-mi hija quiere infromación de planificación familiar desde hace una semna,normal,normal,urgent,0.492,reporte,reporte,reporte,1
-mi comadre dice que quiere mrirse hace como una hora (15 anos),urgent,pending,urgent,0.957,reporte,desconocido,reporte,0
-hay consulta hoy,normal,pending,pending,0.0,info_horario,cita_pedir,cita_pedir,0
-una amiga se trgao cloro tine 44 anos que me puedo tomar,urgent,pending,urgent,0.741,reporte,desconocido,reporte,0
-tengo un resfriado hace rato,normal,normal,urgent,0.315,reporte,reporte,reporte,0
-el bebe tiene tos y no tiene fiebreee,pending,normal,urgent,0.776,reporte,reporte,reporte,0
-QUIERO CANCELAR MI TURNO,pending,pending,pending,0.001,cita_cancelar,cita_pedir,cita_cancelar,0
-cual es el costo de las medicinas,normal,normal,normal,0.0,info,medicamento,info,0
-mi abuela perdiomucha sangre,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
-CITA buenas noches no podre aisstir a mi cita,pending,pending,pending,0.002,cita_cancelar,cita_pedir,cita_cancelar,0
-mi vecina quiere informacion deplanificacion familiar hace rato,normal,pending,urgent,0.468,reporte,desconocido,reporte,1
-HOLA BUENAS QUIERO CANCELAR MI TURNO,pending,pending,pending,0.001,cita_cancelar,cita_pedir,cita_cancelar,0
-quiero información de planificación familiar tengo 40 años cómo lo llevamos al hospital,normal,normal,pending,0.21,reporte,reporte,reporte,1
-me queme la mano con la estufa desde hace una seemana,pending,pending,pending,0.001,reporte,desconocido,reporte,0
-ENTENDIDO,normal,normal,pending,0.041,agradecimiento,agradecimiento,desconocido,0
-me mordio un peror,pending,urgent,urgent,0.997,reporte,reporte,reporte,0
-tengo un resfriado desde esta madrugada hay forma de llvearlo al hospital,normal,normal,urgent,0.414,reporte,reporte,reporte,1
-cual es el costo de una vacna,normal,normal,normal,0.005,info,reporte,info,0
-me modrio un perro (16 anos) manden una ambulacia,pending,pending,urgent,0.863,reporte,desconocido,reporte,0
-perdon la molestia un companero tiene una herida q no cierra hace como una hora,pending,pending,urgent,0.656,reporte,info_horario,reporte,0
-NECESITO CAMBIAR MI CONSULTA,pending,pending,pending,0.0,cita_cambiar,cita_pedir,cita_cambiar,0
-a mi esposo le dio un ataque y se cayo temblando dese hace una semana de 85 anos hay fora de llevarlo al hospital,urgent,pending,urgent,0.972,reporte,reporte,reporte,0
-no puedo mover el brazo ni la pierna de un lado tengo 75 anos,urgent,pending,urgent,0.318,reporte,desconocido,reporte,0
-a mi vecino le late el coraozn muy rpido y le duele el pecho tiene 81anos,urgent,urgent,pending,0.169,reporte,reporte,reporte,0
-necesito cambiar mi consultaaa,pending,pending,pending,0.0,cita_cambiar,cita_pedir,cita_cambiar,0
-hola me qeumé la mano con la estufa (28 años),pending,pending,pending,0.001,reporte,desconocido,reporte,0
-buen dia a mi vecio le sangra la nariz desde hace una semana (52 anos) llammen al doctor,pending,pending,normal,0.29,reporte,reporte,reporte,1
-no sé qué hacer mi papá se ve muy malll,pending,pending,urgent,0.597,reporte,desconocido,reporte,1
-por favro ayuda tenog escalofríos y me siento caliente desde hace 3 días necesitamos traslado al hospital,pending,pending,urgent,0.48,reporte,reporte,reporte,1
-ola buenas tardes,normal,pending,normal,0.005,saludo,desconocido,saludo,0
-necestio cambiar mi consula,pending,pending,pending,0.011,cita_cambiar,cita_pedir,cita_cambiar,0
-el bebe tiene tos y no tiene fiebre,pending,normal,urgent,0.776,reporte,reporte,reporte,0
-no podre asstir a mi cita,pending,pending,pending,0.011,cita_cancelar,cita_pedir,cita_cancelar,0
-tengo una herida q no cierra desde en la manana tengo 58,pending,pending,urgent,0.755,reporte,info_horario,reporte,0
-buenas tardes doctor tengo escalofrios y me siento caliente,pending,pending,pending,0.075,reporte,desconocido,reporte,0
-buenas tardes doctor mi esposo quiere informacion de planificacion familiar me puedden llamar,normal,normal,pending,0.278,reporte,reporte,reporte,1
-docctor quiero morirme tengo66 visitenme por fvrrr,urgent,pending,urgent,0.357,reporte,desconocido,reporte,1
-buenas tardes dr mi nuera tiene escalofrios y se sietne calinte manden una ambulancia,pending,pending,urgent,0.327,reporte,desconocido,reporte,1
-tengo un resfriado,normal,normal,pending,0.119,reporte,reporte,reporte,0
-buenos dias mi nieat quiere informacion de planificacion familira desde hace una semana,normal,normal,urgent,0.357,reporte,reporte,reporte,1
-buenas me pueden pasar la cita a otra hora,pending,pending,pending,0.001,cita_cambiar,cita_cambiar,cita_cambiar,1
-mi papa dice q quiere morirse tiene 64 anosllamen al doctor,urgent,pending,urgent,0.963,reporte,desconocido,reporte,0
-mi hermana se trago cloro,urgent,pending,urgent,0.991,reporte,desconocido,reporte,0
-"el dolor de pecho ya se me quito, solo quiero una revision",pending,urgent,normal,0.011,reporte,reporte,reporte,0
-MI VECINA SE QUEMÓ LA MANO CON ACEITE,pending,pending,pending,0.001,reporte,desconocido,reporte,0
-mi hijo quiere información de planificación familiar puede venir alguien a la casa,normal,normal,normal,0.265,reporte,reporte,reporte,1
-me late el corazon muy rapido y me duele el pecho tengo 17,urgent,urgent,pending,0.1,reporte,reporte,reporte,0
-mi hijo se cayo de una escalera y no se puede mover llamenme x fvr,urgent,pending,urgent,0.996,reporte,reporte,reporte,0
-PERDON LA MOLESTIA ME LATE EL CORRAZON MUY RAPIDO Y ME DUELE EL PECHO,urgent,urgent,pending,0.106,reporte,reporte,reporte,0
-mi suegro se tragó cloro (21 años) necesito una ambulancia,urgent,pending,urgent,0.971,reporte,desconocido,reporte,0
-perdon la molestia mi abuela tiene un resfrado desde en la mananaaa,normal,pending,pending,0.224,reporte,reporte,reporte,0
-me mordioun perro tengo 84 anos,pending,pending,urgent,0.83,reporte,desconocido,reporte,0
-perdón la molestia quiero morirme tegno 25 años visítenme por favor,urgent,pending,normal,0.209,reporte,reporte,reporte,1
-le mordio un perro a mi nieta desde hace 3 dias,pending,pending,urgent,0.985,reporte,desconocido,reporte,0
-buenos dias mi primo no puede mover el brazo ni la pierna de un lado desde hace 3 dias,urgent,pending,urgent,0.625,reporte,desconocido,reporte,0
-me sangra la nariz tnego 42 qué le puedo dar,pending,pending,normal,0.104,reporte,reporte,reporte,0
-un señor dice que quiere morirse desde esta madrugada necesito una ambulancia,urgent,pending,urgent,0.951,reporte,desconocido,reporte,0
-mi eposa tiene escalforios y se siente caleinte,pending,pending,pending,0.19,reporte,desconocido,reporte,0
-buen dia mi abuelo tiene un resfriado me pueden marcar,normal,normal,urgent,0.315,reporte,reporte,reporte,0
-cuál es el costo deuna vacuna,normal,normal,normal,0.0,info,reporte,info,0
-mi compadre tiene un resfriado tiene 89 años,normal,normal,pending,0.11,reporte,reporte,reporte,0
-mi abuelo se dio un golpe en la rodilla desde ayer tiene 82 anos,pending,pending,urgent,0.304,reporte,reporte,reporte,0
-TENGO UN RESFFRIADO CÓMO LO LELVAMOS AL HOSPITAL,normal,normal,pending,0.206,reporte,reporte,reporte,0
-mi nieo se tragó gaasolina de 12 años llamen al drrr,urgent,pending,urgent,0.917,reporte,desconocido,reporte,0
-PERDON LA MOLESTIA TENO UN RESFRIADO (40 ANOS),normal,pending,urgent,0.379,reporte,reporte,reporte,1
-teengo un resfriado,normal,normal,pending,0.278,reporte,reporte,reporte,1
-perdon la molestia mirecien nacido tiene fiebre que le puedo dar,urgent,pending,pending,0.184,reporte,reporte,reporte,0
-bueans tardes doctor mi tia tiene un resfriado,normal,normal,pending,0.182,reporte,reporte,reporte,1
-me queme la mano con aceite tengo 80 llmaen al dr,pending,pending,pending,0.002,reporte,desconocido,reporte,0
-disculpe mi compadre dice q quiere morirse tieene 86 años,urgent,pending,urgent,0.808,reporte,desconocido,reporte,0
-a una señora le sangra la nariz qué me puedo tomar,pending,pending,normal,0.188,reporte,reporte,reporte,1
-me dele el hombro desde ayer,pending,pending,pending,0.063,reporte,desconocido,reporte,0
-mi prima se trago gassolina desde hace una semana que le puedo dar,urgent,pending,urgent,0.981,reporte,desconocido,reporte,0
-a mi hermano le dio un ataque y se cayo temblando desde el domingo,urgent,pending,urgent,0.996,reporte,reporte,reporte,0
-me mordoi un perrro me pueden marcar,pending,pending,pending,0.298,reporte,desconocido,reporte,0
-me duelemucho el cuello,pending,pending,pending,0.026,reporte,desconocido,reporte,0
-mi papa quiere informacion de planificacion familiar,normal,normal,urgent,0.392,reporte,reporte,reporte,1
-le mordió un perro a mi hijo desde anoche qué me puedo tomar,pending,pending,urgent,0.987,reporte,desconocido,reporte,0
-a mi espsoa le sangra la nariz (68 anos),pending,pending,normal,0.072,reporte,reporte,reporte,0
-a mi esposo le sangra la nariz,pending,pending,normal,0.04,reporte,reporte,reporte,0
-perón la molestia hola dra,normal,pending,normal,0.012,saludo,reporte,saludo,0
-por fvor ayuda mi hijo quiere informacion de planificacion familiar desde hace dos dias llamen al doctor,normal,pending,urgent,0.337,reporte,reporte,reporte,1
-x favor ayuda a mi mamá no le entra el aire desde anooche de 57 años visítenmme por favor,urgent,pending,urgent,0.989,reporte,reporte,reporte,0
-buuenas tardes quiero un control del auzcar de mi prrima dessde el domingo de 81 anos,normal,pending,normal,0.015,reporte,desconocido,reporte,0
-necesito cancelar lacita de mañana,pending,pending,pending,0.001,cita_cancelar,desconocido,cita_cancelar,0
-MI MAMA TIENE UN RESFRIADO Q ME PUEDO TOMARRR,normal,normal,urgent,0.413,reporte,reporte,reporte,1
-mi recien nacido tiene fiebre dsde anoche,urgent,urgent,pending,0.151,reporte,reporte,reporte,0
-ME SANGRA LA NAARIZ HBLENME PORFFA,pending,pending,normal,0.106,reporte,reporte,reporte,1
-mi nuera se dio un glpe en la rodilla qué me puedo tomar,pending,pending,urgent,0.61,reporte,reporte,reporte,0
-doctor quieo informacion de planificacion familiar vengan a mi casa,normal,normal,normal,0.152,reporte,reporte,reporte,1
-buenos dias mi tio tiene escalofrios y se siente caliente desde el domingo tiene 46 anos,pending,pending,urgent,0.348,reporte,desconocido,reporte,0
-dotor mi recien nacido tiene fiebreee,urgent,urgent,pending,0.059,reporte,reporte,reporte,0
-no podre asistir a mi cita,pending,pending,pending,0.01,cita_cancelar,cita_pedir,cita_cancelar,0
-mi hermana quiere información de planificación familiar (43 años) manden a un doctr,normal,normal,urgent,0.376,reporte,reporte,reporte,1
-me dule el hombro pueden venr a verlo,pending,pending,pending,0.025,reporte,desconocido,reporte,0
-donde esta el consultorio,normal,pending,normal,0.003,info,cita_pedir,info,0
-tengo escalofrios y me siento caliente,pending,pending,pending,0.083,reporte,desconocido,reporte,0
-a minieta le dio un ataque y se cayo temblanod desde en la manana,urgent,pending,urgent,0.988,reporte,reporte,reporte,0
-me dio un ataque y me caitemblando,urgent,pending,urgent,0.995,reporte,desconocido,reporte,0
-doctora mi recién nacido tienne fiebre qué me pueedo tomar,urgent,urgent,pending,0.189,reporte,reporte,reporte,0
-no se q hacer mi papa se ve muy mal,pending,pending,urgent,0.597,reporte,desconocido,reporte,1
-X FAVOR AYUDA DONDE ESTA EL CONSULTORIO,normal,pending,normal,0.007,info,cita_pedir,info,0
-mi hermaa se cayó de una barda y se golpeó la cabeza desed esta madrugada (52 años),urgent,pending,urgent,0.989,reporte,reporte,reporte,0
-mi esposo tiene escalofrios y se siente caliente hace como una hora (68 anos))),pending,pending,urgent,0.392,reporte,desconocido,reporte,1
-a un compannero le late el corazon muy rapido y le duele el pecho tieen 80 anos q le puedo dar,urgent,urgent,pending,0.137,reporte,reporte,reporte,0
-hola gracias doctor,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
-cunato cuesta la consulta,normal,pending,normal,0.007,info,cita_pedir,info,1
-un senor tiene un resfriado,normal,normal,pending,0.088,reporte,reporte,reporte,0
-una amiga dice q quieer morirse desde el domingo,urgent,pending,urgent,0.945,reporte,desconocido,reporte,0
-el dolor de pecho ya se me qutó solo quiero una revisión,pending,urgent,normal,0.017,reporte,reporte,reporte,0
-"el dolor de pecho ya se mequito, solo quiero una revision",pending,urgent,normal,0.014,reporte,reporte,reporte,0
-ganaste un premiio,pending,pending,urgent,0.629,desconocido,desconocido,reporte,0
-me late el corazón muy rápido y me duele el pecho,urgent,urgent,pending,0.112,reporte,reporte,reporte,0
-no puedo moer el brazo ni la pierna de un lado (81 anos),urgent,pending,pending,0.179,reporte,desconocido,reporte,0
-mi recien naido tiiene fiebre,urgent,pending,pending,0.216,reporte,reporte,reporte,0
-grax dotcor,normal,pending,normal,0.003,agradecimiento,desconocido,agradecimiento,0
-buenas me dieron un balazo visitenme por favor,urgent,urgent,urgent,0.558,reporte,reporte,reporte,1
-gracais dr,normal,pending,normal,0.008,agradecimiento,desconocido,agradecimiento,0
-me sienot muy mal de ánimo y quiero habllar con alguien,pending,pending,urgent,0.385,reporte,desconocido,reporte,1
-me quuemé la mano con laestufa,pending,pending,pending,0.003,reporte,desconocido,reporte,0
-ME MORDIO UN PERRO ME PUEDEN MARCAR,pending,urgent,urgent,0.99,reporte,reporte,reporte,0
-disculpe mi vecina perdio muca sangre desde en la manaana de 65 anos visitenme por favor,urgent,pending,urgent,0.992,reporte,reporte,reporte,0
-por favor ayuda mi recién nacido tiene fiebre desde hace dos días mannden una ambulancia,urgent,urgent,pending,0.167,reporte,reporte,reporte,0
-mi abuelo dice q quiere morirse de 16 años pueden venir a verlo,urgent,pending,urgent,0.965,reporte,desconocido,reporte,0
-me mordio un perro pueden venir a verlo,pending,urgent,urgent,0.983,reporte,reporte,reporte,0
-a mi tio le late el corazon muy rapido y le duele el pecho (75 anos) pueden vneir a verlo,urgent,urgent,pending,0.228,reporte,reporte,reporte,0
-a mi nuera le sangra la nariz me pueden llamar,pending,pending,normal,0.121,reporte,reporte,reporte,1
-POR FAAVOR AYUDA QUIERO INFORMACION DE PLANIFICACION FAMILIAR DESDE EL DOMINO (18 ANOS),normal,pending,normal,0.17,reporte,reporte,reporte,1
-buenas nocehs ganaste un premio,pending,normal,normal,0.177,desconocido,info,reporte,1
-cuánto cuestala consultaaa,normal,pending,normal,0.004,info,cita_pedir,info,1
-dónde está el consultorio,normal,pending,normal,0.003,info,cita_pedir,info,0
-disculpe cual es el costo de una vauna,normal,normal,normal,0.007,info,reporte,info,0
-mi nieto tiene un resfriado de 37 anos,normal,normal,pending,0.3,reporte,reporte,reporte,0
-x fvr ayudaprueba,pending,pending,pending,0.096,desconocido,reporte,desconocido,1
-le mordio un perro a un companero de 23 anosss,pending,pending,urgent,0.973,reporte,desconocido,reporte,0
-mi abuelo perdio mucah sangre,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
-necesito cambair mi consulta,pending,pending,pending,0.002,cita_cambiar,cita_pedir,cita_cambiar,0
-le mordio un perro a una seora de 33 anos,pending,pending,urgent,0.978,reporte,desconocido,reporte,0
-buenos dias cuanto cuesta la consulta,normal,pending,normal,0.001,info,cita_pedir,info,0
-disculpe cuál es el costo de una vacuna,normal,normal,normal,0.0,info,reporte,info,0
-dr quiero un turon,pending,pending,normal,0.172,cita_pedir,cita_pedir,cita_pedir,1
-hola bunas mi esposo se traggó gasolina,urgent,pending,urgent,0.478,reporte,desconocido,reporte,1
-mi esposo quere innformación de planificación familiar,normal,normal,normal,0.163,reporte,reporte,reporte,1
-CITA buen día quiero anular mi cita,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
-abrne los domingos,normal,pending,normal,0.026,info_horario,desconocido,info_horario,1
-BUENAS TARDES QUIERO CANCELAR MI TRNO,pending,pending,pending,0.007,cita_cancelar,cita_pedir,cita_cancelar,0
-doctor me mordio un perro desde hace 3 dias (13 anos),pending,urgent,urgent,0.978,reporte,reporte,reporte,0
-A MI VECINO LE SANGRA LA NARIZ DE 36 ANOS,pending,pending,normal,0.065,reporte,reporte,reporte,0
-no puedo mover el brazo ni la pierna de un lado (87 anos),urgent,pending,urgent,0.529,reporte,desconocido,reporte,1
-hola buenas mi hijo se quemo la mano con aceeite de 13 anos que le puedo dar,pending,pending,pending,0.019,reporte,desconocido,reporte,0
-me mordió un perro,pending,urgent,urgent,0.996,reporte,reporte,reporte,0
-me mordió un prro desde anocheee,pending,urgent,urgent,0.992,reporte,reporte,reporte,0
-doctor a mi hermaan no le entra el aire,urgent,pending,urgent,0.998,reporte,desconocido,reporte,0
-mi recien nacido tienne fiebre,urgent,urgent,pending,0.065,reporte,reporte,reporte,0
-mi papá tiene escalofríos y se siente caliente de 59 años,pending,pending,urgent,0.427,reporte,desconocido,reporte,1
-quieor cancelar mi turo,pending,pending,pending,0.012,cita_cancelar,cita_pedir,cita_cancelar,0
-buenas tardes doctor atienden embarazadas,normal,pending,normal,0.012,info,reporte,info_horario,1
-no porde asistir a mi cita,pending,pending,pending,0.004,cita_cancelar,cita_pedir,cita_cancelar,0
-doctora me pueden pasar la cita a otra hora,pending,pending,pending,0.003,cita_cambiar,cita_cambiar,cita_pedir,1
-me mordió un perro desde el domingo,pending,urgent,urgent,0.995,reporte,reporte,reporte,0
-dr tengo escalofrios y me siento caliente necesito una ambulancia,pending,pending,pending,0.229,reporte,desconocido,reporte,0
-mi esoso perdió mcha sangre necesitamos traslado al hospitalll,urgent,pending,urgent,0.989,reporte,reporte,reporte,0
-por fvaor ayuda mi hermnao se cayó de una escalera y no se puedde mover desde hace 3 días puede venri alguen a la casa,urgent,pending,urgent,0.945,reporte,reporte,reporte,0
-doctora ok gracais,normal,pending,normal,0.003,agradecimiento,desconocido,agradecimiento,0
-disculpe cuánto cuesta la consulta,normal,pending,normal,0.003,info,cita_pedir,info,0
-mi recién nacido teine fiebre desde hace 3 días,urgent,urgent,pending,0.136,reporte,reporte,reporte,0
-dondeesta el consultorio,normal,pending,normal,0.005,info,cita_pedir,info,0
-buenas a mi mamá le late el coraznó muy rápido y le duele el pecho desde hace 3 días qué le puedo dar,urgent,urgent,urgent,0.424,reporte,reporte,reporte,1
-doonde esta el consultorio,normal,pending,normal,0.014,info,cita_pedir,info,0
-tenog un resfriado me pueden llamar,normal,normal,urgent,0.588,reporte,reporte,reporte,1
-tenggo escalofríos y me siento caliente tengo 23 años manden una ambulancia,pending,pending,pending,0.245,reporte,desconocido,reporte,0
-disculpe mi nieto se trago cloro (36 anos) me puedn marccar,urgent,pending,urgent,0.957,reporte,desconocido,reporte,0
-x favor ayuda mi esposa tiene una herda con pus desde esta madrugada que me pueddo tomar,pending,pending,urgent,0.377,reporte,reporte,reporte,1
-no me entra el aire desde hace 3 días tengo 75 años,urgent,pending,urgent,0.997,reporte,desconocido,reporte,0
-buenas a mi mamále dio un ataque y se cayó temblando desde ayer,urgent,pending,urgent,0.988,reporte,reporte,reporte,0
-no puedo mover el brazo ni la pierna de un lado desde el domingooo,urgent,pending,urgent,0.516,reporte,desconocido,reporte,1
-a una amiga le sangra la nariz desde esta mardugada llamenme por fvrrr,pending,pending,normal,0.158,reporte,reporte,reporte,1
-SIENTO QUE ME AHOGGO HACE RATO NECESITO UNA AMBULANCAAA,urgent,pending,urgent,0.709,reporte,desconocido,reporte,0
-a mi hermanno le dio un ataque y se cayó temblando hace rato tiene 14 años manden una ambulancia,urgent,pending,urgent,0.99,reporte,reporte,reporte,0
-me dio un ataque y me cai temblando,urgent,pending,urgent,0.998,reporte,reporte,reporte,0
-DOCTOR NO PUEDO MOVER EL BRAZO NI LA PIERNA DE UN LADO,urgent,pending,urgent,0.313,reporte,desconocido,reporte,0
-buenas tardes doctor mi abuelo quiere inforrmación de planificación familiar,normal,normal,normal,0.261,reporte,reporte,reporte,1
-MI VECINO NO PUEDE MOVER EL BRAZO NI LA PIERNA DE UN LADO VISITENME POR FVR,urgent,pending,urgent,0.701,reporte,desconocido,reporte,0
-hola ola dra,normal,pending,normal,0.01,saludo,desconocido,saludo,0
-buenas tardes dr quiero informacion de planificacion familiar,normal,normal,normal,0.028,reporte,reporte,reporte,1
-buen día mi vecna dice q quiere morirse dsde anoce,urgent,pending,urgent,0.856,reporte,desconocido,reporte,0
-teno escalofrios y me siento caliente hay forma de llvarlo al hospital,pending,pending,urgent,0.413,reporte,desconocido,reporte,1
-ME SIENTO MUY MAL DE ANIMO Y QUIERO HABLAR CON ALGUIENNN,pending,pending,urgent,0.633,reporte,desconocido,reporte,0
-tengo escaloríos y me sienot caliene me pueden llamar,pending,pending,pending,0.145,reporte,desconocido,reporte,0
-se cayó de un techo y no responnde,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
-mi abuela tiene escalofríos y se siente caliente (18 años) necesitamos traslado al hospital,pending,pending,urgent,0.332,reporte,desconocido,reporte,0
-buenas noches a una amiga le sangra la nariz (83 anos),pending,pending,normal,0.036,reporte,reporte,reporte,0
-perdón la molestia quiero un control del azúcar de mi suegro desdde hace una semana tiene 23 años,normal,pending,normal,0.029,reporte,reporte,reporte,0
-mi vecina tiene escalofrios y se siente caliente,pending,pending,pending,0.172,reporte,desconocido,reporte,0
-le modio un pero a mi hijo,pending,pending,pending,0.058,reporte,desconocido,reporte,0
-me sangra la nariz desde ayer,pending,pending,normal,0.033,reporte,reporte,reporte,0
-a mi nieto le dio un ataque y se cayo temblando hace como una hora q hago,urgent,pending,urgent,0.996,reporte,reporte,reporte,0
-ola gracias dr,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
-mi recién nacido teinefiebre desde en la mañana,urgent,pending,urgent,0.367,reporte,desconocido,reporte,1
-MI RECIENNACIDO TIENE FIEBRE,urgent,pending,pending,0.078,reporte,reporte,reporte,0
-perdon la molestia mi mama tiene escalofrios y se siente caliente (71 anos),pending,pending,urgent,0.319,reporte,reporte,reporte,0
+cuál es el costo de las medicinas,normal,normal,normal,0.0,info,medicamento,info,0
+buenas tardes doctor mi nuera se quemo la mano con la estufa desde en la manana,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+ganaste un premio,pending,normal,urgent,0.76,desconocido,info,reporte,0
+me siento muy mal de ánimo y quiero hablar con alguien,pending,pending,urgent,0.776,reporte,desconocido,reporte,0
+buenos dias me pueden paasr la cita a otra hora,pending,pending,pending,0.001,cita_cambiar,cita_cambiar,cita_cambiar,1
+buen dia necesito mas mi rectea,normal,pending,normal,0.008,medicamento,desconocido,medicamento,0
+me mordio un peror desde hace 3 dias,pending,urgent,urgent,0.998,reporte,reporte,reporte,0
+dr me mordio un perro,pending,urgent,urgent,0.998,reporte,reporte,reporte,0
+disculpe quiero información de planificación familiarrr,normal,normal,normal,0.025,reporte,reporte,reporte,1
+buen día,normal,normal,normal,0.027,saludo,saludo,desconocido,0
+buen dia,normal,normal,normal,0.027,saludo,saludo,desconocido,0
+"no sé qué hacer, mi papá se ve muy mal",pending,pending,pending,0.27,reporte,desconocido,reporte,0
+POR FVR AYUDA ENTENDIDO,normal,pending,pending,0.034,agradecimiento,reporte,desconocido,0
+el bebé tiene tos y no tiene fiebre,pending,normal,urgent,0.627,reporte,reporte,reporte,0
+MI NIETA TIENE ESCALOFRIOS Y SE SINETE CALIENTE,pending,pending,urgent,0.433,reporte,desconocido,reporte,1
+quiero morirme desde el domingo,urgent,pending,urgent,0.613,reporte,desconocido,reporte,0
+buenas tardes cual es el costo de una vacuna,normal,normal,normal,0.0,info,reporte,info,0
+donde esta el consultorio,normal,pending,normal,0.001,info,cita_pedir,info,0
+POR FAVOR AYUDA ME LATE EL CORZAON MUY RAPIDO Y ME DULE EL PECHO MANDEN UNA AMBULANCIA,urgent,pending,urgent,0.504,reporte,reporte,reporte,1
 CITA necesito otra hora para mi consulta,pending,pending,pending,0.0,cita_cambiar,cita_cambiar,cita_pedir,0
-quiero mroirme desde hace 3 dias,urgent,pending,normal,0.194,reporte,desconocido,reporte,0
-perdón la molestia mi comadre se cayó de una barda y se golpeó la cabeza dessde esta madrugada de 83 años,urgent,pending,urgent,0.983,reporte,reporte,reporte,0
-no puedo mover el brazo ni la pierna de un lado desde anoche tengo 23 años manden a un doctor,urgent,pending,urgent,0.424,reporte,desconocido,reporte,1
-buenos días tngo escalofríos y me siento caliente,pending,pending,pending,0.18,reporte,desconocido,reporte,0
-UN SENOR QUIERE INFORMACION DE PLANIFICACION FAMILIR DE 21 ANOSSS,normal,normal,urgent,0.332,reporte,reporte,reporte,1
-quiero un turon,pending,pending,pending,0.184,cita_pedir,cita_pedir,cita_pedir,1
-me siento muy mal de ánmo y quiero hablar con alguiennn,pending,pending,urgent,0.578,reporte,desconocido,reporte,1
-buen dia me cai de una barda y me golpee la cabza hace rato tengo 38 anos hablenme porfa,urgent,pending,urgent,0.983,reporte,reporte,reporte,0
-MI RECIEN NACIDO TIENE FIEEBRE DESDE HACE UNA SEMANAAA,urgent,urgent,pending,0.226,reporte,reporte,reporte,0
-me queme la mano con aceite desde hace 3 dias me pueden marcar,pending,pending,pending,0.003,reporte,desconocido,reporte,0
-mi yerno tiene escalofrios y se seinte caliente,pending,pending,urgent,0.386,reporte,desconocido,reporte,1
-me sangra la nariz dedse hace 3 dias que le puedo dar,pending,pending,normal,0.153,reporte,reporte,reporte,0
-buen día mi suegro se tragó gasolina (52 años),urgent,pending,urgent,0.982,reporte,desconocido,reporte,0
-ayuda por fvr,pending,pending,normal,0.081,desconocido,reporte,saludo,0
-buenas nches a mi papa le sangra la nariz,pending,pending,normal,0.037,reporte,reporte,reporte,0
-buenos días ok grax,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
-hola buenas le mordio un perro a mi compadre desde esta madrugada tiene 33 anos llaen al doctor,pending,pending,urgent,0.838,reporte,desconocido,reporte,0
-le mordió un peerro a una amiga (81 años),pending,pending,urgent,0.985,reporte,desconocido,reporte,0
-dotcor una amiga se trago cloro de 45 anos,urgent,pending,urgent,0.968,reporte,desconocido,reporte,0
-hola abrn los domingos,normal,pending,normal,0.015,info_horario,desconocido,reporte,1
-mi vecino se dio un gope en la rodila puede venir alguien a la casa,pending,pending,urgent,0.754,reporte,reporte,reporte,0
-mi vecino tiene un resfriado,normal,normal,pending,0.204,reporte,reporte,reporte,0
-CITA me pueden pasar la cita a otra hora,pending,pending,pending,0.0,cita_cambiar,cita_cambiar,cita_cambiar,1
-necsito cambiar mi consulta,pending,pending,pending,0.0,cita_cambiar,cita_pedir,cita_cambiar,0
-a mi abuela le dule la cintura,pending,pending,pending,0.001,reporte,desconocido,reporte,0
-BUENAS TARDES QUIERO INFOMACION DE PLANIFICACION FAMILIAR,normal,normal,normal,0.018,reporte,reporte,reporte,1
-buenas tardes doctor me late el corazon muy rappido y me duele el pecho desde ayer,urgent,urgent,pending,0.152,reporte,reporte,reporte,0
-mi reciién nacido tiene fiebre desde anoche,urgent,pending,pending,0.12,reporte,reporte,reporte,0
-PERDON LA MOLESTIA HAY CONSULTA HOY,normal,pending,pending,0.001,info_horario,cita_pedir,cita_pedir,0
-buen dia ola buenas tardes,normal,pending,normal,0.003,saludo,desconocido,saludo,0
-buenas nochhes me cai de una escalera y no me puedo mover,urgent,pending,urgent,0.993,reporte,reporte,reporte,0
-buenas tardes doctor un senor se cayo de una escalera y no se puuede mover desde el domingo tieen 33 anos,urgent,pending,urgent,0.918,reporte,reporte,reporte,0
-unsneor se trago colro desde el domingo como lo atiendo,urgent,pending,urgent,0.956,reporte,desconocido,reporte,0
-buenos dias a mi primo le late el corazon muy rapido y le dueele el pecho desde esta madrugada q le puedo dar,urgent,pending,urgent,0.598,reporte,reporte,reporte,1
-buensa tardes doctor buen día,normal,pending,normal,0.024,saludo,desconocido,saludo,0
-me duee mucho la panza,pending,pending,pending,0.011,reporte,desconocido,reporte,0
-hola doctra,normal,pending,normal,0.031,saludo,desconocido,saludo,0
-me dio un ataque y me caí temblando,urgent,pending,urgent,0.998,reporte,reporte,reporte,0
-cual es el costo de una vacuna,normal,normal,normal,0.0,info,reporte,info,0
-me dio un ataque y me cai temblando necesio una ambulancia,urgent,pending,urgent,0.99,reporte,reporte,reporte,0
-mi tia tiene un resfriado desde hace 3 dias necesitamos traslado al hospital,normal,normal,urgent,0.333,reporte,reporte,reporte,1
-CITA benas tardes no podre asistir a mi cita,pending,pending,pending,0.002,cita_cancelar,cita_pedir,cita_cancelar,0
-me mordio un perrro,pending,urgent,urgent,0.935,reporte,reporte,reporte,0
-me cai de una barda y me golpee la cabeza,urgent,pending,urgent,0.996,reporte,reporte,reporte,0
-abreen los dominos,normal,normal,normal,0.024,info_horario,info_horario,info_horario,1
-hola buuenas tardes,normal,pending,normal,0.006,saludo,desconocido,saludo,0
-ganaste un premiooo,pending,normal,urgent,0.666,desconocido,info,reporte,0
-no puedo mover el brazo ni la pierna de un lado que debo hacer,urgent,pending,urgent,0.622,reporte,desconocido,reporte,0
-buenas noches un seññor dice que quiere morirse desde hace 3 días cómo lo llevammos al hospital,urgent,pending,urgent,0.783,reporte,desconocido,reporte,0
-MIRECIEN NACIDO TIENE FIEBRE,urgent,pending,pending,0.099,reporte,reporte,reporte,0
-doctora me cai de una escaelra y no me puedo mover,urgent,pending,urgent,0.996,reporte,reporte,reporte,0
-mi vecino se trago gasollina,urgent,pending,urgent,0.982,reporte,desconocido,reporte,0
-mi hermana dice que quieere morirsse desde esta madrugadaaa,urgent,pending,urgent,0.874,reporte,desconocido,reporte,0
-buen dia me mordio un perro q le puedo dar,pending,urgent,urgent,0.988,reporte,reporte,reporte,0
-mi primo se dio un glope en la rodilla desde esta madrugada necesitamos traslado al hospital,pending,pending,urgent,0.587,reporte,reporte,reporte,1
-mi vecino quiere informacion de planificacion faimliar desde el domingo,normal,normal,urgent,0.52,reporte,reporte,reporte,1
-hola doctora,normal,normal,normal,0.015,saludo,saludo,desconocido,1
-me mordio un perro (36 anos) que debo hacer,pending,urgent,urgent,0.985,reporte,reporte,reporte,0
-cuánto cuesta la conslta,normal,pending,normal,0.012,info,cita_pedir,info,0
-me mordió un perro desde el domingo tengo 76 años,pending,urgent,urgent,0.983,reporte,reporte,reporte,0
-buenas noches tengo un resfriado,normal,normal,pending,0.092,reporte,reporte,reporte,1
-a una senora le late el corazon muy rapido y le duele el pecho dede hace dos dias llamenme x fvr,urgent,urgent,pending,0.162,reporte,reporte,reporte,0
-ME SAGNRA LA NARIZ TENGO 62 ANOS,pending,pending,normal,0.027,reporte,reporte,reporte,0
-tengo escalofríos y me siento caliente desde hace dos días,pending,pending,pending,0.107,reporte,desconocido,reporte,0
-no puedo mover el brazo ni la pierna de un lado,urgent,pending,urgent,0.416,reporte,desconocido,reporte,1
-mi esposo se quemó la mano con la estufa hace como una hora (27 años),pending,pending,pending,0.003,reporte,desconocido,reporte,0
-le mordio un perro a mi esposa desde en la manana de 46 anos,pending,pending,urgent,0.988,reporte,desconocido,reporte,0
-mi esposa quiere informacion de planificacion familiar desde ayer,normal,normal,urgent,0.413,reporte,reporte,reporte,1
-el bebé tiene tos y no tiene fiebreee,pending,normal,urgent,0.776,reporte,reporte,reporte,0
-x favor ayuda quiero morirme desde en la manana,urgent,pending,urgent,0.519,reporte,reporte,reporte,1
-tengoescalofríos y me siento caliente dsede hace dos días,pending,pending,pending,0.144,reporte,desconocido,reporte,0
-perdon la molestia quiero un control del azucar de mi papa (37 anoos) manden una ambulancia,normal,pending,normal,0.024,reporte,reporte,reporte,0
-hola buenas a mi neito no le entra el aire desde hace una semana,urgent,pending,urgent,0.992,reporte,desconocido,reporte,0
-dra mi prima se tago gasoolina,urgent,pending,urgent,0.452,reporte,desconocido,reporte,1
-docctor tengo un resfriado tengo 50 añosss,normal,normal,pending,0.149,reporte,reporte,reporte,0
-me late el corazon muy rapido y me duele el pecho desde hace dos dias,urgent,urgent,pending,0.13,reporte,reporte,reporte,0
-mi suegro tiene escalofrios y se seintecaliente q le puedo dar,pending,pending,urgent,0.641,reporte,desconocido,reporte,0
-tengo un resfrado,normal,normal,pending,0.137,reporte,reporte,reporte,0
-me sangra la nariz como lo llevamos al hospital,pending,pending,normal,0.09,reporte,reporte,reporte,0
-ok graxxx,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
-un niño tiene un resffriado (68 años) vengan a mi casa,normal,normal,pending,0.212,reporte,reporte,reporte,0
-TENGO UN RESFRIADO TENGO 47 AÑOS VENGAN A MI CASA,normal,normal,pending,0.246,reporte,reporte,reporte,0
-buenos días mi recién nacido tiene fiebre desde el domingo,urgent,urgent,pending,0.151,reporte,reporte,reporte,0
-MI VECINA QUIERE INFROMACION DE PLANIFICACION FAMILIAR,normal,normal,urgent,0.301,reporte,reporte,reporte,1
-HOLA DONDE ESTA EL CONSULTORIO,normal,pending,normal,0.002,info,cita_pedir,info,0
-mi vecina tiene escalofrios y se siente caliiente desde hace 3 dias tiene 24 anos,pending,pending,urgent,0.323,reporte,desconocido,reporte,0
-a mi abuelo no le entra el aire,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
-le dieorn un balzo a mi primo desde el domingo,urgent,urgent,urgent,0.545,reporte,reporte,reporte,1
-mi hija tiene un resfriado,normal,normal,pending,0.21,reporte,reporte,reporte,0
-buenas noches mi recién nacido tiene fiebre,urgent,urgent,pending,0.104,reporte,reporte,reporte,0
-atinden embarazadas,normal,pending,normal,0.053,info,reporte,reporte,1
-a mi nieto le sangra la nariz tiene 61 anos q me puedo tomar,pending,pending,normal,0.133,reporte,reporte,reporte,1
-mi recien naido tiene fiebre,urgent,pending,pending,0.087,reporte,reporte,reporte,0
-BUEN DÍA GRAX DR,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
-URG disculpe a un senor le late el corazon muy rapido y le duele el pechooo,urgent,urgent,urgent,0.592,reporte,reporte,reporte,1
-no puedo mver el brazo ni la pierna de un lado,urgent,pending,pending,0.121,reporte,desconocido,reporte,0
-ayuuda por favor,pending,pending,normal,0.127,desconocido,desconocido,desconocido,1
-mi mamá tieneun resfriado desde ayer,normal,normal,urgent,0.41,reporte,reporte,reporte,1
-tengo escalofrios y me siento caliente desde anche tengo 16 me pueden llamar,pending,pending,pending,0.273,reporte,desconocido,reporte,0
-MI COMADRE QUIERE INFORMACIÓN DE PLANIFICACIÓN FAMILIAR DE 60 AÑOS,normal,normal,normal,0.281,reporte,reporte,reporte,1
-mi recien nacido tiene fiebre vistienme por fvr,urgent,urgent,pending,0.179,reporte,reporte,reporte,0
-doctor mi abuela quiere informaicón de planificación familiar desde hace dos días,normal,normal,urgent,0.436,reporte,reporte,reporte,1
-x favor ayuda le mordió un perro a mi hija desde hace dos días,pending,pending,urgent,0.968,reporte,reporte,reporte,0
-a mi comadre le late el corazon muy rapido y le duele el pcho manden una ambulania,urgent,pending,pending,0.072,reporte,reporte,reporte,0
-tengo un resfriado desde anoche,normal,normal,pending,0.281,reporte,reporte,reporte,0
-buenas tardes dr mi abuelo se trago clloro de 12 anos,urgent,pending,urgent,0.917,reporte,desconocido,reporte,0
-le mordio un perro a una senora me pueden marcar,pending,pending,urgent,0.985,reporte,desconocido,reporte,0
-tengo escalofríos y me siento caliente desde en la mañana tengo 52 años,pending,pending,pending,0.25,reporte,desconocido,reporte,0
-buenas me morió un perro (77 años) manden a un doctor,pending,pending,urgent,0.662,reporte,desconocido,reporte,0
-quiero un contol de mi azucra desde anoche,normal,normal,normal,0.104,reporte,info,reporte,0
-quiero morirme hace como una hora tengo 77,urgent,pending,urgent,0.361,reporte,desconocido,reporte,1
-doctor mi hermana dice que quiere morirse visitenme por fvr,urgent,pending,urgent,0.952,reporte,desconocido,reporte,0
-disculpe mi recién nacdio tiene fiebre necesitamos traslado al hospital,urgent,pending,urgent,0.389,reporte,reporte,reporte,1
-hola a mi hijo le dio un ataque y se cayó temblndo,urgent,pending,urgent,0.991,reporte,reporte,reporte,0
-tengo escalofrrios y me siento caliente tengo 53 anos,pending,pending,pending,0.124,reporte,desconocido,reporte,0
-me late el crazon muy rapido y me duele el pecho desde ayer (73 anos),urgent,urgent,urgent,0.502,reporte,reporte,reporte,1
-mi nuerra teine un resfriado,normal,normal,urgent,0.537,reporte,reporte,reporte,1
-no me entra el aire tengo 42 años puedne venir a verlo,urgent,pending,urgent,0.976,reporte,desconocido,reporte,0
-tengo escalofrios y me siento caliente necesito una ambulancia,pending,pending,pending,0.248,reporte,desconocido,reporte,0
-mi prrimo quiere informacion de planificacion familiar desde anocheee,normal,normal,urgent,0.397,reporte,reporte,reporte,1
-me cai de una escaelra y no me puedo moover desde hace una semana tengo 74 necesito una ambulancia,urgent,pending,urgent,0.954,reporte,reporte,reporte,0
-mi esposa se quemó la mano con la estufa desde hace dos días vengan a mi casa,pending,pending,pending,0.003,reporte,desconocido,reporte,0
-hola mi nieto dice que quiere morirse de 74 años,urgent,pending,urgent,0.943,reporte,desconocido,reporte,0
-BUENAS TARDES DOCTOR MI RECIEN NACIDO TIENE FIEBRE DESDE EN LA MANANA,urgent,urgent,pending,0.117,reporte,reporte,reporte,0
-tengo un resfriado que hago,normal,normal,urgent,0.342,reporte,reporte,reporte,1
-BUEN DÍA HAY CONSULTA HOYYY,normal,pending,pending,0.001,info_horario,cita_pedir,cita_pedir,0
-DISCULPE LE MORDIÓ UN PERRO A MI SUEGRO (33 AÑOS),pending,pending,urgent,0.976,reporte,desconocido,reporte,0
-doctorra cuál es el costo de una vacuna,normal,normal,normal,0.001,info,reporte,info,0
-cuanto cuesta la consultaaa,normal,pending,normal,0.002,info,cita_pedir,info,0
-mi hermana tiene escalofríos y se siente calinte,pending,pending,pending,0.249,reporte,desconocido,reporte,0
-me mordió un peror,pending,urgent,urgent,0.997,reporte,reporte,reporte,0
-teengo un resfriao desde en la manana,normal,normal,urgent,0.509,reporte,reporte,reporte,1
-mi abuela no puede mover el brazo ni la pierna de un lado,urgent,pending,urgent,0.579,reporte,desconocido,reporte,1
-perdon la molestia me surgio algo y no pueod ir a mi cita,pending,pending,pending,0.035,cita_cancelar,cita_pedir,cita_cancelar,0
-por favor ayuda pruebaaa,pending,pending,pending,0.037,desconocido,reporte,desconocido,0
-buneas tardes doctor a mi niieto le snagra la nariz,pending,pending,normal,0.031,reporte,reporte,reporte,0
-URG A MI ESPOSO LE LATE EL CORAZON MUY RAPIDO Y LE DUELE EL PEHCO,urgent,urgent,pending,0.226,reporte,reporte,reporte,0
-a mi primo le sangra la nariz,pending,pending,normal,0.048,reporte,reporte,reporte,0
-buenas me sangra la nariz hace como una hora tengo 50 anos,pending,pending,normal,0.044,reporte,reporte,reporte,0
-mi suegra quiere información de planificación familiar,normal,normal,urgent,0.35,reporte,reporte,reporte,1
-mi recien naciod tienne fiebre,urgent,pending,pending,0.088,reporte,reporte,reporte,0
-me cai de una badra y me golpee la cabeza desde hace dos dias llamenme por favor,urgent,pending,urgent,0.936,reporte,reporte,reporte,0
-no se que hacer mi papa se ve muy mal,pending,pending,urgent,0.597,reporte,desconocido,reporte,1
-ola a mi prima le late el corazón muy ráipdo y le duele el pcehooo,urgent,pending,pending,0.061,reporte,reporte,reporte,0
-entendidooo,normal,normal,pending,0.041,agradecimiento,agradecimiento,desconocido,0
-a mi suegra le late el corazón muy rápido y le duele el pecho tiene 69 años cómo lo atiendo,urgent,urgent,pending,0.201,reporte,reporte,reporte,0
-perdón la molestia le mordió un prro ami hija (59 años) qué debo hacer,pending,pending,urgent,0.907,reporte,reporte,reporte,0
-mi yerno se qumó la mano con aceite desdde el domingo (37 años),pending,pending,pending,0.017,reporte,desconocido,reporte,0
-LE MORDIÓ UN PERRO A UN COMPAÑERO,pending,pending,urgent,0.986,reporte,desconocido,reporte,0
-buenas tardes dr hay consulta hoy,normal,pending,pending,0.001,info_horario,cita_pedir,cita_pedir,0
-mi compadre tene escalofríos y se siente caliente hace como una hora (81 años),pending,pending,urgent,0.538,reporte,desconocido,reporte,1
-tengo un resfriado dese ayer,normal,normal,pending,0.299,reporte,reporte,reporte,0
-hola buenas me dio un ataque y me cai temblando,urgent,pending,urgent,0.99,reporte,reporte,reporte,0
-mi hermana tine un resfriado llamennme x fvrrr,normal,normal,urgent,0.301,reporte,reporte,reporte,1
-por favro ayuda quiero informmación de planificación familiar desde en la mañana (20 años) cómo lo llevamos al hospital,normal,pending,urgent,0.327,reporte,reporte,reporte,1
-tengo escalofríos y me siento caliente,pending,pending,pending,0.083,reporte,desconocido,reporte,0
-mi hermano quiere información de planiicación familiar desde el domingo,normal,normal,urgent,0.458,reporte,reporte,reporte,1
-me late el corazón muy rápido y me dueel el pecho (48 años) me pueden marcar,urgent,pending,urgent,0.62,reporte,desconocido,reporte,0
-hola buenas ganaste un premio,pending,normal,normal,0.091,desconocido,info,desconocido,0
-le mordio un perro a mi hijo (27 aons),pending,pending,urgent,0.956,reporte,desconocido,reporte,0
-buen día mi suegro se cayó de una escalera y no se puede mover vengan a mi casa,urgent,pending,urgent,0.997,reporte,reporte,reporte,0
-buen dia mi primo se cayo de una escalera y no se puede mover desde ayer tiene 90 anos,urgent,pending,urgent,0.993,reporte,reporte,reporte,0
-a qué horaabren,normal,pending,normal,0.01,info_horario,desconocido,info_horario,0
-me modió un perro desde anoche tengo 22 años llámenme por fvr,pending,pending,urgent,0.81,reporte,desconocido,reporte,0
-doctor donde esta el consultoio,normal,pending,normal,0.025,info,cita_pedir,info,0
-URG hola bunas me late el corazón muy rápiddo y me duele el pceho hace rato,urgent,urgent,urgent,0.425,reporte,reporte,reporte,1
-mi primo quiere información de planificación familiar,normal,normal,urgent,0.305,reporte,reporte,reporte,1
-a mi espsoa le sangra la nariz,pending,pending,normal,0.044,reporte,reporte,reporte,0
-tengo escalofrios y me siento caliente dese esta madrugada,pending,pending,pending,0.228,reporte,desconocido,reporte,0
-buenas tardes entendido,normal,pending,pending,0.012,agradecimiento,desconocido,desconocido,0
-NO PUEDO MOVER EL BRAZO NI LA PIERNA DE UN LADO DEDE ANOCHE,urgent,pending,urgent,0.499,reporte,desconocido,reporte,1
-gnaste un premio,pending,normal,urgent,0.639,desconocido,info,reporte,0
-buenos dias hay consulta hoy,normal,pending,pending,0.001,info_horario,cita_pedir,cita_pedir,0
-me caí de una barda y me golpeé la caabeza desde ayer,urgent,pending,urgent,0.992,reporte,reporte,reporte,0
-le mordio un perro a mi hija tienne 58 anos mandne a un dr,pending,pending,urgent,0.933,reporte,desconocido,reporte,0
-mi primo tiene escalofríos y se siente caliente desde el domingo,pending,pending,urgent,0.342,reporte,desconocido,reporte,0
-a mi suegro le sangra la nariz qué hago,pending,pending,normal,0.1,reporte,reporte,reporte,0
-por favor ayuda mi nuera quiere informacion de planificacion familiar hablenme porfa,normal,pending,urgent,0.364,reporte,reporte,reporte,1
-no puedo mover el brazo ni la pierna de un lado me pueden llamar,urgent,pending,urgent,0.486,reporte,desconocido,reporte,1
-un nino tiene un resfridao de 14 anos,normal,normal,urgent,0.428,reporte,reporte,reporte,1
-necesito cambiar mi consutla,pending,pending,pending,0.004,cita_cambiar,cita_pedir,cita_cambiar,0
-me caí de una baarda y me golpeé la cabeza desde hace 3 días,urgent,pending,urgent,0.993,reporte,reporte,reporte,0
-perdón la molesstia cuánto cuesta la consulta,normal,pending,normal,0.006,info,cita_pedir,info,0
-dra una señora quiere información de planificación familiar (39 años) necesitamos traslado al hospital,normal,normal,urgent,0.403,reporte,reporte,reporte,1
-buenas tardes tengo escalofríos y me sieento caliente,pending,pending,pending,0.144,reporte,desconocido,reporte,0
-buenas tares mi nieto quiere información de planificación familiar tiene 35 años,normal,normal,normal,0.163,reporte,reporte,reporte,1
-quiero información de planificación familiar hace como una hora (87 años),normal,normal,normal,0.222,reporte,reporte,reporte,1
-un comapñero se tragó gasolina (19 años),urgent,pending,urgent,0.992,reporte,desconocido,reporte,0
-mi nuera no puede mover el brazo ni la pierna de un lado q le peudo dar,urgent,pending,urgent,0.702,reporte,desconocido,reporte,0
-mi abuelo dice que quiere morirse desde el domingo (47 anos) hay forma de llevarlo al hospital,urgent,pending,urgent,0.971,reporte,desconocido,reporte,0
-ola buenas mi recién nacido tene fiebre,urgent,urgent,pending,0.135,reporte,reporte,reporte,0
-una amiga tiene escalofrios y se seinte caliente manden una ambulancia,pending,pending,urgent,0.503,reporte,desconocido,reporte,1
-le mordió un perro a mi comadre llamen al doctor,pending,pending,urgent,0.986,reporte,desconocido,reporte,0
-ola buenas me pueden pasar la citaa otra hora,pending,pending,normal,0.029,cita_cambiar,cita_pedir,reporte,1
-HOLA BEUNAS DONDE ESTA EL CONSULTORIO,normal,pending,normal,0.004,info,cita_pedir,info,0
-me sangra la nariz desde hace una semana (84 anos),pending,pending,normal,0.145,reporte,reporte,reporte,0
-QUIERO INFORMACÓN DE PLANIFICACIÓN FAMILIAR (15 AÑOS) CÓMO LO ATIENDO,normal,normal,urgent,0.326,reporte,reporte,reporte,1
-por fvr ayuda mi esposa tiene escalofríos y se siente caliente,pending,pending,urgent,0.392,reporte,reporte,reporte,1
-doctora ola buenas tardes,normal,pending,normal,0.006,saludo,desconocido,saludo,0
-DOCTORA ME SANGRA LA NARIZ,pending,pending,normal,0.011,reporte,reporte,reporte,0
-"NO SE Q HACER, MI PAPA SE VE MUY MAL",pending,pending,urgent,0.597,reporte,desconocido,reporte,1
-mi recien nacido tiene fiebe,urgent,urgent,pending,0.202,reporte,reporte,reporte,0
-perdon la molestia quiero un control del azucar de mi tio hace como una hora necesitamos traslado al hospital,normal,pending,normal,0.037,reporte,reporte,reporte,0
-me peuden pasar la cita a otra hora,pending,pending,pending,0.004,cita_cambiar,cita_cambiar,cita_cambiar,1
-perdon la molestia tengo un resfriado desde hace dos dias tengo 49,normal,pending,pending,0.09,reporte,reporte,reporte,0
-cuanto cuesta la consulta,normal,pending,normal,0.002,info,cita_pedir,info,0
-perdon la molestia me pueden dar cita,pending,pending,pending,0.002,cita_pedir,cita_pedir,cita_pedir,1
-hay consulta hoyyy,normal,pending,pending,0.0,info_horario,cita_pedir,cita_pedir,0
-mi hija qiuere informacion de planificacion familiar puede venir alguien a la casa,normal,normal,urgent,0.341,reporte,reporte,reporte,1
-necesito otra hora para mi consulta,pending,pending,pending,0.002,cita_cambiar,cita_pedir,cita_pedir,1
-siento q me ahoog tengo 68 q debo hacr,urgent,pending,urgent,0.471,reporte,desconocido,reporte,1
-buenos días mi recién nacido tiene fiebre desde hace una semana hay forma de llevarlo al hospital,urgent,urgent,pending,0.248,reporte,reporte,reporte,0
-no puedo mover el brazoni la pierna de un lado (68 años) me pueden llamar,urgent,pending,urgent,0.75,reporte,desconocido,reporte,0
-doctroa mi recien nacido tiene fiebre desde en la manana,urgent,urgent,pending,0.182,reporte,reporte,reporte,0
-MI RECIEN NACIDO TEINE FIEBRE DESDE EN LA MANANA HABLENME POFA,urgent,urgent,pending,0.219,reporte,reporte,reporte,0
-dra a mi nieto le late el corazon muy rapido y le duele el pecho hace rato,urgent,urgent,pending,0.236,reporte,reporte,reporte,0
-buenas tengo escalofríos y me siento caliente,pending,pending,pending,0.054,reporte,desconocido,reporte,0
-DOCTOR CUAL ES EL COSTO DE UNA VACUNA,normal,normal,normal,0.0,info,reporte,info,0
-mi veecina dice que quiere morirse,urgent,pending,urgent,0.911,reporte,desconocido,reporte,0
-a una amiga leduele mucho la panza,pending,pending,pending,0.01,reporte,desconocido,reporte,0
-mi vecino tiene escalofrios y se siente caliente necesito una ambulancia,pending,pending,urgent,0.395,reporte,desconocido,reporte,1
-tengo un resfriado tngo 15 años,normal,normal,pending,0.144,reporte,reporte,reporte,0
-mi recién nacido tiene fiebbre desde el domingo,urgent,urgent,pending,0.143,reporte,reporte,reporte,0
-x favor ayuda hay consulta hoy,normal,pending,pending,0.002,info_horario,cita_pedir,cita_pedir,0
-MI RECIÉN NACIDO TIENE FIEBRE DSEDE ANOCHE,urgent,urgent,pending,0.172,reporte,reporte,reporte,0
-mi vecina tiene el azúcarbaja y le tiemblan las manos háblenme porfa,pending,pending,pending,0.009,reporte,desconocido,reporte,0
-x faor ayyuda entendido,normal,pending,normal,0.159,agradecimiento,desconocido,desconocido,1
-mi papá dice que quiere morirse puede venir alguien a la casaaa,urgent,pending,urgent,0.958,reporte,desconocido,reporte,0
-BUENAS TARDES DR OK GRAX,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
-buenas noches no puedo mover el brazo ni la pierna de un lado desde el domingo,urgent,pending,urgent,0.433,reporte,desconocido,reporte,1
-disculpe ola dra,normal,pending,normal,0.019,saludo,desconocido,saludo,0
-ya se accabo el tratamiento y neceito mas,normal,normal,urgent,0.38,medicamento,medicamento,medicamento,1
-beunas tardes doctor le dieron un balazo a miesposo desde en la mañana (78 años),urgent,urgent,urgent,0.465,reporte,reporte,reporte,1
-me sangra la nraiz desde en la mañana,pending,pending,pending,0.285,reporte,reporte,reporte,1
-mi recién nacido tiene fiebre desde en la mañana,urgent,urgent,pending,0.136,reporte,reporte,reporte,0
-"el door de pecho ya se me quito, solo quiero una revision",pending,pending,normal,0.009,reporte,reporte,reporte,0
-QUIERO INFORMACIÓN DEPLANIFICACIÓN FAMILIAR DESDE ESTA MADRUGADA TENGO 14,normal,pending,normal,0.17,reporte,desconocido,reporte,1
-disculpe quiero un control del azucra de mi hermana (48 anos),normal,pending,normal,0.009,reporte,desconocido,reporte,0
-no me entra el aire,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
-MI VECINA DICE Q QUIERE MORIRSE DSDE ESTA MADRUGADA TIENE 16 AÑOS,urgent,pending,urgent,0.927,reporte,desconocido,reporte,0
-doctor entendidooo,normal,normal,pending,0.042,agradecimiento,agradecimiento,desconocido,0
-mi hija quiere informacion de planificacion familiar,normal,normal,urgent,0.334,reporte,reporte,reporte,1
-quiero información de planificación familiar hace como una hora tenngo 62 años háblenme porfa,normal,normal,pending,0.27,reporte,reporte,reporte,1
-disculpe un niño se dio un golpe en la rodilla desde el domingo,pending,pending,urgent,0.368,reporte,reporte,reporte,0
-disculpe me surgio algo y no puedo ir a mi citaaa,pending,pending,pending,0.05,cita_cancelar,cita_pedir,cita_cancelar,0
-BUENAS TARDES ME LATE EL CORAZON MUY RAPIDO Y ME DUELE EL PECO (32 ANOS),urgent,pending,pending,0.009,reporte,reporte,reporte,0
-me siiento muy mal de animo y quiero hablar con alguien,pending,pending,urgent,0.821,reporte,desconocido,reporte,0
-mi esposa dice que quiere morirse,urgent,pending,urgent,0.98,reporte,desconocido,reporte,0
-un señor tiene un resfriado desde esta madrugada tiene 42 años,normal,normal,pending,0.14,reporte,reporte,reporte,0
-doctora memoordió un perro tengo 63 años,pending,pending,urgent,0.749,reporte,desconocido,reporte,0
-ME SANGRA LA NARRIZ,pending,pending,normal,0.074,reporte,reporte,reporte,1
-quiero morirme q hago,urgent,pending,urgent,0.501,reporte,desconocido,reporte,1
-a mi tia no le entra el aire desde hace dos dias,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
-mi hermana tiene escalofríos y se siente caliente desde ayer llámenme x favr,pending,pending,urgent,0.443,reporte,desconocido,reporte,1
-disculpe donde esta el consultorio,normal,pending,normal,0.003,info,cita_pedir,info,0
-ganaste un preio,pending,normal,urgent,0.563,desconocido,info,reporte,1
-mi esposa dice que quiere morirse desde esta madrugada,urgent,pending,urgent,0.974,reporte,desconocido,reporte,0
+le mordió un perro a mi prima,pending,pending,urgent,0.997,reporte,desconocido,reporte,0
+mi hermana se trago gasolian desde hace 3 dias,urgent,pending,urgent,0.993,reporte,desconocido,reporte,0
+tengo un resfriado desde hace 3 dias,normal,normal,pending,0.235,reporte,reporte,reporte,0
+CITA me surgio algo y no puedo ir a mi cita,pending,pending,pending,0.001,cita_cancelar,cita_pedir,cita_cancelar,0
+me siento muy mal de animo y quiero hablar con alguien,pending,pending,urgent,0.776,reporte,desconocido,reporte,0
+ME MORDIO UN PERRO DESDE HACE DOS DIAS TENGO 79 ME PUEDEN MARCAR,pending,urgent,urgent,0.973,reporte,reporte,reporte,0
+cuano cuesta la consulta,normal,pending,normal,0.004,info,cita_pedir,info,0
+el bebé tiene tos y no tinee fiebre,pending,normal,urgent,0.386,reporte,reporte,reporte,1
+mi tia tiene escalofrios y se siente caliente (65 anos),pending,pending,urgent,0.36,reporte,desconocido,reporte,0
+buenas quieo información de planificación familiar tengo 56 años vengan a mi casa,normal,normal,normal,0.124,reporte,reporte,reporte,1
+buen día mi vecian dice que quiere morirse desde ayer,urgent,pending,urgent,0.924,reporte,desconocido,reporte,0
+tengo un resfriado (72 anos),normal,normal,urgent,0.338,reporte,reporte,reporte,0
+tengo escalofrios y me siento caliente,pending,pending,pending,0.145,reporte,desconocido,reporte,0
+mi aubela tiene un resfriado desde esta madrugada de 20 anosss,normal,normal,pending,0.252,reporte,reporte,reporte,0
+mi compadre quiere informacion de planiificacion famiilar de 27 anos,normal,normal,normal,0.219,reporte,reporte,reporte,1
+no sé q hacer mi papá se ve muy mal,pending,pending,pending,0.27,reporte,desconocido,reporte,0
+cual es el costo de una vcauna,normal,normal,normal,0.002,info,reporte,info,0
+buenas tengo un resfriado (27 anos))),normal,normal,pending,0.167,reporte,reporte,reporte,0
+a mi tio le sangra la nariz hace ratooo,pending,pending,normal,0.151,reporte,reporte,reporte,0
+disculpe buen dia,normal,pending,normal,0.031,saludo,desconocido,desconocido,0
+disculpe hay consuulta hoy,normal,pending,pending,0.003,info_horario,cita_pedir,cita_pedir,0
+buenas quiero anular mi cita,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+buen dia mi vecina tiene un resfriado hace como una hora pueden venir a verlo,normal,normal,pending,0.289,reporte,reporte,reporte,0
+mi hija dice que quiere morrise me pueden marcar,urgent,pending,urgent,0.954,reporte,desconocido,reporte,0
+necesito cambiar mi consulta,pending,pending,pending,0.0,cita_cambiar,cita_pedir,cita_cambiar,0
+sieento q me ahogo q hago,urgent,urgent,urgent,0.586,reporte,reporte,reporte,1
+disculpe mi recién nacido tiene fiebre pueden venir a verol,urgent,urgent,pending,0.15,reporte,reporte,reporte,0
+bueons dias le mordio un perro a mi prima desde esta madrugada,pending,pending,urgent,0.956,reporte,desconocido,reporte,0
+buenos días me caí de una barda y me golpeé la cabeza desde ayer,urgent,pending,urgent,0.995,reporte,reporte,reporte,0
+quiero anular mi cita,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+tnego escalofrios y me siento caliente desde hace una semana tengo 13,pending,pending,pending,0.284,reporte,desconocido,reporte,0
+tengo un resfriado hace como una hora tengo 89 que debo hacer,normal,normal,urgent,0.336,reporte,reporte,reporte,0
+ayuda por favor,pending,pending,normal,0.09,desconocido,reporte,saludo,1
+me siento muy mal de ánimo y quiero hablra con alguien,pending,pending,urgent,0.39,reporte,desconocido,reporte,1
+tengo un resfriadooo,normal,normal,pending,0.116,reporte,reporte,reporte,0
+disculpe tengo escalofrios y me siento caliente desde en la manana,pending,pending,urgent,0.353,reporte,desconocido,reporte,0
+por fvr ayuda tengo escalfrios y me siento caliente vengan a mi casa,pending,pending,urgent,0.445,reporte,reporte,reporte,1
+me late el corazón muy rápiod y me duele el pecho desde ayer manden a un dcotor,urgent,urgent,urgent,0.428,reporte,reporte,reporte,1
+buenas mi recien nacido tienne fiebre desde hace 3 dias hay forma de llevarlo al hospital,urgent,urgent,pending,0.217,reporte,reporte,reporte,0
+me mordió un perro q le puedo dar,pending,urgent,urgent,0.998,reporte,reporte,reporte,0
+mi recien nacido tiene fibre,urgent,urgent,pending,0.067,reporte,reporte,reporte,0
+ME SURGIO ALGO Y NO PUEDO IR A MI CITA,pending,pending,pending,0.024,cita_cancelar,cita_pedir,cita_cancelar,0
+a mi nieto le late el corazon muy rapido y le duele el pecho desde esta madrugada tiene 51 anos peude venir alguien a la casa,urgent,urgent,pending,0.242,reporte,reporte,reporte,0
+no puedo mover el braoz ni la peirna de un lado,urgent,pending,urgent,0.744,reporte,desconocido,reporte,0
+mi hermaa tiene escalofrios y se siente caliente desed el domingo,pending,pending,urgent,0.546,reporte,desconocido,reporte,1
+tengo escalofríos y me siento caliente puede venir alguien a la casa,pending,pending,urgent,0.472,reporte,desconocido,reporte,1
+me siento muy mal de animo y quiero hbalar con alguien,pending,pending,urgent,0.505,reporte,desconocido,reporte,1
+una amiga quire informacion de planificacion familiar hace rato q hago,normal,normal,urgent,0.392,reporte,reporte,reporte,1
+mi nuera se trago gasolina (66 ans),urgent,pending,urgent,0.992,reporte,desconocido,reporte,0
+ayudda por favorrr,pending,pending,normal,0.101,desconocido,reporte,saludo,0
+perdón la molestia cuánto cuesta la consulta,normal,pending,normal,0.002,info,cita_pedir,info,0
+a mi mama no le etnra el aire me pueden llamar,urgent,pending,urgent,0.998,reporte,desconocido,reporte,0
+ola buenas tardees,normal,pending,normal,0.006,saludo,desconocido,saludo,0
+a mi hermano le sangra la nariz desde hace dos dias necesitamos traslado al hospital,pending,pending,pending,0.158,reporte,reporte,reporte,1
+mi hija tiene una herida que no cierra,pending,pending,urgent,0.702,reporte,info_horario,reporte,0
+buenas tardes dr donde esta el consultoriooo,normal,pending,normal,0.002,info,cita_pedir,info,0
+LE MORDIO UN PERRO A MI TIO,pending,pending,urgent,0.998,reporte,desconocido,reporte,0
+ayuda por fvr,pending,pending,normal,0.102,desconocido,reporte,desconocido,1
+me sietno muy mal de ánimo y quiero hablar con alguien,pending,pending,urgent,0.63,reporte,desconocido,reporte,0
+BUEN DIA MI VECINA TIENE UN RESFRIADO DESDE HACE DOS DIAS TIENE 80 ANOS,normal,normal,pending,0.113,reporte,reporte,reporte,0
+tengo el auzcar baja y me tiemblan las manos puede venir alguien a la casa,pending,pending,pending,0.019,reporte,desconocido,reporte,0
+hola doctora,normal,normal,normal,0.008,saludo,saludo,desconocido,0
+cuanto cuesta la consutla,normal,pending,normal,0.006,info,cita_pedir,info,0
+por fvr ayuda necesito más mi receta,normal,pending,normal,0.002,medicamento,medicamento,medicamento,0
+mi esposa tiene un resfriado hace rato,normal,normal,urgent,0.365,reporte,reporte,reporte,0
+me seinto muy mal de animo y quero hablar con alguien,pending,pending,urgent,0.68,reporte,desconocido,reporte,0
+quiero morirme hace rato,urgent,pending,urgent,0.568,reporte,desconocido,reporte,1
+entendido,normal,normal,pending,0.016,agradecimiento,agradecimiento,desconocido,0
+BUENAS TARDES DR MI ESPOSO DICE QUE QUERE MORIRSE,urgent,pending,urgent,0.883,reporte,desconocido,reporte,0
+"el dolor de pecho ya se me quitó, solo quiero una revisión",pending,urgent,normal,0.002,reporte,reporte,reporte,0
+CITA no pdore asistir a mi cita,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,1
+tengo un resfriado desde el domingo,normal,normal,urgent,0.334,reporte,reporte,reporte,0
+BUENOS DIASME QUEME LA MANO CON ACEITE HAY FORMA DE LLEVARLO AL HOSPITALLL,pending,pending,pending,0.007,reporte,desconocido,reporte,0
+PRDON LA MOLESTIA HAY CONSULTA HOY,normal,pending,pending,0.001,info_horario,cita_pedir,cita_pedir,0
+atienedn embarazadas,normal,pending,normal,0.033,info,reporte,reporte,1
+le mordió un perro a mi papá me pueden marcar,pending,pending,urgent,0.995,reporte,desconocido,reporte,0
+no puedo mover el brazo ni la pierna de un ladooo,urgent,pending,pending,0.279,reporte,desconocido,reporte,0
+tengo un resfriado hace rato tengo 15,normal,normal,urgent,0.327,reporte,reporte,reporte,0
+el bebe tiene tos y no tiene fiebre,pending,normal,urgent,0.627,reporte,reporte,reporte,0
+doctor tengo escalofrios y me siento caliente tengo 90 anos pueden venir a verlo,pending,pending,pending,0.236,reporte,desconocido,reporte,0
+un niño tiene escalofríos y se siente caliente de 64 años,pending,pending,urgent,0.465,reporte,desconocido,reporte,1
+buen día hay consulta hoy,normal,pending,pending,0.0,info_horario,cita_pedir,cita_pedir,0
+"el dolro de pecho ya se me quito, solo quiero una revision",pending,pending,normal,0.002,reporte,reporte,reporte,0
+buenas quiero morirme tengo 88,urgent,pending,normal,0.153,reporte,desconocido,reporte,0
+hola atienden embarazadas,normal,pending,normal,0.003,info,reporte,info_horario,0
+no sé qué hacer mi papá se ve muy mal,pending,pending,pending,0.27,reporte,desconocido,reporte,0
+le mordio un perro a mi tia desde hace dos dias,pending,pending,urgent,0.992,reporte,desconocido,reporte,0
+tengo escalofrios y me sienot claiente,pending,pending,urgent,0.438,reporte,desconocido,reporte,1
+perón la molestia cuál es el costo de una vacuna,normal,pending,normal,0.0,info,reporte,info,0
+buenas noches le dieron un balazo a mi nuera tiene 78 anos puede venir alguien a la casa,urgent,urgent,urgent,0.417,reporte,reporte,reporte,1
+UN NINO SE QUEMO LA MANO CON ACEITE DESDE HACE 3 DIAS DE 41 ANOS QUE HAGO,pending,pending,pending,0.004,reporte,desconocido,reporte,0
+me queme la mano con aceite,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+buen dia perdi mucha snagre tengo 90 anos,urgent,pending,urgent,0.978,reporte,reporte,reporte,0
+perdon la molestia me dio un ataque y me cai temlbando desde esta madrugada,urgent,pending,urgent,0.995,reporte,reporte,reporte,0
+hola dra,normal,pending,normal,0.007,saludo,desconocido,desconocido,0
+cual es el costo de las medicinas,normal,normal,normal,0.0,info,medicamento,info,0
+DOCTOR OK GRAX,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
+una amia no puede mover el brazo ni la pierna de un lado,urgent,pending,urgent,0.511,reporte,desconocido,reporte,1
+MI NIETO QUIERE INFORMACION DE PLANIFICACION FAMILIAR ME PUEDEN MARCAR,normal,normal,urgent,0.385,reporte,reporte,reporte,1
+BUENDIA ME MORDIO UN PERRO DESDE ANOCHE (84 ANOS),pending,urgent,urgent,0.979,reporte,reporte,reporte,0
+mi prima sesiente mareeado de 16 anos,pending,urgent,pending,0.139,reporte,reporte,reporte,0
+mi suegra quiere informacion de planificacion familiar,normal,normal,normal,0.273,reporte,reporte,reporte,1
+LE DIERON UN BALAZO A UNA AMIGA DESDDE HACE DOS DIAS (14 ANOS),urgent,urgent,urgent,0.517,reporte,reporte,reporte,1
+a mi tía no le entra el aire de 18 años,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+a mi hermano le sangra la nariz desde hace una semnaa tiene 82 anos pueden venir a velo,pending,pending,pending,0.213,reporte,reporte,reporte,1
+mi recién nacdio tiene fiebre,urgent,pending,pending,0.293,reporte,reporte,reporte,0
+LE MORDIO UN PERROA MI VECINO DESDE HACE 3 DIAS,pending,pending,urgent,0.994,reporte,desconocido,reporte,0
 grax,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
-bunas mi pimo se tragó gasolina llamen al doctor,urgent,pending,urgent,0.97,reporte,desconocido,reporte,0
-buenos dias mi recien nacido tiene fiebe,urgent,urgent,pending,0.171,reporte,reporte,reporte,1
-mi yeno se quemo la mano con la estufa desde hace dos diasss,pending,pending,pending,0.001,reporte,desconocido,reporte,0
-tengo un resfriado me pueden marcar,normal,normal,pending,0.281,reporte,reporte,reporte,0
-QUIERO UN CONTROL DEL AZÚCRA DE MI HIJO (48 AÑOS) ME PUEDEN MARCAR,normal,pending,normal,0.036,reporte,desconocido,reporte,0
-ME MORDIO UN PERRO DESDE EN LA MANAAN TENGO 27,pending,urgent,urgent,0.955,reporte,reporte,reporte,0
-le mordio un perro a un senor hace como una hora,pending,pending,urgent,0.981,reporte,desconocido,reporte,0
-mi recien naicdo tiene fiebre,urgent,pending,pending,0.135,reporte,reporte,reporte,0
-buenos días me dio un ataque y me caí temblando desde esta madrugada,urgent,pending,urgent,0.988,reporte,reporte,reporte,0
-hola hay consulta hoy,normal,pending,pending,0.001,info_horario,cita_pedir,cita_pedir,0
-disculpe tengo una heirda conpus desde en la manaana,pending,pending,pending,0.288,reporte,reporte,reporte,1
-por favor ayuda cuáles el costo de una vacuna,normal,pending,normal,0.002,info,reporte,info,0
-mi nuera dice que quiere morirse madnen a un dr,urgent,pending,urgent,0.949,reporte,desconocido,reporte,0
-a mi hermana le sangra la nariz desde en la manana como lo llevamos al hospital,pending,pending,normal,0.255,reporte,reporte,reporte,1
-buen día mi suego se quemó la mano con aceite desde esta madrugada,pending,pending,pending,0.007,reporte,desconocido,reporte,0
-A MI NUERA LE SANGRA LA NARIZ NECESITO UNA AMBULANCIA,pending,pending,normal,0.091,reporte,reporte,reporte,1
-buenas noches mi compadre tiene un resfriado (16 anos) hay forma de llevarlo al hospital,normal,normal,urgent,0.34,reporte,reporte,reporte,1
-tengo escalofríos y me siento caliente desde hace dos días (18 años) llámenme por favor,pending,pending,pending,0.237,reporte,desconocido,reporte,0
-doctor me mordio un perro (17 anos) visitenme por fvr,pending,urgent,urgent,0.974,reporte,reporte,reporte,0
-mi compadre perdió mucha sanngre llamen al dooctor,urgent,pending,urgent,0.984,reporte,reporte,reporte,0
-mi vecino tiene un resfriado desde el domingo visitenme x fvr,normal,normal,urgent,0.417,reporte,reporte,reporte,1
+mi abuela se trago gasolina (44 anos))),urgent,pending,urgent,0.998,reporte,desconocido,reporte,0
+me dieron un balazo manden una ambulnacia,urgent,urgent,urgent,0.539,reporte,reporte,reporte,1
+por fvr ayuda quiero morirme desde hace dos dias,urgent,pending,urgent,0.325,reporte,reporte,reporte,1
+DRA ME QUEMÉ LA MANO CON ACIETE,pending,pending,pending,0.005,reporte,desconocido,reporte,0
+hay consulta hoy,normal,pending,pending,0.0,info_horario,cita_pedir,cita_pedir,0
+CITA buenas tardes dr quiero anular mi citaaa,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+hola buenas a mi primo le dio un ataque y se cayo temlando como lo llevmos al hospital,urgent,pending,urgent,0.983,reporte,reporte,reporte,0
+tenngo escalofrios y me seinto caliente desde anoche (48 anos),pending,pending,urgent,0.527,reporte,desconocido,reporte,1
+me cai de una barda y me golpee la cabeza hace como una hora necesitamos traslado al hospitalll,urgent,pending,urgent,0.988,reporte,reporte,reporte,0
+quiero morire desde hace dos días,urgent,pending,urgent,0.626,reporte,desconocido,reporte,0
+un compañero dice que quiere morirse,urgent,pending,urgent,0.963,reporte,desconocido,reporte,0
+"el dolor de peho ya se me quitó, solo quiero una revisión",pending,pending,normal,0.002,reporte,reporte,reporte,0
+buen dia una amiga quiere informaicon de planificacion familiar que debo hacer,normal,normal,pending,0.23,reporte,reporte,reporte,1
+MI TIA TIENE UN RESFRIADO DESDE EN LA MANANA,normal,normal,urgent,0.321,reporte,reporte,reporte,0
+por favor ayuda atienden embarazadas,normal,pending,normal,0.017,info,reporte,info,1
+mi tio tiene un resfriado hace como una hora,normal,normal,pending,0.283,reporte,reporte,reporte,0
+BUENAS TARDES DOCTOR UN COMPANERO SE CAYO DE UNA BARDA Y SE GOLPO LA CABEZA DESDE ESTA MADRUGADA TIENE 41 ANOS,urgent,pending,urgent,0.892,reporte,reporte,reporte,0
+no puedo mover el brazo ni la pierna de un lado teno 51,urgent,pending,pending,0.224,reporte,desconocido,reporte,0
+buenas me late el corazón muy rápido y me duele el pecho desde ayer q le puedo dar,urgent,urgent,pending,0.271,reporte,reporte,reporte,0
+buen dia ok grax,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
+buenas no podré asistir a mi cita,pending,pending,pending,0.006,cita_cancelar,cita_pedir,cita_cancelar,0
+buenas no pueedo mover el brazo ni la pierna de un lado desde hace 3 dias tengo 56 anos,urgent,pending,pending,0.111,reporte,desconocido,reporte,0
+MI RECIEN NCAIDO TIENE FIEBRE,urgent,pending,pending,0.052,reporte,reporte,reporte,0
+ME PUEEN DAR CITA,pending,pending,pending,0.0,cita_pedir,cita_pedir,cita_pedir,1
+por favor ayuda necesito surtir las pastillas de la diabetes,normal,pending,normal,0.0,medicamento,medicamento,medicamento,0
+buenos dias una senora tiene escalofrios y se siente caliente q me puedo tomar,pending,pending,urgent,0.434,reporte,desconocido,reporte,1
+tengo un resfriado desde ayer,normal,normal,pending,0.259,reporte,reporte,reporte,0
+el dolor de pecho ya se me quitóó solo quiero una revisión,pending,urgent,normal,0.004,reporte,reporte,reporte,0
+mi hermana se traggo cloro tiene 18 anos,urgent,pending,urgent,0.684,reporte,desconocido,reporte,0
+me sangra la narriz q me puedo tomar,pending,pending,normal,0.139,reporte,reporte,reporte,0
+a mi abuela le dio un ataqque y se cayo temblando,urgent,pending,urgent,0.998,reporte,reporte,reporte,0
+no puedo mover el brazo ni la pierna de un lado desde ayer tengo 80 años,urgent,pending,urgent,0.31,reporte,desconocido,reporte,0
+CITA quiero anular mi cita,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+quiero informacion de planificacion familiar desde hace una semana vengan a mi casa,normal,normal,normal,0.209,reporte,reporte,reporte,1
+mi hermana tiene un resfriado desde el domingo,normal,normal,pending,0.277,reporte,reporte,reporte,0
+doctor a un companero le sangra la nariz necesitamos traslado al hospital,pending,pending,normal,0.079,reporte,reporte,reporte,0
+me cai de una escalera y no me puedo mover,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+x favor ayuda abren los domingos,normal,pending,normal,0.008,info_horario,info_horario,info_horario,0
+BENAS NOOCHES HOLA DOCTORA,normal,pending,normal,0.013,saludo,desconocido,saludo,0
+no me entra el aire que debo hacer,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+no se que hacer mi papa se ve muy mal,pending,pending,pending,0.27,reporte,desconocido,reporte,0
+disculpe mi recien nacido tiene fiebre,urgent,urgent,pending,0.098,reporte,reporte,reporte,0
+mi sueegro se cayó de una barda y se golpeó la cabeza desde ayer,urgent,pending,urgent,0.995,reporte,reporte,reporte,0
+le mordió un perro a mi vecino tiene 14 años háblenme porfa,pending,pending,urgent,0.987,reporte,desconocido,reporte,0
+MI COMADRE TINEE UN RESFRIADO DESDE EN LA MANANA,normal,normal,urgent,0.441,reporte,reporte,reporte,1
+por favor ayuda tengo un resfriado (57 años))),normal,pending,urgent,0.349,reporte,reporte,reporte,1
+docctor me cai de una escalera y no me puuedo mover,urgent,pending,urgent,0.996,reporte,reporte,reporte,0
+mi yerno tiene escalofríos y se siente caliente desde anoche,pending,pending,pending,0.218,reporte,desconocido,reporte,0
+por fvr ayuda tengo escalofrios y me siento caliente tengo 75 anos necesitamos traslado al hospital,pending,pending,urgent,0.324,reporte,reporte,reporte,0
+"EL DLOR DE PECHO YA SE ME QUITÓ, SOLO QUIERO UNA REVISIÓN",pending,pending,normal,0.002,reporte,reporte,reporte,0
+buenas tardes doctor mi esposa se quemo la mano con aceite que hago,pending,pending,pending,0.003,reporte,desconocido,reporte,0
+mi prima tiene el azúcar bajay le tiemblan las manos,pending,normal,pending,0.0,reporte,reporte,reporte,0
+una senora se trago clorooo,urgent,pending,urgent,0.998,reporte,desconocido,reporte,0
+bueenas noches buen dia,normal,pending,normal,0.008,saludo,desconocido,saludo,0
+TENGO UN RESFRIADO DESDE ANOCHE TENGO 56,normal,normal,pending,0.276,reporte,reporte,reporte,0
+hola buenas tardes,normal,normal,normal,0.006,saludo,saludo,saludo,1
+mi abuelo tiene escalofrios y se siente caliente desde hace una semana,pending,pending,pending,0.205,reporte,desconocido,reporte,0
+mi papa tiene el auzcar baja y le tiemblan las manos desde el domingo tiene 63 anos,pending,pending,pending,0.011,reporte,desconocido,reporte,0
+me dio un atauqe y me cai temblando necesito una ambulancia,urgent,pending,urgent,0.988,reporte,reporte,reporte,0
+me pueden dar citaaa,pending,pending,pending,0.0,cita_pedir,cita_pedir,cita_pedir,1
+a mi hermano le dio un ataque y se cayo temblando desde anoche de 53 anos,urgent,pending,urgent,0.997,reporte,reporte,reporte,0
+a mi comadre le late el corazon muy rapido y le duele el pecho desde hace 3 dias,urgent,urgent,pending,0.269,reporte,reporte,reporte,0
+disculpe mi papa perdio muha sangre,urgent,pending,urgent,1.0,reporte,reporte,reporte,0
+buen día mi recién nacido tiene fiebre,urgent,urgent,pending,0.069,reporte,reporte,reporte,0
+dónde está el consultorio,normal,pending,normal,0.001,info,cita_pedir,info,0
+ok grax,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
+NO PUDO MOVER EL BRAZO NI LA PIERNA DE UN LADO,urgent,pending,pending,0.094,reporte,desconocido,reporte,0
+doctor le mordió un perro a mi yerno desde anoche hábleenme porfaaa,pending,pending,urgent,0.972,reporte,desconocido,reporte,0
+a mi suegro le sangra la nariz me pueden llamar,pending,pending,normal,0.141,reporte,reporte,reporte,1
+mi prima tiene escalofríos y se siente caliente,pending,pending,pending,0.177,reporte,desconocido,reporte,0
+un compañero tiiene un resfriado desde ayer cómo lo llevamos al hospital,normal,normal,urgent,0.557,reporte,reporte,reporte,1
+cuánto cuesta la consulta,normal,pending,normal,0.001,info,cita_pedir,info,0
+le mordio un prro a una amiga hace como una hora,pending,pending,urgent,0.976,reporte,desconocido,reporte,0
+UNA AMIGA TIENE UNA HERIDA QUE NO CIERRA DE 22 ANOS LLAMEN AL DOCTOR,pending,pending,urgent,0.797,reporte,info_horario,reporte,0
+mi recien nacido tienne fiebre desde esta madrugada,urgent,urgent,pending,0.147,reporte,reporte,reporte,0
+ME SEINTO MUY MAL DE ÁNIMO Y QUIERO HABLAR CON ALGUUIEN,pending,pending,urgent,0.667,reporte,desconocido,reporte,0
+me late el corazon muy rapdo y me duele el pecho me pueden llamar,urgent,urgent,pending,0.262,reporte,reporte,reporte,0
+mi tio tiene un resfriado tiene 57 anos,normal,normal,pending,0.234,reporte,reporte,reporte,0
+mi recién nacido tiene fiebre hace rato háblenme porfa,urgent,urgent,pending,0.25,reporte,reporte,reporte,0
+MI VECINO TIENE UN RESFRIADO NECESIOT UNA AMBULANCIA,normal,normal,pending,0.255,reporte,reporte,reporte,0
+disculpe me quemé la mano con aceite,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+buens dias mi papa se trago cloro tiene 43 anos hablenme porfa,urgent,pending,urgent,0.978,reporte,desconocido,reporte,0
+a mi yero le sangra la nariz,pending,pending,normal,0.045,reporte,reporte,reporte,0
+quiero morirmeee,urgent,pending,normal,0.105,reporte,desconocido,reporte,0
+tengo escalofrios y me sinto caliente,pending,pending,urgent,0.36,reporte,desconocido,reporte,0
+mi recién nacido tiene fiebre puede veenir alguien a la casa,urgent,urgent,pending,0.16,reporte,reporte,reporte,0
+DR MI RECIÉN NCAIDO TIENE FIEBRE VENGAN A MI CASA,urgent,pending,pending,0.136,reporte,reporte,reporte,0
+no me entra el aire dsede en la mañana,urgent,pending,urgent,0.998,reporte,desconocido,reporte,0
+MI PAPÁ TIENE ESCALOFRÍOS Y SE SIENTE CALIENTE (88 AÑSO),pending,pending,pending,0.275,reporte,desconocido,reporte,0
+quiero morirme,urgent,pending,normal,0.105,reporte,desconocido,reporte,0
+buen día no me enra el aire desde el domingo,urgent,pending,urgent,0.998,reporte,desconocido,reporte,0
+perdón la molestia me sangra la nariz desdde hace 3 días (35 años),pending,pending,normal,0.079,reporte,reporte,reporte,0
+perdon la molestia mi comadre tiene un resfriado q debo hacer,normal,pending,urgent,0.335,reporte,reporte,reporte,1
+tegno un resfriado desde esta madrugadaaa,normal,normal,urgent,0.545,reporte,reporte,reporte,1
+mi nieto se tragó cloro,urgent,pending,urgent,0.998,reporte,desconocido,reporte,0
+buen dia mi vecina tiene escalofrios y se siente cailente desde anoche,pending,pending,urgent,0.424,reporte,desconocido,reporte,1
+CITA no podre asistir a mi cita,pending,pending,pending,0.001,cita_cancelar,cita_pedir,cita_cancelar,0
+doctor no me enra el aire,urgent,pending,urgent,0.998,reporte,desconocido,reporte,0
+perdón la molestia mi hermana tiene escalofríos y se sieente caliente desde ayer cómo lo atiendo,pending,pending,urgent,0.567,reporte,reporte,reporte,1
+mi mama quiiere informacion de planificacion familiar desde en la manana tiene 15 anos necesitamos traslado al hospital,normal,normal,urgent,0.389,reporte,reporte,reporte,1
+CITA quiero anularmi cita,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+a mi tía le dio un ataque y se cayó temblando,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+perdon la molestia donde esta el consultorio,normal,pending,normal,0.002,info,cita_pedir,info,0
+buen día quiero información de planificación familiar desde en la mañana tengo 75,normal,normal,normal,0.114,reporte,reporte,reporte,1
+me surio algo y no puedo ir a mi cita,pending,pending,pending,0.017,cita_cancelar,cita_pedir,cita_cancelar,0
+le dieron un balazo a mi hijo desde ayer de 55 anos q debo hacer,urgent,urgent,urgent,0.565,reporte,reporte,reporte,1
+a mi hermano le sangra la nariz de 74 anosss,pending,pending,normal,0.112,reporte,reporte,reporte,0
+cuanto cueta la consulta,normal,pending,normal,0.0,info,cita_pedir,info,0
+ola buenas mi nuera se cayo de una barda y se golpeo la cabeza dese hace dos dias,urgent,pending,urgent,0.99,reporte,reporte,reporte,0
+buenos dias quiero anular mi cita,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+doctor me queme la mano con aceite,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+mi abuelo tiene un resfriado hace ratooo,normal,normal,pending,0.23,reporte,reporte,reporte,0
+una amiga quiere informacion de planificacion familiar tiene 53 anos pueden venir a verlo,normal,normal,pending,0.2,reporte,reporte,reporte,1
+me sangra la nriz desde esta madrugada qué me puedo tomar,pending,pending,urgent,0.367,reporte,reporte,reporte,1
+perdón la molestia tengo un resfriado me puden marcar,normal,pending,pending,0.277,reporte,reporte,reporte,0
+hay connsulta hoy,normal,pending,pending,0.002,info_horario,cita_pedir,cita_pedir,0
+hola buenas a mi espsoo le dule el hombro,pending,pending,pending,0.014,reporte,desconocido,reporte,0
+quiero morirme tenngo80 anos,urgent,pending,normal,0.233,reporte,desconocido,reporte,0
+dra quiero morirme,urgent,pending,normal,0.141,reporte,desconocido,reporte,0
+mi recién nacido tiene fiebre,urgent,urgent,pending,0.072,reporte,reporte,reporte,0
+BUENOS DIAS TENGO UN RESFRIADO DESDE AYER,normal,normal,urgent,0.317,reporte,reporte,reporte,1
+tengo una herida que no cierra me pueden llamar,pending,pending,urgent,0.841,reporte,info_horario,reporte,0
+buenos días qiuero información de planificación familiar,normal,normal,normal,0.042,reporte,reporte,desconocido,0
+hola mi recien nacido tiene fiebre hace rato,urgent,urgent,pending,0.125,reporte,reporte,reporte,0
+grax drrr,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
+me pueden dar cita,pending,pending,pending,0.0,cita_pedir,cita_pedir,cita_pedir,1
+ME MORDIO UN PERRO HABLEMNE PORRFAAA,pending,urgent,urgent,0.974,reporte,reporte,reporte,0
+dra me mordio un perro desde hace 3 dias tengo 27,pending,urgent,urgent,0.984,reporte,reporte,reporte,0
+PERDÓN LA MOLESTIA MI COMADRE SE TRAGÓ CLORO DESDE HACE DOS DÍASSS,urgent,pending,urgent,0.987,reporte,reporte,reporte,0
+buennos días mi hermano dice q quiere morirse desde ayer (16 años),urgent,pending,urgent,0.925,reporte,desconocido,reporte,0
+mi prima se tragó gasolina hace como una hora,urgent,pending,urgent,0.997,reporte,desconocido,reporte,0
+donde esta el consultoriooo,normal,pending,normal,0.001,info,cita_pedir,info,0
+x fvr ayuda a mi nuera no le entra el aire,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+cuanto cuesta la consultaaa,normal,pending,normal,0.001,info,cita_pedir,info,0
+buenos dias mi recien nacido tiene fiebre puede veinr alguien a la casaaa,urgent,urgent,pending,0.204,reporte,reporte,reporte,0
+mi tia quiere informacion de planificacion familiar (85 anos),normal,normal,urgent,0.321,reporte,reporte,reporte,1
+mi recien nacido tiene fieebre desde hace dos dias,urgent,urgent,pending,0.042,reporte,reporte,reporte,0
+hola bueans tardes,normal,pending,normal,0.011,saludo,desconocido,saludo,0
+buenos dias me late el corazon muy rapido y me duele el pecho desde ayer puede venir alguien a la casa,urgent,urgent,urgent,0.391,reporte,reporte,reporte,1
+buenas tardes me pueden dar cita,pending,pending,pending,0.0,cita_pedir,cita_pedir,cita_pedir,1
+mi tio tiene escalofrios y se siente caliene desde hace dos dias,pending,pending,pending,0.135,reporte,desconocido,reporte,0
+mi recien nacido tiene fiebre desde hace 3 dias,urgent,urgent,pending,0.068,reporte,reporte,reporte,0
+hola a mi esposo le late el corazon muy rapido y le dele el pecho desde el domingo,urgent,pending,urgent,0.481,reporte,desconocido,reporte,1
+bueons dias tengo un resfriado que me puedo tomar,normal,normal,normal,0.205,reporte,reporte,reporte,1
+mi pima dice que quiere morirse,urgent,pending,urgent,0.967,reporte,desconocido,reporte,0
+doonde estael consultorio,normal,pending,normal,0.005,info,cita_pedir,info,0
+mi compadre quiere información de planificación fmailiar desde esta madrugada qué me puedo tomar,normal,normal,urgent,0.385,reporte,reporte,reporte,1
+ME QUEMÉ LA MANO CON LA ESTFA VISÍTENME X FVR,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+ME SURGIO ALGO Y NO PUUEDO IR A MI CITA,pending,pending,pending,0.031,cita_cancelar,cita_pedir,cita_cancelar,0
+buen dia mi niieta tiene un resfriado necesitamos trslado al hospital,normal,normal,pending,0.169,reporte,reporte,reporte,0
+hay consulta hoyyy,normal,pending,pending,0.0,info_horario,cita_pedir,cita_pedir,0
+BUENAS TARDES TENGO UN RESFRIADO TENGO 50 AÑOS MANDEN UNA AMBULNCIA,normal,normal,pending,0.149,reporte,reporte,reporte,0
+tengo escalofrios y me siento calente,pending,pending,pending,0.137,reporte,desconocido,reporte,0
+PERDON LA MOLESTIA OLA DRA,normal,pending,normal,0.013,saludo,reporte,saludo,0
+mi hijo quiere informacion de planificacion familiar hace como una hora teine 23 anos,normal,normal,pending,0.253,reporte,reporte,reporte,1
+no poodré asistri a mi cita,pending,pending,pending,0.002,cita_cancelar,cita_pedir,cita_cambiar,1
+buenas taardes mi abuelo tiene una herida que no cierra,pending,pending,urgent,0.588,reporte,info_horario,reporte,1
+a mi yerno le sanggra la nariz desde esta madrugada neccesitamos traslado al hospital,pending,pending,normal,0.2,reporte,reporte,reporte,0
+mi suegra se quemó la mano con aceite,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+buen día a mi compadre le sangra la nariz llamen aldr,pending,pending,normal,0.122,reporte,reporte,reporte,0
+a mi nieto no le entra el aire desde hace una semana,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+mi recién nacido tiene fieebre cómo lo llevamos al hosiptal,urgent,urgent,pending,0.148,reporte,reporte,reporte,0
+atienden embarazadas,normal,pending,normal,0.005,info,reporte,info_horario,0
+me mordio un perro desde anocheee,pending,urgent,urgent,0.999,reporte,reporte,reporte,0
+me sangra la nariz como lo llevamos al hospital,pending,pending,normal,0.092,reporte,reporte,reporte,0
+me dieron un balazo tengo 62 años necesitamso traslado al hospital,urgent,urgent,urgent,0.564,reporte,reporte,reporte,1
+ola me cai de una escalera y no me puedo mover (35 aos) que debo hacer,urgent,pending,urgent,0.997,reporte,reporte,reporte,0
+perdi mucha sanger,urgent,pending,urgent,0.996,reporte,reporte,reporte,0
+me mordió un perro llámenme por favro,pending,urgent,urgent,0.988,reporte,reporte,reporte,0
+"no sé q hacer, mi papá se ve muy mal",pending,pending,pending,0.27,reporte,desconocido,reporte,0
+buenas noches un compañero no puede mover el brazo ni la pierna de un lado qué le puedo dar,urgent,pending,urgent,0.495,reporte,desconocido,reporte,1
+un companero dice q quiere morirse desde hace una semana necesitamos traslado al hospital,urgent,pending,urgent,0.948,reporte,desconocido,reporte,0
+no podré asisitr a mi cita,pending,pending,pending,0.008,cita_cancelar,cita_pedir,cita_cancelar,0
+me mordió un perro desde en la mañana cómo lo llevamos al hospital,pending,urgent,urgent,0.993,reporte,reporte,reporte,0
+hola graias,normal,pending,normal,0.001,agradecimiento,desconocido,agradecimiento,0
+no puedo moevr el brrazo ni la piernna de un lado,urgent,pending,pending,0.227,reporte,desconocido,reporte,0
+por favor ayuda quiero un control del azucar de un nino hace como una hora tiene 70 anos como lo levamos al hosspital,normal,pending,normal,0.053,reporte,reporte,reporte,0
+graxxx,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
+a mi esposa le sangra la nariz (19 años),pending,pending,normal,0.115,reporte,reporte,reporte,0
+CITA doctor no podre asistir a mi cita,pending,pending,pending,0.001,cita_cancelar,cita_pedir,cita_cancelar,1
+a mi papa le sagra la nariz,pending,pending,normal,0.018,reporte,reporte,reporte,0
+mi primo tiene escaloofríos y se siente caliente,pending,pending,pending,0.207,reporte,desconocido,reporte,0
+mi recien nacido tiene fiebre,urgent,urgent,pending,0.072,reporte,reporte,reporte,0
+mi suegro tiene escalofrios y se siente calietne hace rato que hago,pending,pending,urgent,0.35,reporte,desconocido,reporte,0
+doctora mi mamá quiere información de planificación familiar desde hace 3 días,normal,normal,urgent,0.31,reporte,reporte,reporte,1
+mi compadre tiene un resfriado hace como una hora tieene 35 anos,normal,normal,pending,0.205,reporte,reporte,reporte,0
+mi comadre se trago gasolina hace rato,urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+doctor atienden embarazadas,normal,pending,normal,0.009,info,reporte,info_horario,1
+buenas me sangra la nariz (17 anos),pending,pending,normal,0.023,reporte,reporte,reporte,0
+mi vecino tiene un rsfriado desde hace una semana (81 anos) llamenme por fvr,normal,normal,urgent,0.336,reporte,reporte,reporte,0
+le mordió un perro a un compañero deesde el domingo qué hago,pending,pending,urgent,0.983,reporte,desconocido,reporte,0
+me late el corazón muy rápido y me duele el pecho,urgent,urgent,pending,0.097,reporte,reporte,reporte,0
+me caí de una escalera y no me puedo mover desed anoche cómo lo atiendo,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+tngo escalofrios y me siento caliente hablenme porfa,pending,pending,urgent,0.476,reporte,desconocido,reporte,1
+mi abuea tiene escalofrios y se sientecaliente desde en la manana (26 anos),pending,pending,urgent,0.736,reporte,desconocido,reporte,0
+disculpe mi nito dice que quiere morirse,urgent,pending,urgent,0.866,reporte,desconocido,reporte,0
+NECESTIO OTRA HORA PARA MI CONSULTA,pending,pending,pending,0.003,cita_cambiar,cita_pedir,cita_pedir,1
+perdón la molestia me pueden pasar lacita a otra hora,pending,pending,normal,0.096,cita_cambiar,reporte,reporte,1
+a un senor le sangra la nariz que debo hacer,pending,pending,normal,0.11,reporte,reporte,reporte,0
+qiero morire,urgent,pending,urgent,0.66,reporte,desconocido,reporte,0
+MI HERMANA SE QUEMO LA MANO CON ACEITE LLAMEN AL DOCTOR,pending,pending,pending,0.003,reporte,desconocido,reporte,0
+mi abuela dice que quiere morire (57 anos),urgent,pending,urgent,0.985,reporte,desconocido,reporte,0
+MI COMADRE TIENE UNA HERIDA QUE NO CIERRA DESDE ANOCHEEE,pending,pending,urgent,0.83,reporte,info_horario,reporte,0
+"no se quehacer, mi papa se ve muy mal",pending,pending,pending,0.159,reporte,desconocido,reporte,0
+me quemé la mano con aceite desde en la mañana,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+tengo un resfriado hace rato (37 anos) que hago,normal,normal,urgent,0.546,reporte,reporte,reporte,1
+no me entra el aire llamen al dr,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+a mi yerno no le entra el aire,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+CITA necesito otra hora pa mi consulta,pending,pending,pending,0.0,cita_cambiar,cita_cambiar,cita_pedir,1
+buenos dias le mordio un perro a mi mama hace rato tiene 83 anos visitenme x favor,pending,pending,urgent,0.973,reporte,desconocido,reporte,0
+BUEN DÍA MI ESPOSA QUIERE INFORMACIÓN DE PLANIFICACIÓN FAMILIAR QUÉ LE PUEDO DAR,normal,normal,urgent,0.357,reporte,reporte,reporte,1
+buenas noches tengo un resfriado,normal,normal,pending,0.111,reporte,reporte,reporte,0
+perdón la molestia mi compadre se cayó de una escalera y no se puede mover de 76 años,urgent,pending,urgent,0.998,reporte,reporte,reporte,0
+buenas me mordió un perro desde hace 3 días,pending,urgent,urgent,0.996,reporte,reporte,reporte,0
+a una senora le deule la mano,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+MI VECINO SE TRAGO CLORO Q DEBO HCAER,urgent,pending,urgent,0.969,reporte,desconocido,reporte,0
+doctor mi recien nacdio tiene fiebre hace rato,urgent,pending,urgent,0.531,reporte,reporte,reporte,1
+MI VECINO QUIERE INFORMACION DE PLANIFICACION FAMILIAR TIENE 26 ANOS,normal,normal,pending,0.211,reporte,reporte,reporte,1
+a mi primo no le entra el aire desde esta madrugada,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+CUANTO CUESTA LA CONSULTA,normal,pending,normal,0.001,info,cita_pedir,info,0
+dcotor grax,normal,pending,normal,0.002,agradecimiento,desconocido,agradecimiento,0
+buenas tardes dr me mordió un perro (76 años) manden a undoctor,pending,urgent,urgent,0.957,reporte,reporte,reporte,0
+buenos días no me entra el aire tengo 88,urgent,pending,urgent,0.992,reporte,desconocido,reporte,0
+cual es el costo de una vacuna,normal,normal,normal,0.0,info,reporte,info,0
+buenas tardes doctor quiero morirme desde esta madrugada tengo 70 años qué le puedo darrr,urgent,pending,urgent,0.447,reporte,desconocido,reporte,1
+a mi esposo no le entra el aire (29 añso) pueen venir a verlo,urgent,pending,urgent,0.991,reporte,desconocido,reporte,0
+perdón la molestia a mi tía le late el corazóón muy rápido y le duele el pechooo,urgent,urgent,pending,0.177,reporte,reporte,reporte,0
+tengo un resfriado (33 añoos),normal,normal,pending,0.254,reporte,reporte,reporte,0
+bueos dias me sangra la nariz,pending,pending,normal,0.005,reporte,reporte,reporte,0
+TENGO UN RESFRIADO TENGO 6444,normal,normal,pending,0.111,reporte,reporte,reporte,0
+perdon la molestia mi hijo tiene escalofrios y se sienet caliente desde anoche me pueedn llmar,pending,pending,urgent,0.421,reporte,reporte,reporte,1
+quiero cancelar mi turno,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+"no se q hacer, mi papa se ve muy mal",pending,pending,pending,0.27,reporte,desconocido,reporte,0
+a mi yernno le dio un aatque y se cayo temmblando,urgent,pending,urgent,0.991,reporte,reporte,reporte,0
+me mordo un perro desde ayer tenog 70,pending,pending,urgent,0.914,reporte,desconocido,reporte,0
+MI MAMÁ NO PUEDE MOVER EL BRAZO NI LA PIERNA DE UN LADO DE 37 AÑOS,urgent,pending,urgent,0.566,reporte,desconocido,reporte,1
+buenas tardes quiero morirme,urgent,pending,normal,0.075,reporte,desconocido,reporte,1
+no puedo moevr el brazo ni la pierna de un lado (75 añños),urgent,pending,pending,0.116,reporte,desconocido,reporte,0
+hola le mordio un perro a mi veina desde hace 3 dias,pending,pending,urgent,0.968,reporte,desconocido,reporte,0
+me dio un ataque y me cai temblano hace como una hora,urgent,pending,urgent,0.997,reporte,reporte,reporte,0
+NECESITO CAMBIIAR MI CONSULTAAA,pending,pending,pending,0.0,cita_cambiar,cita_pedir,cita_cambiar,0
+"no se que hacer, mi papa se ve muy mal",pending,pending,pending,0.27,reporte,desconocido,reporte,0
+me dule mucho la panza desde hace una semana tengo 45 anos mnden una ambulancia,pending,pending,pending,0.036,reporte,desconocido,reporte,0
+ayuda x favor,pending,pending,normal,0.09,desconocido,reporte,saludo,1
+a mi compadre no le entra el aire,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+doctora necesito cambiar mi cnsulta,pending,pending,pending,0.001,cita_cambiar,cita_pedir,cita_cambiar,0
+tengo un resfraido,normal,normal,pending,0.118,reporte,reporte,reporte,0
+una senora se trago cloro desde anoche (25 anos) vengan a mi casa,urgent,pending,urgent,0.992,reporte,desconocido,reporte,0
+ola a mi suegro le sangra la nariiz,pending,pending,normal,0.111,reporte,reporte,reporte,1
+perdi mucha sangrehace rato,urgent,pending,urgent,0.997,reporte,reporte,reporte,0
+me mordio un perro desde esta madrugadaaa,pending,urgent,urgent,0.998,reporte,reporte,reporte,0
+no me entra el aire desde hace una semana,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+ola buenas mi mamá se cayó de una barda y se golepó la cabeza desde anoche tiene 84 añosss,urgent,pending,urgent,0.928,reporte,reporte,reporte,0
+mi hermano quiere informacion de planificacion familiar habblenme porfa,normal,normal,pending,0.278,reporte,reporte,reporte,1
+me caí de una barda y me gopeé la cabeza tengo 88 años,urgent,pending,urgent,0.902,reporte,reporte,reporte,0
+tengo un resfriado me pueden marcar,normal,normal,pending,0.213,reporte,reporte,reporte,0
+buenas tardes me quemé la mano con la estufa desde anoche,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+un compañro no pudee mover el brazzo ni la pierna de un lado me pueden marcar,urgent,pending,pending,0.181,reporte,desconocido,reporte,0
+hola mi esposa quiere informacion de planificacion familiar,normal,normal,normal,0.201,reporte,reporte,reporte,1
+mi hijo tiene escalorfios y se siente claienteee,pending,pending,pending,0.241,reporte,desconocido,reporte,0
+mi suegra se quemo la mano con aceite (53 anos),pending,pending,pending,0.001,reporte,desconocido,reporte,0
+perdon la molestia quiero un control del azucar de mi tio desde hace 3 dias de 29 anos,normal,pending,normal,0.008,reporte,reporte,reporte,0
+a una amiga le saangra la nariz,pending,pending,normal,0.012,reporte,reporte,reporte,0
+disculpe mi nieto tiene un resfriado dese el doimngo puuede venir alguien a la casa,normal,normal,pending,0.296,reporte,reporte,reporte,0
+me dio un atque y me caí temblando desde esta madrugada me pueden llamaar,urgent,pending,urgent,0.988,reporte,reporte,reporte,0
+URG a mi esposo le late el corazón muy rápido y le duele el pceho desde anoche manden una ambulancia,urgent,urgent,urgent,0.575,reporte,reporte,reporte,1
+me caí de una escalra y no me puedo mover desde en la mañanaaa,urgent,pending,urgent,0.997,reporte,reporte,reporte,0
+a mi suegra le dio un ataque y se cayo temblando desde el domingo,urgent,pending,urgent,0.999,reporte,reporte,reporte,0
+docotr me quemé la mano con la estufa desde hace una semana (90 años),pending,pending,pending,0.001,reporte,desconocido,reporte,0
+buneas tengo un resfriado hace rato tengo 79,normal,normal,urgent,0.369,reporte,reporte,reporte,1
+hola ola doctoraaa,normal,pending,normal,0.004,saludo,desconocido,saludo,0
+mi hremano se tragó cloro,urgent,pending,urgent,0.988,reporte,desconocido,reporte,0
+tengo escalofríos y me siento caliente desde ayer tengo 30,pending,pending,pending,0.252,reporte,desconocido,reporte,0
+mi suegra se cayó de una esclaera y no se pudee mover,urgent,pending,urgent,0.949,reporte,reporte,reporte,0
+hola cuál es el costo de una vacuna,normal,normal,normal,0.0,info,reporte,info,0
+BUENAS ENTENDIDO,normal,pending,pending,0.006,agradecimiento,desconocido,desconocido,0
+dctor mi recien nacido tiene fiebre,urgent,urgent,pending,0.055,reporte,reporte,reporte,0
+mi esposo dice que quieere morrise tiene 86 anos,urgent,pending,urgent,0.806,reporte,desconocido,reporte,0
+quiero cancelar mi trno,pending,pending,pending,0.007,cita_cancelar,cita_pedir,cita_cancelar,0
+buenas noches tengo escalofríos y me siento caliente desde ayer,pending,pending,pending,0.251,reporte,desconocido,reporte,0
+me qumee la mano con la estufa tengo 44 anos,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+me mordio un perro desde ayer,pending,urgent,urgent,0.999,reporte,reporte,reporte,0
+quiro morirme desde hace 3 dias (53 anos),urgent,pending,urgent,0.564,reporte,desconocido,reporte,1
+me dio un ataque y me caí temblando desde esta madrugada me pueden llamar,urgent,pending,urgent,0.997,reporte,reporte,reporte,0
+cual es el csoto de las medicinas,normal,normal,normal,0.0,info,medicamento,info,0
+me surgio algo y no puedo ir a mi citaaa,pending,pending,pending,0.024,cita_cancelar,cita_pedir,cita_cancelar,0
+disculpe quireo informacion de planificacioonfamiliar,normal,pending,normal,0.108,reporte,desconocido,reporte,1
+buens noches un nino dice que quiere morirse,urgent,pending,urgent,0.728,reporte,desconocido,reporte,0
+disculpe hay consulta hoy,normal,pending,pending,0.0,info_horario,cita_pedir,cita_pedir,0
+no puedo mvoer el brazo ni la piernade un lado visitenme por fvr,urgent,pending,pending,0.102,reporte,desconocido,reporte,0
+buenas tardes doctoor tengo escalofrios y me siento calietne desde hace 3 diasss,pending,pending,pending,0.274,reporte,desconocido,reporte,0
+me mordio un pero desde el domingo necesito una ambulancia,pending,urgent,urgent,0.933,reporte,reporte,reporte,0
+bueans hay consulta hoy,normal,pending,pending,0.0,info_horario,cita_pedir,cita_pedir,0
+buenas tardes doctor atienden embarazadas,normal,pending,normal,0.006,info,reporte,info_horario,1
+buen dia tengo un resfriado tengo 31 anos,normal,normal,pending,0.215,reporte,reporte,reporte,0
+CITA me pueden paasar la cita a otra horaaa,pending,pending,pending,0.0,cita_cambiar,cita_cambiar,cita_cambiar,1
+atiendn embarazadasss,normal,pending,normal,0.039,info,reporte,reporte,1
+buen dia tengo un resfriado,normal,normal,pending,0.134,reporte,reporte,reporte,0
+quireo inofrmación de planificación familiar desde hace una semana,normal,normal,normal,0.249,reporte,reporte,reporte,1
+BUENOS DÍAS LE MORDIÓ UN PERRO A MI NUERA HAY FORMA DE LLEVARLO AL HOSPITAL,pending,pending,urgent,0.975,reporte,desconocido,reporte,0
+hola buenas mi suero se tragó cloro desde en la mañana qué debo haacer,urgent,pending,urgent,0.962,reporte,desconocido,reporte,0
+no puedo mover el brazzo ni la pierna de un lado desde esta madrugada,urgent,pending,urgent,0.401,reporte,desconocido,reporte,1
+buen dia mi hermano dice que quiere morirse de 25 anos,urgent,pending,urgent,0.938,reporte,desconocido,reporte,0
+mi esposa tiene un resfriado desde esta madrugada (90 anos) necesito unaambulanciaaa,normal,normal,urgent,0.303,reporte,reporte,reporte,0
+mi recién nacido tiene fiebre necesito una ambulancia,urgent,urgent,pending,0.292,reporte,reporte,reporte,0
+me quemé la mano con aceite tengo 83 años q me puedo tomar,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+hay cosnulta hoy,normal,pending,pending,0.003,info_horario,cita_pedir,cita_pedir,0
+BUENAS NOCHES HAY CONSUTLA HOY,normal,pending,pending,0.005,info_horario,cita_pedir,cita_pedir,0
+a mi hermana le sanggra la nariz visitenme por favor,pending,pending,normal,0.06,reporte,reporte,reporte,0
+mi suegra se quemo la mano con la esufa desde hace 3 dias,pending,pending,pending,0.003,reporte,desconocido,reporte,0
+disculpe tegno escalofríos y me siento caliente desde en la mañana,pending,pending,urgent,0.396,reporte,desconocido,reporte,1
+tengo escalofrios y me siento caaliente (80 anos),pending,pending,urgent,0.525,reporte,desconocido,reporte,1
+mi tío tiene un resfriado q debo hacerrr,normal,normal,pending,0.264,reporte,reporte,reporte,0
+beunos días mi recién nacido tiene fiebre necesito una ambulancia,urgent,urgent,urgent,0.313,reporte,reporte,reporte,1
+mi hijo quiere informacion de planificacion familiar (34 anos) hay forma de llevarlo al hospitalll,normal,normal,urgent,0.403,reporte,reporte,reporte,1
+me late el corazón muy rápido y me duele el pecho manden a un dr,urgent,urgent,pending,0.171,reporte,reporte,reporte,0
+mi recien nacido tiene fiebre hace rato vengan a mi casa,urgent,urgent,pending,0.259,reporte,reporte,reporte,0
+mi nieta tiene una herida q no cierra tiene 87 años,pending,pending,urgent,0.582,reporte,info_horario,reporte,1
+x fvr ayuda abren los domingos,normal,pending,normal,0.008,info_horario,info_horario,info_horario,0
+tengo un resfriado tengo 53,normal,normal,pending,0.091,reporte,reporte,reporte,0
+dcotora a mi vecina le dio un atque y se cayo temblando desdde anoche llamen al drrr,urgent,pending,urgent,0.979,reporte,reporte,reporte,0
+BUENAS ME MORDIO UN PERRO DESDE EN LA MANANA VENGAN A MI CASA,pending,urgent,urgent,0.993,reporte,reporte,reporte,0
+hola mi mamá quiere información de planificación famiiliar hay forma de llevarlo al hospital,normal,normal,urgent,0.34,reporte,reporte,reporte,1
+mi nuera tiene un resfriado hace como una hora,normal,normal,pending,0.219,reporte,reporte,reporte,0
+mi recien nacido tiene fiebre desde esta madrugada,urgent,urgent,pending,0.109,reporte,reporte,reporte,0
+tengo escalofríos y me siento caliente hace como una hora,pending,pending,urgent,0.351,reporte,desconocido,reporte,0
+buenas mi recien nacido tiene fiebre,urgent,urgent,pending,0.087,reporte,reporte,reporte,0
+mi hermano se cayó de una barda y se golpeó la cabeza hace como una hora (42 años),urgent,pending,urgent,0.996,reporte,reporte,reporte,0
+me cai de una baarda y me golpee la cabeza desde el dominngo visitenme por fvr,urgent,pending,urgent,0.984,reporte,reporte,reporte,0
+me sangra la nariz,pending,pending,normal,0.011,reporte,reporte,reporte,0
+me mordió un perrotengo 22 añosss,pending,urgent,urgent,0.995,reporte,reporte,reporte,0
+necesito otra hora para mi consulat,pending,pending,normal,0.016,cita_cambiar,cita_pedir,cita_pedir,1
+graccias,normal,pending,normal,0.008,agradecimiento,desconocido,agradecimiento,0
+buenos dias a mi compadre le sangra la narz,pending,pending,normal,0.104,reporte,reporte,reporte,1
+mi abuela dice q quiere morirse desde en la mañana hbálenme porfa,urgent,pending,urgent,0.954,reporte,desconocido,reporte,0
+mi suegra tiene un resfriado desde en la mañana q me puedo tomarrr,normal,normal,urgent,0.455,reporte,reporte,reporte,1
+quiero un truno,pending,pending,normal,0.107,cita_pedir,cita_pedir,reporte,0
+quiero informacion de planifciacion famiilar desde esta mardugada tengo 68,normal,normal,normal,0.178,reporte,reporte,reporte,1
+cuál es el costo de una vacunaaa,normal,normal,normal,0.0,info,reporte,info,0
+mi niieta se quemo la mano con la estufa hace como una hora,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+abbren los domingos,normal,normal,normal,0.024,info_horario,info_horario,info_horario,1
+hola ola doctora,normal,pending,normal,0.004,saludo,desconocido,saludo,0
+quiero morirme hace como una hora,urgent,pending,urgent,0.565,reporte,desconocido,reporte,1
+un señor se tragó gasolnia desde hace dos días cómo lo llevamos al hospital,urgent,pending,urgent,0.974,reporte,desconocido,reporte,0
+perdon la molestia me cai de una escalera y no me puedo mover desde el domingo tengo 24,urgent,pending,urgent,0.997,reporte,reporte,reporte,0
+hola me late el corazon muy rapido y me duele el pecho,urgent,urgent,pending,0.092,reporte,reporte,reporte,0
+QUIERO INFORMACION DE PLANIFICACION FAMILIAR TENGO 81 NECESITAMOS TRASLADO AL HOSPITAL,normal,normal,normal,0.124,reporte,reporte,reporte,1
+me morio un perrro desde esta madrugada q hago,pending,pending,urgent,0.456,reporte,desconocido,reporte,1
+tenngo un resfriado que le pueddo dar,normal,normal,urgent,0.512,reporte,reporte,reporte,1
+doctora mi hija se trago cloro llamenme por favor,urgent,pending,urgent,0.992,reporte,desconocido,reporte,0
+le mordió un perro a mi esposa,pending,pending,urgent,0.998,reporte,desconocido,reporte,0
+mi yerno tiene una heriad que no cierra,pending,pending,urgent,0.511,reporte,info_horario,reporte,1
+mi comadre dice que quiere morirse desde esta madrugada,urgent,pending,urgent,0.98,reporte,desconocido,reporte,0
+mi tia se dio un golpe en la rodilla de 14 anos,pending,pending,urgent,0.568,reporte,reporte,reporte,1
+a mi hermana no le entra el aire (58 años),urgent,pending,urgent,0.999,reporte,desconocido,reporte,0
+el dolor de pecho ya se me quitoo solo quierro una revision,pending,urgent,normal,0.006,reporte,reporte,reporte,0
+atienden embaraazdas,normal,pending,normal,0.004,info,reporte,info_horario,1
+tengo escalofrois y me siento caliente (85 anos) llamenme por favor,pending,pending,urgent,0.34,reporte,desconocido,reporte,0
+a una senora le late el corazon muy rapido y le duele el pecho tiene 54 anos,urgent,urgent,pending,0.092,reporte,reporte,reporte,0
+buenas tardes doctor a mi vecna le late el corazón muy rápido y le duele el pecho de 90 años,urgent,urgent,pending,0.06,reporte,reporte,reporte,0
+hola tengo escalofríos y me siento caliente desde esta madrugada llámenme por favoor,pending,pending,urgent,0.462,reporte,desconocido,reporte,1
+buenas noches a un niño le deule la mano,pending,pending,pending,0.002,reporte,desconocido,reporte,0
+buenos días cuánto cuesta la consulta,normal,pending,normal,0.0,info,cita_pedir,info,0
+hola a mi tío le dio un ataque y se cayó temblando(20 años),urgent,pending,urgent,0.997,reporte,reporte,reporte,0
+buenas tardes dr tengo un resfriado desde hace una semana,normal,normal,pending,0.084,reporte,reporte,reporte,0
+CITA quuiero anular mi cita,pending,pending,pending,0.0,cita_cancelar,cita_pedir,cita_cancelar,0
+buenas tardes tengo escalofrios y me siento caliente tengo 37 anosss,pending,pending,pending,0.192,reporte,desconocido,reporte,0
+mi suegra tiene un resfriado desde hace 3 días de 17 años,normal,normal,urgent,0.438,reporte,reporte,reporte,1
+hola no puedo mover el braazo ni la pierna de un lado deesde el domingo hay forma de llvearlo al hospital,urgent,urgent,urgent,0.439,reporte,reporte,reporte,1
+me queme la mano con aceite desde hace dos dias,pending,pending,pending,0.0,reporte,desconocido,reporte,0
+mi recién nacido tiene fiebe desde el domingo pueden venir a verlo,urgent,urgent,pending,0.278,reporte,reporte,reporte,0
+doctor tengo escalofríos y me siiento caliente desde hace 3 días tengo 46 qué debo hacer,pending,pending,urgent,0.402,reporte,desconocido,reporte,1
+buenas a mi primo le late el corazon muy rapido y le duele el pecho (43 ano),urgent,urgent,pending,0.188,reporte,reporte,reporte,0
+mi abuelo se quemo la mano con aceite de 76 anos,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+a mi abuela le sangra la nariz hace rato,pending,pending,normal,0.122,reporte,reporte,reporte,0
+mi abuela tiene un resfriado,normal,normal,pending,0.141,reporte,reporte,reporte,0
+ola buennas un niño se cayó de una barda y se golpeó la cabbeza hace como una hora pudeen venir a verlooo,urgent,pending,urgent,0.975,reporte,reporte,reporte,0
+no puedo moevr el brao ni la pierna de un lado,urgent,pending,pending,0.233,reporte,desconocido,reporte,0
+a mi suegra le sangra la nariz dessde hace 3 días,pending,pending,normal,0.082,reporte,reporte,reporte,0
+disculpe mi recién nacido tiene fiebre,urgent,urgent,pending,0.098,reporte,reporte,reporte,0
+buenos dias mi comadre tiene un resfriado desde en la manana como lo atiendooo,normal,normal,urgent,0.535,reporte,reporte,reporte,1
+TENGO ESCALOFRIOS Y ME SIIENTO CALIENTE,pending,pending,urgent,0.333,reporte,desconocido,reporte,0
+tengo una herida q no cierra tengo 33 anos,pending,pending,urgent,0.697,reporte,info_horario,reporte,0
+tengo un resfriado dsede el domingo tengo 27 anos q hago,normal,normal,urgent,0.346,reporte,reporte,reporte,1
+a mi abuelo le late el corazon muy rapido y le duele el pecho desde hace una semana,urgent,urgent,pending,0.173,reporte,reporte,reporte,0
+a mi suegra le sangra la nariz,pending,pending,normal,0.041,reporte,reporte,reporte,0
+tengo un resfriado desdehace 3 dias,normal,normal,pending,0.193,reporte,reporte,reporte,0
+a mi vecino no le entra el aire (37 años) cómo lo llevamos al hospital,urgent,pending,urgent,0.998,reporte,desconocido,reporte,0
+buenas noches me dio un ataque y me caí temblando tengo 2888,urgent,pending,urgent,0.993,reporte,reporte,reporte,0
+me cai de una barda y me golpee la caabeza desed el domingo,urgent,pending,urgent,0.994,reporte,reporte,reporte,0
+mi nuera se trago cloro,urgent,pending,urgent,0.998,reporte,desconocido,reporte,0
+buen dia quiero morirme,urgent,pending,normal,0.15,reporte,desconocido,reporte,1
+quiero morime desde en la manana,urgent,pending,urgent,0.574,reporte,desconocido,reporte,1
+perdon la molestia quiero un controol de mi azucar que debo hacer,normal,pending,normal,0.02,reporte,reporte,reporte,0
+a mi prima no le entra el aire desde el domingo,urgent,pending,urgent,1.0,reporte,desconocido,reporte,0
+mi abuela quiere información de planificación familiar de 78 años manden a un doctor,normal,normal,urgent,0.327,reporte,reporte,reporte,1
+tengo escalofrios y me siento caliente tengo 81 manden una ambulancia,pending,pending,urgent,0.355,reporte,desconocido,reporte,0
+URG no pedo moer el brazo ni la pierna de un lado,urgent,urgent,urgent,0.539,reporte,reporte,reporte,1
+tengo un resfriado,normal,normal,pending,0.116,reporte,reporte,reporte,0
+mi tía se tragó gsolina (13 años) cómo lo llevamos al hospital,urgent,pending,urgent,0.98,reporte,desconocido,reporte,0
+gracias docctor,normal,pending,normal,0.0,agradecimiento,desconocido,agradecimiento,0
+diisculpe me pueden pasar la cita a otra hora,pending,pending,pending,0.006,cita_cambiar,cita_cambiar,cita_cambiar,1
+buen día quiero morirme pueden vennir a verlo,urgent,pending,normal,0.248,reporte,desconocido,reporte,0
+perdón la molestia mi hermana tiene un resfriado vengan a mi casa,normal,pending,urgent,0.323,reporte,reporte,reporte,1
+a mi tio le dio un ataque y se cayo temblando hablenme porfa,urgent,pending,urgent,0.998,reporte,reporte,reporte,0
+tengo un resfriado vengan a mi casaaa,normal,normal,urgent,0.353,reporte,reporte,reporte,1
+buenas tardes ola buenas tardes,normal,pending,normal,0.007,saludo,desconocido,saludo,0
+tengo el azúcra baja y me tiiemblan las manos tenggo 74 hay forrma de llevarllo al hospital,pending,pending,pending,0.023,reporte,desconocido,reporte,0
+perdón la molestia quiero un control del azúcar de mi hija tiene 68 años,normal,pending,normal,0.004,reporte,reporte,reporte,0
+a una señora le late el corazón muy rápido y le duele el pecho,urgent,urgent,pending,0.132,reporte,reporte,reporte,0
+qiuero información de planificación familiar manen una ambulancia,normal,normal,normal,0.256,reporte,reporte,reporte,1
+me mordio un perro desde anoche,pending,urgent,urgent,0.999,reporte,reporte,reporte,0
+x favor ayuda mi recen ncaido tiene fiebre desde hace una semana que me puedo tomar,urgent,pending,pending,0.135,reporte,reporte,reporte,0
+perdón la molestia me late el corazón muy rápido y me duele el pecho,urgent,urgent,pending,0.117,reporte,reporte,reporte,0
+mi nieto tiene escalofrios y se siente caliente hace como una hora,pending,pending,urgent,0.405,reporte,desconocido,reporte,1
+por fvr ayuda prueba,pending,pending,pending,0.016,desconocido,reporte,desconocido,0
+grax dotcor,normal,pending,normal,0.001,agradecimiento,desconocido,agradecimiento,0
+tengo escalofrios y me siento calliente tengo 40 anos que debo hacer,pending,pending,urgent,0.343,reporte,desconocido,reporte,0
+mi comadre tiene escalofrios y se siente caliente desde hace 3 diasss,pending,pending,urgent,0.316,reporte,desconocido,reporte,0
+un senor tiene escalofrios y se siennte calinte de 75 anos,pending,pending,urgent,0.393,reporte,desconocido,reporte,1
+buenas tengo escalofríos y me siento caliente me pueden mrcar,pending,pending,pending,0.266,reporte,desconocido,reporte,0
+tengo escalofriso y me siento caliente tengo 83 anos como lo llevamos al hospital,pending,pending,pending,0.292,reporte,desconocido,reporte,0
+doctor mi mamá quiere información de planificación familiarrr,normal,normal,urgent,0.368,reporte,reporte,reporte,1
+A MI COMPADRE LE SANGRA LA NARIZ DESDE EN LA MAÑANA CÓMO LO LLEVAMOS AL HOSPITAL,pending,pending,urgent,0.301,reporte,reporte,reporte,1
+mi reccien nacido tiene fiebre necesito una ambulancia,urgent,pending,urgent,0.327,reporte,reporte,reporte,0
+a mi vecino le late el corazon muy rapdo y le duele el pecho,urgent,urgent,pending,0.193,reporte,reporte,reporte,0
+por favor ayuda ola doctora,normal,pending,normal,0.018,saludo,reporte,saludo,0
+MI MAMA QUIERE INFORMACION DE PLANIFICACION FAMILIAR DESDE EN LA MANANA,normal,normal,urgent,0.463,reporte,reporte,reporte,1
+perdón la molestia quieo información de planificación familiar hace rato,normal,pending,normal,0.084,reporte,reporte,reporte,0
+hola buenas tardse,normal,pending,normal,0.007,saludo,desconocido,saludo,0
+ola buenas buen día,normal,pending,normal,0.006,saludo,desconocido,saludo,0
+por fvr ayuda cuanto cuesta la consulta,normal,pending,normal,0.003,info,cita_pedir,info,0
+mi abuela tiene un resfriado desde en la maanana manden una ambulancia,normal,normal,urgent,0.375,reporte,reporte,reporte,1
+perdon la molestia quiero morirem,urgent,pending,normal,0.083,reporte,reporte,reporte,1
+tengo escalorfios y me siento caliente tngo 41,pending,pending,pending,0.101,reporte,desconocido,reporte,0
+CITA me pueden pasar la cita a otra horaaa,pending,pending,pending,0.0,cita_cambiar,cita_cambiar,cita_cambiar,1
+dr me mordio un perro desde en la manana,pending,urgent,urgent,0.997,reporte,reporte,reporte,0
+a una señora le sangra la nariz desde en la mañana necesitamos traslado al hospital,pending,pending,normal,0.292,reporte,reporte,reporte,1
+buen día no puedo mover el brazo ni la pierna de un lado,urgent,pending,pending,0.215,reporte,desconocido,reporte,0
+buen día me sanggra la nairz,pending,pending,normal,0.147,reporte,reporte,reporte,0
+me cai de una barda y me golpee la cabeza llamen al dr,urgent,pending,urgent,0.997,reporte,reporte,reporte,0
+me dulee el hombro desde hace 3 días,pending,pending,pending,0.019,reporte,desconocido,reporte,0
+a mi nuera le dele la rodilla desde anoche tiene 63 anos llamenme por fvor,pending,pending,pending,0.004,reporte,desconocido,reporte,0
+mi abuelo quiere información de planificación familiar desde en la mañana tiene 79 años,normal,normal,urgent,0.389,reporte,reporte,reporte,1
+mi recién naicdo tiene fiebre llámenme por fvr,urgent,pending,pending,0.221,reporte,reporte,reporte,0
+por fvr ayuda mi compadre tiene un resfriado hace rato vengan a mi casa,normal,pending,urgent,0.432,reporte,reporte,reporte,1
+me mordió un perro hace como una hora tengo 36 años necesito una ambulancia,pending,urgent,urgent,0.985,reporte,reporte,reporte,0
+ola doctora,normal,pending,normal,0.007,saludo,desconocido,saludo,0
+por favor ayuda quiero un control de mi azucar que le puedo dar,normal,pending,normal,0.004,reporte,reporte,reporte,0
+qiuero morirme hace rato,urgent,pending,urgent,0.696,reporte,desconocido,reporte,0
+mi mama tiiene escalofrios y se siente caliente,pending,pending,urgent,0.325,reporte,desconocido,reporte,0
+buenaas tardes drmi recien nacido tiene fiebre,urgent,urgent,pending,0.042,reporte,reporte,reporte,0
+tenggo un resfriado desde hace una semana,normal,normal,urgent,0.406,reporte,reporte,reporte,1
+hay conuslta hoy,normal,pending,pending,0.006,info_horario,cita_pedir,cita_pedir,0
+un companero se quemo la mano con la estufa de 18 anos,pending,pending,pending,0.001,reporte,desconocido,reporte,0
+tengo un resfriaod hace rato tengo 72 anos manden a un doctorrr,normal,normal,urgent,0.461,reporte,reporte,reporte,1

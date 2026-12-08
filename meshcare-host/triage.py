@@ -12,34 +12,65 @@ NEG = {"no", "sin", "ni", "nunca", "tampoco", "nada"}
 
 # (categoría, gravedad, términos). "raiz*" = cualquier palabra que empiece así; varias palabras = frase exacta.
 RULES = [
-    ("respiratorio", "urgent", ["no respira", "no respiro", "no puedo respirar", "no puede respirar", "falta de aire",
-        "dificultad para respirar", "dificultad al respirar", "me ahogo", "se ahoga", "ahogando", "asfixia*", "no le llega el aire"]),
-    ("cardiaco", "urgent", ["dolor de pecho", "dolor en el pecho", "dolor en pecho", "opresion en el pecho",
-        "presion en el pecho", "me duele el pecho", "le duele el pecho", "infarto*"]),
-    ("neurologico", "urgent", ["desmay*", "inconsciente*", "no reacciona", "no responde", "no despierta", "convuls*",
-        "ataque epileptico", "derrame", "no puede hablar", "paralisis", "perdio el conocimiento"]),
-    ("sangrado", "urgent", ["mucha sangre", "sangrado fuerte", "hemorragi*", "no para de sangrar", "vomito sangre", "vomita sangre"]),
-    ("embarazo", "urgent", ["parto", "contraccion*", "rompio la fuente", "trabajo de parto"]),
-    ("envenenamiento", "urgent", ["alacran*", "vibora*", "serpiente*", "mordedura*", "me mordio", "lo mordio", "la mordio",
-        "piquete de", "picadura de", "veneno", "envenen*", "intoxic*", "sobredosis"]),
-    ("trauma", "urgent", ["accidente*", "atropell*", "volcadura", "balazo*", "disparo*", "apunalad*", "punalada*"]),
-    ("crisis_emocional", "urgent", ["quiero morir", "quitarme la vida", "suicid*", "no quiero vivir", "matarme",
-        "hacerme dano", "terminar con mi vida"]),
-    ("urgencia", "urgent", ["urgente*", "urgencia*", "emergencia*", "auxilio", "socorro"]),
-    ("sangrado", "pending", ["sangr*"]),
-    ("embarazo", "pending", ["embaraz*"]),
-    ("trauma", "pending", ["caida", "se cayo", "me cai", "golpe*", "fractura*", "hueso roto", "esguince", "quemadura*",
-        "herida*", "cortada", "cortadura"]),
-    ("fiebre", "pending", ["fiebre*", "calentura*", "temperatura alta", "calenturient*", "ardiendo"]),
-    ("digestivo", "pending", ["vomit*", "diarrea*", "deshidrat*", "dolor de estomago", "dolor de panza", "dolor de vientre", "colico*"]),
-    ("dolor", "pending", ["dolor*", "duele", "duelen", "dolencia", "molestia*"]),
-    ("infeccion", "pending", ["infeccion*", "pus", "hinchad*", "inflamad*"]),
-    ("mareo", "pending", ["mareo*", "mareado*", "vertigo"]),
-    ("ayuda", "pending", ["ayud*"]),
-    ("respiratorio_leve", "normal", ["tos", "gripe", "gripa", "resfri*", "dolor de garganta", "congestion"]),
-    ("cronico", "normal", ["diabet*", "azucar", "presion", "hipertens*", "asma", "insulina", "epilepsia"]),
-    ("medicamento", "normal", ["receta", "medicina*", "medicamento*", "pastilla*", "tratamiento", "se me acabo", "surtir"]),
-    ("preventivo", "normal", ["vacuna*", "chequeo", "revision", "planificacion"]),
+   
+    ("respiratorio", "urgent", [
+        "no respira", "no respiro", "no puedo respirar", "no puede respirar",
+        "falta de aire", "dificultad para respirar", "dificultad al respirar",
+        "me ahogo", "se ahoga", "ahogando", "asfixia*", "no le llega el aire",
+        "no me entra el aire", "no le entra el aire"
+    ]),
+
+    ("cardiaco", "urgent", [
+        "dolor de pecho", "dolor en el pecho", "dolor en pecho",
+        "opresion en el pecho", "presion en el pecho",
+        "me duele el pecho", "le duele el pecho", "infarto*",
+        "me late el corazon muy rapido", "late el corazon muy rapido"
+    ]),
+
+    ("neurologico", "urgent", [
+        "desmay*", "inconsciente*", "no reacciona", "no responde",
+        "no despierta", "convuls*", "ataque epileptico", "derrame",
+        "no puede hablar", "paralisis", "perdio el conocimiento",
+        "no puedo mover el brazo", "no puede mover el brazo",
+        "no puedo mover la pierna", "no puede mover la pierna"
+    ]),
+
+    ("envenenamiento", "urgent", [
+        "alacran*", "vibora*", "serpiente*", "mordedura*",
+        "me mordio", "lo mordio", "la mordio", "piquete de",
+        "picadura de", "veneno", "envenen*", "intoxic*",
+        "sobredosis", "se trago cloro", "trago cloro",
+        "se trago gasolina", "trago gasolina",
+        "se tomo cloro", "se tomo gasolina"
+    ]),
+
+    ("crisis_emocional", "urgent", [
+        "quiero morir*", "quiero morirme", "quiero suicidarme",
+        "quitarme la vida", "suicid*", "no quiero vivir",
+        "matarme", "hacerme dano", "terminar con mi vida"
+    ]),
+    
+    ("fiebre", "pending", [
+    "fiebre", "temperatura alta", "tiene temperatura",
+    "esta caliente", "calentura"
+    ]),
+    
+    ("dolor_cabeza", "pending", [
+    "dolor de cabeza", "me duele la cabeza",
+    "dolor de la cabeza", "migrana*", "jaqueca*"
+    ]),
+
+    ("dolor_abdominal", "pending", [
+        "dolor de estomago", "me duele el estomago",
+        "dolor abdominal", "dolor de barriga",
+        "me duele la panza"
+    ]),
+
+    ("respiratorio_leve", "pending", [
+        "tos", "tos seca", "tos con flema",
+        "congestion nasal", "escurrimiento nasal"
+    ]),
+
 ]
 REQS = [
     ("traslado", ["ambulancia*", "traslad*", "llevar al hospital", "llevarlo al hospital", "llevarla al hospital"]),

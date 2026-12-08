@@ -5,7 +5,7 @@ import unicodedata
 random.seed(11)
 
 CAMPOS = ["texto", "nivel", "intencion", "categoria", "solicitud", "edad"]
-N_TRAIN = 20000
+N_TRAIN = 50000
 N_TEST = 1200
 N_RUIDO = 1200
 
